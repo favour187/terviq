@@ -56,6 +56,13 @@ export default function NearbyPlaces({ lat, lng, areaName }: { lat: number; lng:
 
       {err && <div className="mt-4"><Alert tone="warn">{err}</Alert></div>}
 
+      <p className="mt-4 text-sm text-slate-800">
+        Want to compare on Google Maps?{" "}
+        <a href={`https://www.google.com/maps/search/${type}/@${lat},${lng},14z`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center font-semibold text-teal-700 underline">
+          Search {type === "pharmacy" ? "pharmacies" : "hospitals"} near {areaName} in Google Maps
+        </a>. Opening it sends your search point to Google.
+      </p>
+
       {resp && (
         <div className="mt-4">
           {resp.results.length === 0 ? (
