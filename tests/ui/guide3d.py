@@ -25,9 +25,14 @@ with sync_playwright() as p:
     page.wait_for_url(lambda u: "/app" in u, timeout=20000)
 
     page.goto(f"{BASE}/app/guide"); page.wait_for_load_state("load")
+    page.wait_for_selector("h1", timeout=30000)
     check("guide page has heading", page.locator("h1").count() > 0)
     page.wait_for_function("() => !document.body.innerText.includes('Loading the body model')", timeout=90000)
     check("body model loaded", True)
+    try:
+        page.wait_for_selector("canvas", state="attached", timeout=60000)
+    except Exception:
+        pass
     canvas = page.locator("canvas").first
     check("webgl canvas present", canvas.count() > 0)
     page.wait_for_timeout(1500)
@@ -49,7 +54,8 @@ with sync_playwright() as p:
     check("inside toggle on", page.get_by_label("Show inside (organs)").is_checked())
 
     page.get_by_role("button", name="Next: Heart selected").click()
-    page.get_by_role("button", name="Fever or chills").click()
+    page.wait_for_timeout(800)
+    page.get_by_role("button", name="Fever or feeling hot").click()
     page.get_by_role("button", name="Next", exact=True).click()
     page.fill("#age", "34")
     page.get_by_role("button", name="Next", exact=True).click()

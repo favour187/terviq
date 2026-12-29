@@ -39,6 +39,7 @@ with sync_playwright() as p:
 
     page.goto(f"{BASE}/app")
     page.wait_for_load_state("load")
+    page.wait_for_selector("text=Upcoming care", timeout=30000)
     check("overview shows upcoming care", page.get_by_role("heading", name="Upcoming care").count() > 0)
 
     go(page, "/app/maternal")
