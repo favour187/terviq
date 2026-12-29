@@ -33,6 +33,7 @@ export const COUNTRIES: { code: string; name: string }[] = [
   { code: "NG", name: "Nigeria" },
   { code: "GB", name: "United Kingdom" },
   { code: "US", name: "United States" },
+  { code: "GH", name: "Ghana" },
   { code: "KE", name: "Kenya" },
   { code: "ZA", name: "South Africa" },
   { code: "IN", name: "India" },
