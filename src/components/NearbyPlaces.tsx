@@ -77,7 +77,7 @@ export default function NearbyPlaces({ lat, lng, areaName }: { lat: number; lng:
               ))}
             </ul>
           )}
-          <p className="mt-3 text-xs text-slate-700">{resp.attribution}. Checked {new Date(resp.fetchedAt).toLocaleTimeString("en-GB", { timeZone: "Africa/Lagos" })} (Lagos time){resp.cached ? ", from a recent search" : ""}. Confirm opening hours by phone.</p>
+          <p className="mt-3 text-xs text-slate-700">{resp.attribution.replace(/\.$/, "")}. Checked {new Date(resp.fetchedAt).toLocaleTimeString("en-GB", { timeZone: "Africa/Lagos" })} (Lagos time){resp.cached ? ", from a recent search" : ""}. Confirm opening hours by phone.</p>
         </div>
       )}
     </section>

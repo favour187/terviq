@@ -22,9 +22,14 @@ with sync_playwright() as p:
     pg.wait_for_selector("text=Upcoming care", timeout=30000)
     check("signed up lands on Overview", "/app" in pg.url)
     pg.goto(f"{BASE}/app/discover"); pg.wait_for_selector("text=Nearby pharmacies and hospitals", timeout=30000)
-    pg.click("button:has-text('Search nearby')"); pg.wait_for_timeout(2500)
+    pg.click("button:has-text('Search nearby')")
+    try:
+        pg.wait_for_function("() => document.body.innerText.includes('View on OpenStreetMap') || document.body.innerText.includes('No pharmacies')", timeout=60000)
+        got = True
+    except Exception:
+        got = False
     body = pg.inner_text("body")
-    check("nearby panel explains it is not connected or shows results", "not connected" in body or "Powered by Google" in body or "Open in Google Maps" in body, body[body.find("Nearby"):][:200])
+    check("nearby search returns OpenStreetMap results with attribution", got and ("View on OpenStreetMap" in body or "No pharmacies" in body), body[body.find("Nearby"):][:200])
     pg.screenshot(path="/home/user/terviq/screenshots/nearby-panel.png")
     pg.goto(f"{BASE}/login")
     b.close()
