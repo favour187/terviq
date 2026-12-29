@@ -4,7 +4,9 @@ import { OrbitControls, useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import { BODY_REGIONS_3D, ORGANS, partLabel, regionAt, type Organ } from "../../shared/anatomy";
 
-const BODY_HEIGHT = 1.7;
+const BODY_SCALE = 0.001;
+const ORGAN_MAX_DIM: Record<string, number> = { brain: 171.9, heart: 150, lungs: 150, liver: 265.7, stomach: 150, kidneys: 157.5, intestines: 174.7 };
+const ORGAN_CENTER_RAW: [number, number, number] = [0, 75, 0];
 const TEAL = new THREE.Color("#2A9D8F");
 const BLACK = new THREE.Color("#000000");
 
@@ -32,13 +34,7 @@ function Body({ selected, onPick, showInside, onReady }: { selected: string | nu
   const model = useMemo(() => {
     const wrapper = new THREE.Group();
     wrapper.add(cloneWithOwnMaterials(gltf.scene));
-    wrapper.updateMatrixWorld(true);
-    const box = new THREE.Box3().setFromObject(wrapper);
-    const size = box.getSize(new THREE.Vector3());
-    const center = box.getCenter(new THREE.Vector3());
-    const k = BODY_HEIGHT / size.y;
-    wrapper.scale.setScalar(k);
-    wrapper.position.set(-center.x * k, -box.min.y * k, -center.z * k);
+    wrapper.scale.setScalar(BODY_SCALE);
     return wrapper;
   }, [gltf]);
 
@@ -55,6 +51,7 @@ function Body({ selected, onPick, showInside, onReady }: { selected: string | nu
         m.transparent = showInside;
         m.opacity = showInside ? 0.2 : 1;
         m.depthWrite = !showInside;
+        m.needsUpdate = true;
       }
       mesh.raycast = showInside ? () => undefined : THREE.Mesh.prototype.raycast;
     });
@@ -89,16 +86,11 @@ function Organ3D({ organ, selected, onPick }: { organ: Organ; selected: string |
   const gltf = useGLTF(`/models/${organ.file}.glb`);
 
   const model = useMemo(() => {
+    const k = organ.size / ORGAN_MAX_DIM[organ.id];
     const wrapper = new THREE.Group();
     wrapper.add(cloneWithOwnMaterials(gltf.scene));
-    wrapper.updateMatrixWorld(true);
-    const box = new THREE.Box3().setFromObject(wrapper);
-    const size = box.getSize(new THREE.Vector3());
-    const center = box.getCenter(new THREE.Vector3());
-    const maxDim = Math.max(size.x, size.y, size.z);
-    const k = organ.size / maxDim;
     wrapper.scale.setScalar(k);
-    wrapper.position.set(organ.at[0] - center.x * k, organ.at[1] - center.y * k, organ.at[2] - center.z * k);
+    wrapper.position.set(organ.at[0] - ORGAN_CENTER_RAW[0] * k, organ.at[1] - ORGAN_CENTER_RAW[1] * k, organ.at[2] - ORGAN_CENTER_RAW[2] * k);
     return wrapper;
   }, [gltf, organ]);
 
@@ -165,14 +157,14 @@ export default function Body3D({ selected, onSelect, showInside, onShowInsideCha
     <div className="grid gap-6 lg:grid-cols-[1fr_280px]">
       <div>
         <div className="relative h-[460px] overflow-hidden rounded-xl2 bg-gradient-to-b from-navy-50 to-white ring-1 ring-navy-100">
-          <div role="img" aria-label="Three-dimensional model of the human body. Drag to turn it, pinch or scroll to zoom, and tap a part to choose it. Use the list beside it if you cannot use touch or a mouse.">
+          <div className="absolute inset-0" role="img" aria-label="Three-dimensional model of the human body. Drag to turn it, pinch or scroll to zoom, and tap a part to choose it. Use the list beside it if you cannot use touch or a mouse.">
             <ViewerBoundary>
-              <Canvas camera={{ position: [0, 1.0, 4.4], fov: 35 }} dpr={[1, 2]}>
+              <Canvas camera={{ position: [0, 0.95, 3.7], fov: 35 }} dpr={[1, 2]}>
                 <ambientLight intensity={0.9} />
                 <directionalLight position={[2, 3, 4]} intensity={1.1} />
                 <directionalLight position={[-2, 1, -3]} intensity={0.4} />
                 <Suspense fallback={null}>
-                  <Body selected={selected} onPick={onSelect} showInside={showInside} onReady={onReady} />
+                  <Body key={showInside ? "inside" : "outside"} selected={selected} onPick={onSelect} showInside={showInside} onReady={onReady} />
                   {showInside &&
                     ORGANS.map((o) => (
                       <Suspense key={o.id} fallback={null}>
@@ -181,10 +173,10 @@ export default function Body3D({ selected, onSelect, showInside, onShowInsideCha
                     ))}
                 </Suspense>
                 <OrbitControls
-                  target={[0, 0.92, 0]}
+                  target={[0, 0.88, 0]}
                   enablePan={false}
-                  minDistance={1.6}
-                  maxDistance={6}
+                  minDistance={1.4}
+                  maxDistance={5}
                   enableDamping={!reduced}
                   rotateSpeed={0.8}
                 />
