@@ -5,7 +5,7 @@ import { PICTURE_BOARD, SERVICES, BODY_REGIONS } from "../../shared/catalog";
 import { PHRASES, LANG_OPTIONS, phraseFor } from "../../shared/phrasebank";
 import type { CommunicationSummary, Facility } from "../lib/types";
 import { Alert, AiLabel, Badge, Button, Check, Field, PageHeader, Select, Textarea, Card } from "../components/ui";
-import BodyMap, { type BodyArea } from "../components/BodyMap";
+import BodyAreas, { type BodyArea } from "../components/BodyAreas";
 import { canListen, canSpeak, listen, speak } from "../lib/speech";
 import { usePatient } from "../components/PatientPicker";
 import { SummaryView } from "./SharedSummary";
@@ -174,7 +174,7 @@ export default function Communicate() {
       {tab === "body" && (
         <section role="tabpanel" id="panel-body" aria-labelledby="tab-body">
           <Card title="Where do you feel it?">
-            <BodyMap value={body} onChange={setBody} />
+            <BodyAreas value={body} onChange={setBody} />
             <div className="mt-5 flex justify-between gap-3"><Button variant="ghost" onClick={() => setTab("board")}>Back</Button><Button onClick={() => setTab("words")}>Next: your words</Button></div>
           </Card>
         </section>

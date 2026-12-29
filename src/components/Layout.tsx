@@ -10,6 +10,7 @@ const NAV: Record<Role, { to: string; label: string }[]> = {
     { to: "/app", label: "Home" },
     { to: "/app/discover", label: "Find care" },
     { to: "/app/communicate", label: "Communicate" },
+    { to: "/app/guide", label: "Care guide" },
     { to: "/app/prepare", label: "Prepare" },
     { to: "/app/journey", label: "My journey" },
     { to: "/app/passport", label: "Passport" },
@@ -18,6 +19,7 @@ const NAV: Record<Role, { to: string; label: string }[]> = {
     { to: "/app/caregiver", label: "My patients" },
     { to: "/app/discover", label: "Find care" },
     { to: "/app/communicate", label: "Communicate" },
+    { to: "/app/guide", label: "Care guide" },
     { to: "/app/prepare", label: "Prepare" },
     { to: "/app/journey", label: "Journey" },
   ],
@@ -40,8 +42,8 @@ function Logo({ small }: { small?: boolean }) {
   return (
     <span className="inline-flex items-center gap-2 font-bold tracking-tight">
       <svg width={small ? 26 : 32} height={small ? 26 : 32} viewBox="0 0 64 64" aria-hidden="true">
-        <rect width="64" height="64" rx="16" fill="#0B1F3A" />
-        <path d="M14 20h36v6H36v22h-8V26H14z" fill="#2DD4BF" />
+        <rect width="64" height="64" rx="16" fill="#12263F" />
+        <path d="M14 20h36v6H36v22h-8V26H14z" fill="#2A9D8F" />
       </svg>
       <span className="text-navy-800">Terviq</span>
     </span>

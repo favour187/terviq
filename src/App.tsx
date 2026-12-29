@@ -5,6 +5,7 @@ import type { Role } from "./lib/types";
 import Layout from "./components/Layout";
 import { Spinner } from "./components/ui";
 import Landing from "./pages/Landing";
+import CareGuide from "./pages/CareGuide";
 import Login from "./pages/Login";
 import Demo from "./pages/Demo";
 import SharedSummary from "./pages/SharedSummary";
@@ -44,6 +45,7 @@ export default function App() {
         <Route path="/app/facilities/:id" element={<Protected><FacilityProfile /></Protected>} />
         <Route path="/app/communicate" element={<Protected roles={["patient", "caregiver"]}><Communicate /></Protected>} />
         <Route path="/app/passport" element={<Protected roles={["patient"]}><Passport /></Protected>} />
+        <Route path="/app/guide" element={<Protected roles={["patient", "caregiver"]}><CareGuide /></Protected>} />
         <Route path="/app/prepare" element={<Protected roles={["patient", "caregiver"]}><Prepare /></Protected>} />
         <Route path="/app/journey" element={<Protected roles={["patient", "caregiver"]}><Journey /></Protected>} />
         <Route path="/app/caregiver" element={<Protected roles={["caregiver", "patient"]}><Caregiver /></Protected>} />

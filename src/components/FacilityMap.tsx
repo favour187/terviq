@@ -5,7 +5,7 @@ import "leaflet/dist/leaflet.css";
 
 export interface MapPoint { id: string; name: string; lat: number; lng: number; tone?: "eligible" | "partial" | "ineligible" | "neutral"; label?: string; }
 
-const TONE: Record<string, string> = { eligible: "#0A8F8A", partial: "#B7791F", ineligible: "#9B2C2C", neutral: "#0B1F3A" };
+const TONE: Record<string, string> = { eligible: "#1F7A6E", partial: "#8A5A00", ineligible: "#9B2C2C", neutral: "#12263F" };
 
 function Fit({ points }: { points: MapPoint[] }) {
   const map = useMap();
@@ -36,7 +36,7 @@ export default function FacilityMap({ points, height = 380, userPoint, linkBase 
           </CircleMarker>
         ))}
         {userPoint && (
-          <CircleMarker center={[userPoint.lat, userPoint.lng]} radius={6} pathOptions={{ color: "#6D4AFF", fillColor: "#6D4AFF", fillOpacity: 0.9 }}>
+          <CircleMarker center={[userPoint.lat, userPoint.lng]} radius={6} pathOptions={{ color: "#5B3FA0", fillColor: "#5B3FA0", fillOpacity: 0.9 }}>
             <Popup>{userPoint.label}</Popup>
           </CircleMarker>
         )}

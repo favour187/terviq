@@ -1,7 +1,8 @@
 export interface Env {
   DB: D1Database;
   TOKEN_SECRET: string;
-  AI?: Ai;
+  GEMINI_API_KEY?: string;
+  GEMINI_MODEL?: string;
   ENVIRONMENT?: string;
   ASSETS: Fetcher;
 }

@@ -34,6 +34,13 @@ export const BODY_REGIONS: { id: string; label: string }[] = [
   { id: "left_leg", label: "Left leg" },
   { id: "right_leg", label: "Right leg" },
   { id: "teeth", label: "Teeth / mouth" },
+  { id: "brain", label: "Brain" },
+  { id: "heart", label: "Heart" },
+  { id: "lungs", label: "Lungs" },
+  { id: "liver", label: "Liver" },
+  { id: "stomach", label: "Stomach" },
+  { id: "kidneys", label: "Kidneys" },
+  { id: "intestines", label: "Intestines" },
 ];
 
 export const PICTURE_BOARD: { id: string; label: string; emoji: string; phrase: string; group: "need" | "feel" | "help" }[] = [

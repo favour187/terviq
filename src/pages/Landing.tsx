@@ -20,7 +20,7 @@ export default function Landing() {
       <header className="gradient-hero text-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-5 md:px-6">
           <span className="inline-flex items-center gap-2 text-xl font-bold">
-            <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#2DD4BF" /><path d="M14 20h36v6H36v22h-8V26H14z" fill="#0B1F3A" /></svg>
+            <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#2A9D8F" /><path d="M14 20h36v6H36v22h-8V26H14z" fill="#12263F" /></svg>
             Terviq
           </span>
           <nav aria-label="Top" className="flex items-center gap-2">

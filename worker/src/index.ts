@@ -4,6 +4,7 @@ import * as pub from "./routes/public";
 import * as pat from "./routes/patient";
 import * as prov from "./routes/provider";
 import * as adm from "./routes/admin";
+import { guide } from "./routes/guide";
 
 type Handler = (req: Request, url: URL, env: Env, p: string[]) => Promise<Response>;
 interface Route { method: string; re: RegExp; h: Handler; }
@@ -31,6 +32,7 @@ const routes: Route[] = [
   r("POST", "/api/summaries", async (req, _u, env) => pat.createSummary(req, env)),
   r("GET", "/api/summaries", async (req, url, env) => pat.listSummaries(req, url, env)),
   r("POST", "/api/handover", async (req, _u, env) => pat.createHandover(req, env)),
+  r("POST", "/api/guide", async (req, _u, env) => guide(req, env)),
   r("GET", "/api/consents", async (req, _u, env) => pat.listConsents(req, env)),
   r("DELETE", "/api/consents/:id", async (req, _u, env, p) => pat.revokeConsent(req, p[0], env)),
   r("POST", "/api/share", async (req, _u, env) => pat.createShare(req, env)),
