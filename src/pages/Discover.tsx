@@ -8,6 +8,7 @@ import { SERVICES, LANGUAGE_NAMES } from "../../shared/catalog";
 import type { MatchResult, Facility } from "../lib/types";
 import { Alert, Button, Check, Field, Input, PageHeader, Select, Stat, Empty, Badge } from "../components/ui";
 import FacilityMap, { type MapPoint } from "../components/FacilityMap";
+import NearbyPlaces from "../components/NearbyPlaces";
 import MatchCard from "../components/MatchCard";
 import { naira } from "../lib/format";
 import { usePatient } from "../components/PatientPicker";
@@ -162,6 +163,7 @@ export default function Discover() {
 
         <div className="min-w-0 space-y-6">
           {err && <Alert tone="error">{err}</Alert>}
+          <NearbyPlaces lat={center.lat} lng={center.lng} areaName={area} />
           {!hasData && (
             <Alert tone="info">Facility data for {countryName} is not available yet. We could not load a verified source for it, so no facilities are shown rather than guessed. Choose Nigeria or Ghana to search a loaded dataset.</Alert>
           )}

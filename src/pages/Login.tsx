@@ -44,7 +44,7 @@ export default function Login() {
         <div>
           <Link to="/" className="text-sm font-semibold text-teal-700 underline-offset-2 hover:underline">← Back to Terviq</Link>
           <h1 className="mt-4 text-3xl font-bold text-navy-800">Sign in</h1>
-          <p className="mt-2 text-lg text-slate-700">Use a demo account below to explore each role. No real patient data is used.</p>
+          <p className="mt-2 text-lg text-slate-700">New to Terviq? <Link to="/signup" className="font-semibold text-teal-700 underline">Create an account</Link>.</p>
           <form onSubmit={submit} className="mt-6 space-y-5 rounded-xl2 border border-navy-100 bg-white p-6 shadow-card" noValidate>
             <Field id="email" label="Email" error={null}>
               <Input id="email" type="email" autoComplete="username" value={email} onChange={(e) => setEmail(e.target.value)} aria-describedby="email-hint" />
@@ -58,8 +58,8 @@ export default function Login() {
           </form>
         </div>
         <section aria-labelledby="demo-h">
-          <h2 id="demo-h" className="text-xl font-semibold text-navy-800">Demo accounts</h2>
-          <p className="mt-1 text-slate-700">Password for all demo accounts: <code className="rounded bg-navy-50 px-2 py-0.5 font-mono text-navy-800">TerviqDemo2026!</code></p>
+          <h2 id="demo-h" className="text-xl font-semibold text-navy-800">Try a demo account</h2>
+          <p className="mt-1 text-slate-700">Demo accounts use made-up people to show each role. Password for all demo accounts: <code className="rounded bg-navy-50 px-2 py-0.5 font-mono text-navy-800">TerviqDemo2026!</code></p>
           <ul className="mt-4 space-y-3">
             {demos.map((d) => (
               <li key={d.email} className="rounded-xl2 border border-navy-100 bg-white p-4 shadow-card">

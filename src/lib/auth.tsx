@@ -6,6 +6,7 @@ interface AuthCtx {
   user: SessionUser | null;
   ready: boolean;
   signIn: (email: string, password: string) => Promise<SessionUser>;
+  signUp: (input: { name: string; email: string; password: string; role: "patient" | "caregiver" }) => Promise<SessionUser>;
   signOut: () => void;
 }
 
@@ -30,12 +31,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return r.user;
   }, []);
 
+  const signUp = useCallback(async (input: { name: string; email: string; password: string; role: "patient" | "caregiver" }) => {
+    const r = await api<{ token: string; user: SessionUser }>("/api/auth/register", { body: { ...input, consent: true } });
+    setToken(r.token);
+    setUser(r.user);
+    return r.user;
+  }, []);
+
   const signOut = useCallback(() => {
     setToken(null);
     setUser(null);
   }, []);
 
-  const value = useMemo(() => ({ user, ready, signIn, signOut }), [user, ready, signIn, signOut]);
+  const value = useMemo(() => ({ user, ready, signIn, signUp, signOut }), [user, ready, signIn, signUp, signOut]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 

@@ -6,6 +6,7 @@ import * as prov from "./routes/provider";
 import * as adm from "./routes/admin";
 import { guide } from "./routes/guide";
 import * as care from "./routes/care";
+import * as account from "./routes/account";
 
 type Handler = (req: Request, url: URL, env: Env, p: string[]) => Promise<Response>;
 interface Route { method: string; re: RegExp; h: Handler; }
@@ -21,6 +22,8 @@ const routes: Route[] = [
   r("GET", "/api/meta", async () => pub.meta()),
   r("GET", "/api/demo/accounts", async () => pub.demoAccounts()),
   r("POST", "/api/auth/login", async (req, _u, env) => pub.login(req, env)),
+  r("POST", "/api/auth/register", async (req, _u, env) => account.register(req, env)),
+  r("GET", "/api/nearby", async (req, url, env) => account.nearby(req, url, env)),
   r("GET", "/api/auth/me", async (req, _u, env) => pub.me(req, env)),
   r("GET", "/api/facilities", async (_q, url, env) => pub.facilities(url, env)),
   r("GET", "/api/facilities/:id", async (_q, _u, env, p) => pub.facilityDetail(decodeURIComponent(p[0]), env)),

@@ -11,6 +11,7 @@ import MaternalChild from "./pages/MaternalChild";
 import Prevention from "./pages/Prevention";
 import CarePlans from "./pages/CarePlans";
 import Settings from "./pages/Settings";
+import SignUp from "./pages/SignUp";
 import Login from "./pages/Login";
 import Demo from "./pages/Demo";
 import SharedSummary from "./pages/SharedSummary";
@@ -42,6 +43,7 @@ export default function App() {
     <Routes>
       <Route path="/" element={<Landing />} />
       <Route path="/login" element={<Login />} />
+      <Route path="/signup" element={<SignUp />} />
       <Route path="/demo" element={<Demo />} />
       <Route path="/share/:token" element={<SharedSummary />} />
       <Route element={<Layout />}>
