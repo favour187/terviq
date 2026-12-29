@@ -14,7 +14,7 @@ export default {
       fontFamily: {
         sans: ['Inter', "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"],
       },
-      borderRadius: { xl2: "1.25rem", xl3: "1.75rem" },
+      borderRadius: { xl2: "1rem", xl3: "1.25rem" },
       boxShadow: { card: "0 1px 2px rgba(11,31,58,.04), 0 8px 24px -12px rgba(11,31,58,.12)" },
     },
   },
