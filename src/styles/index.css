@@ -32,7 +32,6 @@
   html { scroll-behavior: auto; }
 }
 
-.leaflet-container { font-family: inherit; border-radius: 1rem; }
 
 .theme-dark { color-scheme: dark; }
 .theme-dark .bg-offwhite { background-color: #0B1A2A !important; }
@@ -55,3 +54,6 @@
 .theme-dark .border-emerald-200 { border-color: #14532D !important; }
 .theme-dark .shadow-card { box-shadow: none !important; }
 .theme-dark input, .theme-dark select, .theme-dark textarea { color-scheme: dark; }
+
+/* 3D viewer stage: dark theme keeps the model readable against a dark backdrop */
+.theme-dark .body3d-stage { background: linear-gradient(to bottom, #13283F, #0B1A2A) !important; }

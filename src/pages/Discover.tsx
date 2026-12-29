@@ -11,6 +11,11 @@ import FacilityMap, { type MapPoint } from "../components/FacilityMap";
 import MatchCard from "../components/MatchCard";
 import { naira } from "../lib/format";
 import { usePatient } from "../components/PatientPicker";
+import { usePrefs } from "../lib/prefs";
+import { COUNTRIES } from "../lib/careData";
+
+// Only Nigeria has a loaded facility dataset. Other countries show an honest unavailable state.
+const COUNTRIES_WITH_DATA = new Set(["NG"]);
 
 type Item = MatchResult & { facility: Facility };
 interface MatchResp { note: string; results: Item[]; alternatives: Item[]; }
@@ -23,6 +28,10 @@ export default function Discover() {
   const [service, setService] = useState(() => (SERVICES.some((x) => x.code === params.get("service")) ? (params.get("service") as string) : "primary_care"));
   const [geo, setGeo] = useState<{ lat: number; lng: number } | null>(null);
   const [geoMsg, setGeoMsg] = useState<string | null>(null);
+  const { prefs } = usePrefs();
+  const [country, setCountry] = useState(prefs.country);
+  const hasData = COUNTRIES_WITH_DATA.has(country);
+  const countryName = COUNTRIES.find((c) => c.code === country)?.name ?? country;
   const [area, setArea] = useState("Garki");
   const [maxKm, setMaxKm] = useState(15);
   const [wheelchair, setWheelchair] = useState(false);
@@ -55,6 +64,7 @@ export default function Discover() {
 
   async function run() {
     setErr(null);
+    if (!hasData) { setResp(null); setBrowse(null); return; }
     setBusy(true);
     try {
       const body = {
@@ -92,6 +102,11 @@ export default function Discover() {
           aria-labelledby="filters-h"
         >
           <h2 id="filters-h" className="text-lg font-semibold text-navy-800">Your needs</h2>
+          <Field id="country" label="Country" hint="Facility data is loaded per country. Only countries with a source are searchable.">
+            <Select id="country" value={country} onChange={(e) => { setCountry(e.target.value); setResp(null); setBrowse(null); }}>
+              {COUNTRIES.map((c) => <option key={c.code} value={c.code}>{c.name}{COUNTRIES_WITH_DATA.has(c.code) ? "" : " (no data yet)"}</option>)}
+            </Select>
+          </Field>
           <Field id="service" label="Service needed">
             <Select id="service" value={service} onChange={(e) => setService(e.target.value)}>
               {SERVICES.map((s) => <option key={s.code} value={s.code}>{s.name}</option>)}
@@ -127,12 +142,15 @@ export default function Discover() {
             <Check id="fin" label="Prefers facilities listing financial assistance" checked={finAid} onChange={setFinAid} />
             <Check id="ver" label="Show only facilities with a verified price" checked={verifiedOnly} onChange={setVerifiedOnly} />
           </fieldset>
-          <Button type="submit" disabled={busy || allowedPicks} className="w-full">{busy ? "Matching…" : "Find matching facilities"}</Button>
+          <Button type="submit" disabled={busy || allowedPicks || !hasData} className="w-full">{busy ? "Matching…" : "Find matching facilities"}</Button>
           {allowedPicks && <p className="text-sm text-amber-900">This patient has not approved preparing visits for them.</p>}
         </form>
 
         <div className="min-w-0 space-y-6">
           {err && <Alert tone="error">{err}</Alert>}
+          {!hasData && (
+            <Alert tone="info">Facility data for {countryName} is not available yet. We could not load a verified source for it, so no facilities are shown rather than guessed. Choose Nigeria to search the Abuja dataset.</Alert>
+          )}
           {resp && (
             <>
               <div className="grid grid-cols-2 gap-3 md:grid-cols-4">

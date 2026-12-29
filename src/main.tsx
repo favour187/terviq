@@ -5,7 +5,6 @@ import App from "./App";
 import { AuthProvider } from "./lib/auth";
 import { PrefsProvider } from "./lib/prefs";
 import "./styles/index.css";
-import "leaflet/dist/leaflet.css";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>

@@ -156,7 +156,7 @@ export default function Body3D({ selected, onSelect, showInside, onShowInsideCha
   return (
     <div className="grid gap-6 lg:grid-cols-[1fr_280px]">
       <div>
-        <div className="relative h-[460px] overflow-hidden rounded-xl2 bg-gradient-to-b from-navy-50 to-white ring-1 ring-navy-100">
+        <div className="body3d-stage relative h-[460px] overflow-hidden rounded-xl2 bg-gradient-to-b from-navy-50 to-white ring-1 ring-navy-100">
           <div className="absolute inset-0" role="img" aria-label="Three-dimensional model of the human body. Drag to turn it, pinch or scroll to zoom, and tap a part to choose it. Use the list beside it if you cannot use touch or a mouse.">
             <ViewerBoundary>
               <Canvas camera={{ position: [0, 0.95, 3.7], fov: 35 }} dpr={[1, 2]}>
