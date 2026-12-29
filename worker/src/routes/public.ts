@@ -10,6 +10,7 @@ import type { Env } from "../env";
 import { currentUser, requireUser } from "../auth";
 import { DEMO_ACCOUNTS } from "../demo";
 import { PHRASES } from "../../../shared/phrasebank";
+import { rateLimit, clientIp } from "../ratelimit";
 
 const TOKEN_TTL_S = 12 * 60 * 60;
 
@@ -29,6 +30,8 @@ export async function login(req: Request, env: Env): Promise<Response> {
   const body = await readJson(req);
   const email = str(body.email, "email", 200).toLowerCase();
   const password = str(body.password, "password", 200);
+  await rateLimit(env, `login:ip:${clientIp(req)}`, 120, 900);
+  await rateLimit(env, `login:email:${email}`, 25, 900);
   const row = await env.DB.prepare("SELECT id, email, name, role, password_hash, facility_id, is_demo FROM users WHERE email = ?")
     .bind(email)
     .first<{ id: string; email: string; name: string; role: Role; password_hash: string; facility_id: string | null; is_demo: number }>();

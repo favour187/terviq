@@ -79,6 +79,7 @@ export default function SignUp() {
           <Button type="submit" disabled={busy} className="w-full">{busy ? "Creating your account…" : "Create account"}</Button>
           <p className="text-sm text-slate-700">Already have an account? <Link to="/login" className="font-semibold text-teal-700 underline">Sign in</Link>.</p>
         </form>
+        <p className="mt-6 text-sm text-slate-700">By creating an account you agree to our <Link to="/terms" className="font-semibold text-teal-700 underline">Terms</Link> and <Link to="/privacy" className="font-semibold text-teal-700 underline">Privacy notice</Link>.</p>
       </div>
     </div>
   );

@@ -12,6 +12,10 @@ import Prevention from "./pages/Prevention";
 import CarePlans from "./pages/CarePlans";
 import Settings from "./pages/Settings";
 import SignUp from "./pages/SignUp";
+import ForgotPassword from "./pages/ForgotPassword";
+import ResetPassword from "./pages/ResetPassword";
+import VerifyEmail from "./pages/VerifyEmail";
+import Legal from "./pages/Legal";
 import Login from "./pages/Login";
 import Demo from "./pages/Demo";
 import SharedSummary from "./pages/SharedSummary";
@@ -44,6 +48,11 @@ export default function App() {
       <Route path="/" element={<Landing />} />
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<SignUp />} />
+      <Route path="/forgot-password" element={<ForgotPassword />} />
+      <Route path="/reset-password" element={<ResetPassword />} />
+      <Route path="/verify-email" element={<VerifyEmail />} />
+      <Route path="/privacy" element={<Legal kind="privacy" />} />
+      <Route path="/terms" element={<Legal kind="terms" />} />
       <Route path="/demo" element={<Demo />} />
       <Route path="/share/:token" element={<SharedSummary />} />
       <Route element={<Layout />}>

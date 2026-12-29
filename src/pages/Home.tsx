@@ -23,10 +23,12 @@ export default function Home() {
   const [answer, setAnswer] = useState<{ answer: string; go: string } | null>(null);
   const [pending, setPending] = useState(0);
   const [care, setCare] = useState<{ today: string; items: CareItem[] } | null>(null);
+  const [acct, setAcct] = useState<{ emailVerified: boolean; emailConfigured: boolean; isDemo: boolean } | null>(null);
 
   useEffect(() => {
     api<Journey>("/api/journey").then(setJ).catch(() => setJ(null));
     loadCare(null).then((c) => setCare({ today: c.today, items: c.items.filter((i) => i.status === "open").slice(0, 6) })).catch(() => setCare({ today: "", items: [] }));
+    api<{ emailVerified: boolean; emailConfigured: boolean; isDemo: boolean }>("/api/account").then(setAcct).catch(() => {});
     api<{ links: { status: string }[] }>("/api/links").then((r) => setPending(r.links.filter((l) => l.status === "pending").length)).catch(() => {});
   }, []);
 
@@ -44,6 +46,13 @@ export default function Home() {
   return (
     <div className="space-y-8">
       <PageHeader eyebrow="Overview" title={`Hello, ${firstName}`} subtitle="Here is what matters now. Everything you share is your choice, and you can stop sharing at any time." />
+
+      {acct && !acct.isDemo && !acct.emailVerified && acct.emailConfigured && (
+        <div role="status" className="flex flex-wrap items-center justify-between gap-3 rounded-xl2 border border-amber-200 bg-amber-50 p-4 text-navy-800">
+          <span>Confirm your email so we can reach you about reminders and sharing requests.</span>
+          <Link className="inline-flex min-h-[44px] items-center font-semibold underline" to="/app/settings">Confirm in Settings</Link>
+        </div>
+      )}
 
       {pending > 0 && (
         <div role="status" className="flex flex-wrap items-center justify-between gap-3 rounded-xl2 border border-amber-200 bg-amber-50 p-4 text-navy-800">

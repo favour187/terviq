@@ -57,10 +57,10 @@ async function hmacKey(secret: string): Promise<CryptoKey> {
   return crypto.subtle.importKey("raw", enc.encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign", "verify"]);
 }
 
-export interface TokenPayload { sub: string; role: string; exp: number; }
+export interface TokenPayload { sub: string; role: string; exp: number; iat?: number; }
 
 export async function signToken(payload: TokenPayload, secret: string): Promise<string> {
-  const body = b64url(enc.encode(JSON.stringify(payload)));
+  const body = b64url(enc.encode(JSON.stringify({ ...payload, iat: payload.iat ?? Math.floor(Date.now() / 1000) })));
   const sig = await crypto.subtle.sign("HMAC", await hmacKey(secret), enc.encode(body));
   return `${body}.${b64url(sig)}`;
 }

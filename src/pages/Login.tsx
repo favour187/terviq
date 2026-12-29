@@ -53,6 +53,7 @@ export default function Login() {
             <Field id="password" label="Password">
               <Input id="password" type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} />
             </Field>
+            <p className="-mt-3 text-sm"><Link to="/forgot-password" className="inline-flex min-h-[44px] items-center font-semibold text-teal-700 underline">Forgot your password?</Link></p>
             {error && <Alert tone="error">{error}</Alert>}
             <Button type="submit" disabled={busy} className="w-full">{busy ? "Signing in…" : "Sign in"}</Button>
           </form>
