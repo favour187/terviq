@@ -1,4 +1,3 @@
-// Platform admin and equity analytics.
 import { AREAS, nearestArea } from "../../../shared/areas";
 import { distanceKm } from "../../../shared/matching";
 import { SERVICES } from "../../../shared/catalog";
@@ -42,7 +41,6 @@ export async function auditLog(req: Request, url: URL, env: Env): Promise<Respon
   return json({ entries: rows.results, note: "Audit entries record actions and identifiers only, never patient content." });
 }
 
-/** Equity analytics computed from real facility locations plus SYNTHETIC demand signals. */
 export async function equity(req: Request, env: Env): Promise<Response> {
   const u = await requireUser(req, env);
   requireRole(u, ["platform_admin", "facility_admin", "provider"]);
@@ -71,7 +69,6 @@ export async function equity(req: Request, env: Env): Promise<Response> {
     const known = perService.map((p) => p.nearestKm).filter((x): x is number => x !== null);
     const avgNearest = known.length ? known.reduce((x, y) => x + y, 0) / known.length : 15;
     const barrierShare = total ? count((s) => s.cost_barrier === 1 || s.wheelchair_need === 1 || s.no_match === 1) / total : 0;
-    // Demonstration index only. Not a validated measure.
     const index = Math.round(100 * (0.5 * barrierShare + 0.5 * Math.min(1, avgNearest / 15)));
     return {
       area: a.name, lat: a.lat, lng: a.lng,

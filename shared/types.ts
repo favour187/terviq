@@ -1,4 +1,3 @@
-// Shared domain types used by both the Worker API and the React client.
 
 export type Role = "patient" | "caregiver" | "provider" | "facility_admin" | "platform_admin";
 
@@ -14,7 +13,6 @@ export interface Service {
   category?: string;
   available: boolean;
   waitDays?: number | null;
-  /** "inferred" = derived from facility name/type, not confirmed by the facility. */
   source: Provenance;
 }
 
@@ -29,7 +27,6 @@ export interface PriceItem {
 
 export interface Accessibility {
   wheelchair: Tri;
-  /** null = not known. Unknown is never treated as "not available". */
   signLanguage: boolean | null;
   communicationBoard: boolean | null;
   hearingLoop: boolean | null;
@@ -49,7 +46,6 @@ export interface Facility {
   lng: number;
   address: string;
   phone: string;
-  /** Empty until the facility or a verified source provides languages. */
   languages: string[];
   accessibility: Accessibility;
   financialAssistance: string[];

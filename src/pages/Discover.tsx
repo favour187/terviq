@@ -58,7 +58,7 @@ export default function Discover() {
     }
   }
 
-  useEffect(() => { if (ready) run(); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [ready]);
+  useEffect(() => { if (ready) run();  }, [ready]);
 
   const toggleCompare = (id: string) => setCompare((c) => (c.includes(id) ? c.filter((x) => x !== id) : c.length >= 3 ? c : [...c, id]));
   const compared = (resp?.results ?? []).concat(resp?.alternatives ?? []).filter((r) => compare.includes(r.facilityId));

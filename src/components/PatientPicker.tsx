@@ -1,4 +1,3 @@
-// Caregivers pick which linked patient the page acts for. Patients act for themselves.
 import { useEffect, useState } from "react";
 import { api } from "../lib/api";
 import { useAuth } from "../lib/auth";
@@ -19,7 +18,7 @@ export function usePatient(scope: string): { patient: PickedPatient | null; read
       if (r.patients.length && !pid) setPid(r.patients[0].id);
       setReady(true);
     });
-    
+
   }, [user?.role]);
 
   if (user?.role === "patient") return { patient: { id: null, name: user.name, scopes: [scope] }, ready: true, picker: null, patientId: null };

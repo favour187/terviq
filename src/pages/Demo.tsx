@@ -1,4 +1,3 @@
-// Guided demo: the nine-step hackathon journey. Each step signs in as the right demo role.
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../lib/auth";

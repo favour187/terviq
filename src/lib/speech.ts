@@ -1,4 +1,3 @@
-// Browser speech (Web Speech API). Degrades gracefully where unsupported.
 export const canSpeak = () => typeof window !== "undefined" && "speechSynthesis" in window;
 export const canListen = () => typeof window !== "undefined" && ("SpeechRecognition" in window || "webkitSpeechRecognition" in window);
 

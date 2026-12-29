@@ -1,5 +1,3 @@
-// Approximate centres of Abuja districts. Used to group facilities and demand signals
-// into areas for equity analysis. These are approximate reference points, not boundaries.
 export const AREAS: { name: string; lat: number; lng: number }[] = [
   { name: "Garki", lat: 9.0357, lng: 7.4898 },
   { name: "Wuse", lat: 9.0765, lng: 7.4721 },

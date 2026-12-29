@@ -1,4 +1,3 @@
-// Provider and facility-admin routes. Scoped to the staff member's own facility.
 import { SERVICES, LANGUAGE_NAMES } from "../../../shared/catalog";
 import { audit, journey, loadFacilities, nowIso } from "../db";
 import { HttpError, json, num, oneOf, readJson, str } from "../http";
@@ -24,7 +23,6 @@ export async function listReferrals(req: Request, env: Env): Promise<Response> {
 
   const out = [];
   for (const r of rows.results) {
-    // Summary is only released while the patient's consent for THIS facility is active.
     const consentActive = r.consent_status === "active";
     if (consentActive) await audit(env, u, "view_handover", "referral", String(r.id));
     out.push({
@@ -45,7 +43,6 @@ export async function updateReferral(req: Request, id: string, env: Env): Promis
   const row = await env.DB.prepare("SELECT r.patient_id, c.status AS consent_status FROM referrals r LEFT JOIN consents c ON c.id = r.consent_id WHERE r.id = ? AND r.facility_id = ?")
     .bind(id, fid).first<{ patient_id: string; consent_status: string | null }>();
   if (!row) throw new HttpError(404, "not_found", "Referral not found.");
-  // Once the patient withdraws consent, the facility can no longer act on the handover.
   if (row.consent_status !== "active") throw new HttpError(403, "consent_withdrawn", "The patient has withdrawn consent for this handover.");
   const b = await readJson(req);
   const status = oneOf(b.status, "status", ["received", "scheduled", "completed", "declined", "closed"] as const);

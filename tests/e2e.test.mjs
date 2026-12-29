@@ -1,5 +1,3 @@
-// End-to-end API tests. Run against a running Terviq Worker:
-//   TERVIQ_URL=http://localhost:8787 PASSWORD='TerviqDemo2026!' node --test tests/
 import { test, before } from "node:test";
 import assert from "node:assert/strict";
 
@@ -66,7 +64,6 @@ test("matching: essential requirement cannot be hidden by a high score", async (
     if (item.status !== "eligible") assert.ok(item.score <= 45, "gated facility capped");
     assert.ok(item.factors.length === 7);
   }
-  // Unknown sign language support must be flagged, not silently counted as absent.
   assert.ok(r.data.results.some((x) => x.missingEssential.some((m) => /not yet confirmed/.test(m))));
 });
 
@@ -108,7 +105,6 @@ test("caregiver: active link allows journey, pending link is refused", async () 
   assert.equal(chinedu.length, 1);
   const ok = await call("GET", `/api/journey?patientId=${chinedu[0].id}`, { as: "caregiver" });
   assert.equal(ok.status, 200);
-  // Amina's link is still pending: no access.
   const denied = await call("GET", "/api/journey?patientId=u-patient-amina", { as: "caregiver" });
   assert.equal(denied.status, 403);
 });
@@ -140,14 +136,12 @@ test("handover: consent, provider sees summary, withdrawal removes access", asyn
   assert.ok(ref, "referral visible to the facility");
   assert.equal(ref.consentActive, true);
   assert.ok(ref.summary?.concerns?.length);
-  // Patient withdraws consent.
   const cons = await call("GET", "/api/consents", { as: "amina" });
   const cid = cons.data.consents.find((c) => c.status === "active" && c.purpose === "Referral handover").id;
   assert.equal((await call("DELETE", `/api/consents/${cid}`, { as: "amina" })).status, 200);
   const after = (await call("GET", "/api/provider/referrals", { as: "provider" })).data.referrals.find((r) => r.id === sent.data.referralId);
   assert.equal(after.consentActive, false);
   assert.equal(after.summary, null, "summary hidden once consent withdrawn");
-  // Facility cannot act on a handover after consent is withdrawn.
   const blocked = await call("PATCH", `/api/provider/referrals/${sent.data.referralId}`, { as: "provider", body: { status: "received" } });
   assert.equal(blocked.status, 403);
   assert.equal(blocked.data.error.code, "consent_withdrawn");
@@ -165,7 +159,6 @@ test("provider progresses an active referral; the patient's journey records it",
   assert.equal(r.status, 200);
   const j = (await call("GET", "/api/journey", { as: "amina" })).data;
   assert.ok(j.events.some((e) => /Referral scheduled/.test(e.title)));
-  // Grace's seeded referral is still open for her own facility's staff at St Jude
   const gj = (await call("GET", "/api/journey", { as: "grace" })).data;
   assert.ok(gj.referrals.some((x) => x.id === "ref-grace-1"));
 });
@@ -234,7 +227,6 @@ test("verified prices need a note; estimates allowed", async () => {
   assert.equal(ok.status, 200);
   const after = (await call("GET", `/api/facilities/${encodeURIComponent(f.id)}`)).data.facility;
   assert.equal(after.prices[0].kind, "estimate");
-  // restore: no prices
   await call("PUT", "/api/provider/facility/prices", { as: "facadmin", body: { prices: [] } });
 });
 

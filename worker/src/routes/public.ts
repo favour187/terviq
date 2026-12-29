@@ -1,4 +1,3 @@
-// Public and authentication routes.
 import { SERVICES, LANGUAGE_NAMES, BODY_REGIONS, PICTURE_BOARD } from "../../../shared/catalog";
 import { rankFacilities } from "../../../shared/matching";
 import { distanceKm } from "../../../shared/matching";
@@ -33,7 +32,6 @@ export async function login(req: Request, env: Env): Promise<Response> {
   const row = await env.DB.prepare("SELECT id, email, name, role, password_hash, facility_id, is_demo FROM users WHERE email = ?")
     .bind(email)
     .first<{ id: string; email: string; name: string; role: Role; password_hash: string; facility_id: string | null; is_demo: number }>();
-  // Same message for unknown email and wrong password, to avoid account enumeration.
   const ok = row ? await verifyPassword(password, row.password_hash) : false;
   if (!row || !ok) {
     await audit(env, null, "login_failed", "user", null);

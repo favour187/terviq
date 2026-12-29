@@ -1,4 +1,3 @@
-// Interactive body map. Regions are real buttons: keyboard and screen-reader accessible.
 import { useState } from "react";
 import { Button, Textarea, Field } from "./ui";
 

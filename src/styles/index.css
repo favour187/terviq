@@ -16,14 +16,12 @@
   .tab-active { @apply bg-navy-800 text-white; }
 }
 
-/* High contrast mode */
 .high-contrast body, .high-contrast { --tw-contrast: 1; }
 .high-contrast .text-slate-600, .high-contrast .text-slate-700, .high-contrast .text-slate-500 { color: #111827 !important; }
 .high-contrast .border-navy-100 { border-color: #0B1F3A !important; }
 .high-contrast .shadow-card { box-shadow: none !important; }
 .high-contrast .bg-offwhite { background: #ffffff !important; }
 
-/* Reduced motion */
 .reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
   animation-duration: 0.001ms !important;
   animation-iteration-count: 1 !important;

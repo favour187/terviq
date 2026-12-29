@@ -1,4 +1,3 @@
-// Authentication and role-based authorization.
 import { HttpError } from "./http";
 import { verifyToken } from "./crypto";
 import type { Env } from "./env";
@@ -35,7 +34,6 @@ export function requireRole(u: AuthUser, roles: Role[]): void {
   if (!roles.includes(u.role)) throw new HttpError(403, "forbidden", "Your role cannot perform this action.");
 }
 
-/** Caregiver may act for a patient only with an active link that includes the scope. */
 export async function caregiverCanAct(env: Env, caregiverId: string, patientId: string, scope: string): Promise<boolean> {
   const r = await env.DB.prepare("SELECT scopes_json FROM caregiver_links WHERE caregiver_id = ? AND patient_id = ? AND status = 'active'")
     .bind(caregiverId, patientId)
@@ -44,7 +42,6 @@ export async function caregiverCanAct(env: Env, caregiverId: string, patientId: 
   return (JSON.parse(r.scopes_json) as string[]).includes(scope);
 }
 
-/** Resolve the patient whose data a request concerns: self, or an authorised caregiver. */
 export async function resolvePatient(env: Env, u: AuthUser, patientId: string | null, scope: string): Promise<string> {
   if (u.role === "patient") {
     if (patientId && patientId !== u.id) throw new HttpError(403, "forbidden", "Patients can only access their own record.");

@@ -1,4 +1,3 @@
-// Patient, caregiver and care-journey routes.
 import { buildSummary, narrativeFacts } from "../../../shared/summary";
 import { buildPrep } from "../../../shared/prep";
 import { PICTURE_BOARD, SERVICES } from "../../../shared/catalog";
@@ -17,7 +16,6 @@ async function userName(env: Env, id: string): Promise<string> {
   return r?.name ?? "Unknown";
 }
 
-// ---------- Passport -------------------------------------------------------
 export async function getPassport(req: Request, env: Env): Promise<Response> {
   const u = await requireUser(req, env);
   requireRole(u, ["patient"]);
@@ -57,7 +55,6 @@ export async function putPassport(req: Request, env: Env): Promise<Response> {
   return json({ profile: await getPatientProfile(env, u.id) });
 }
 
-// ---------- Summaries (communication + AI handover prep) -------------------
 export async function createSummary(req: Request, env: Env): Promise<Response> {
   const u = await requireUser(req, env);
   const b = await readJson(req, 32_000);
@@ -92,7 +89,6 @@ export async function listSummaries(req: Request, url: URL, env: Env): Promise<R
   return json({ summaries: rows.results.map((r) => ({ id: r.id, createdAt: r.created_at, generatedBy: r.generated_by, createdBy: r.created_by, summary: JSON.parse(r.data_json) })) });
 }
 
-// ---------- Handover to a facility (explicit consent) ----------------------
 export async function createHandover(req: Request, env: Env): Promise<Response> {
   const u = await requireUser(req, env);
   requireRole(u, ["patient"]);
@@ -133,7 +129,6 @@ export async function revokeConsent(req: Request, id: string, env: Env): Promise
   return json({ ok: true });
 }
 
-// ---------- Shareable summary link (explicit, expiring) --------------------
 export async function createShare(req: Request, env: Env): Promise<Response> {
   const u = await requireUser(req, env);
   requireRole(u, ["patient"]);
@@ -162,7 +157,6 @@ export async function revokeShare(req: Request, id: string, env: Env): Promise<R
   return json({ ok: true });
 }
 
-// ---------- Visit preparation ----------------------------------------------
 export async function prepare(req: Request, url: URL, env: Env): Promise<Response> {
   const u = await requireUser(req, env);
   const patientId = await resolvePatient(env, u, url.searchParams.get("patientId"), "prep");
@@ -174,7 +168,6 @@ export async function prepare(req: Request, url: URL, env: Env): Promise<Respons
   return json({ plan, facility: fac ? { id: fac.id, name: fac.name, phone: fac.phone } : null });
 }
 
-// ---------- Appointments, referrals, journey, reminders, feedback ----------
 export async function requestAppointment(req: Request, env: Env): Promise<Response> {
   const u = await requireUser(req, env);
   requireRole(u, ["patient"]);
@@ -258,7 +251,6 @@ export async function submitFeedback(req: Request, env: Env): Promise<Response> 
   return json({ id }, 201);
 }
 
-// ---------- Caregiver links ------------------------------------------------
 export async function listLinks(req: Request, env: Env): Promise<Response> {
   const u = await requireUser(req, env);
   const col = u.role === "caregiver" ? "caregiver_id" : "patient_id";

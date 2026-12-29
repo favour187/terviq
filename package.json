@@ -2,7 +2,7 @@
   "name": "terviq",
   "version": "1.0.0",
   "private": true,
-  "description": "Terviq \u2014 an AI-powered healthcare access & equity platform. HackTheCure 2026.",
+  "description": "Terviq: healthcare access and equity platform for HackTheCare.",
   "type": "module",
   "scripts": {
     "dev": "vite",

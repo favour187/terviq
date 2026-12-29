@@ -1,5 +1,3 @@
-// Deterministic structuring of patient-provided information.
-// Only the patient's own selections and words are used. Nothing is diagnosed or inferred medically.
 import { BODY_REGIONS, CONCERN_FOR_TILE, DISCLAIMER, LANGUAGE_NAMES, PICTURE_BOARD } from "./catalog";
 import type { CommunicationSummary } from "./types";
 
@@ -63,7 +61,6 @@ export function buildSummary(input: SummaryInput, profile: PatientProfileLike | 
   };
 }
 
-/** Plain-language facts sentence used as the fallback narrative and the AI grounding text. */
 export function narrativeFacts(s: CommunicationSummary): string {
   const parts = [
     `Reason for visit: ${s.reasonForVisit}.`,

@@ -1,5 +1,3 @@
-// Multilingual picture-board phrases. English is authoritative.
-// Nigerian Pidgin phrases are drafted and need native-speaker review before clinical use.
 export const PHRASES: Record<string, Record<string, string>> = {
   en: {},
   pcm: {

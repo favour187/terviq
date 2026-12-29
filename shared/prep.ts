@@ -1,5 +1,3 @@
-// Visit preparation: checklist, questions and plain-language process notes.
-// Generic guidance only. It does not give medical advice.
 import { SERVICES } from "./catalog";
 import type { PatientProfileLike } from "./summary";
 

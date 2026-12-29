@@ -1,4 +1,3 @@
-// Accessibility preferences: text size, high contrast, reduced motion, speech rate.
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 
 export interface Prefs { textScale: 100 | 115 | 130 | 150; highContrast: boolean; reducedMotion: boolean; speechRate: number; }

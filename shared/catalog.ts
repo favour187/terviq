@@ -1,4 +1,3 @@
-// Service catalogue and picture-communication vocabulary.
 export const SERVICES: { code: string; name: string; category: string; plain: string }[] = [
   { code: "primary_care", name: "General / primary care", category: "Primary care", plain: "Check-up or sick visit" },
   { code: "maternal", name: "Maternal & antenatal care", category: "Women's health", plain: "Pregnancy care" },
@@ -22,7 +21,6 @@ export const LANGUAGE_NAMES: Record<string, string> = {
   nsl: "Nigerian Sign Language",
 };
 
-// Body regions for the interactive body map (front view).
 export const BODY_REGIONS: { id: string; label: string }[] = [
   { id: "head", label: "Head" },
   { id: "eyes", label: "Eyes" },
@@ -38,7 +36,6 @@ export const BODY_REGIONS: { id: string; label: string }[] = [
   { id: "teeth", label: "Teeth / mouth" },
 ];
 
-// Picture communication board: symbolic tiles with plain-language phrases.
 export const PICTURE_BOARD: { id: string; label: string; emoji: string; phrase: string; group: "need" | "feel" | "help" }[] = [
   { id: "pain", label: "Pain", emoji: "😣", phrase: "I am in pain.", group: "feel" },
   { id: "dizzy", label: "Dizzy", emoji: "😵", phrase: "I feel dizzy.", group: "feel" },

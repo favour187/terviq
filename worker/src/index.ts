@@ -1,4 +1,3 @@
-// Terviq Worker: REST API under /api, static frontend for everything else.
 import type { Env } from "./env";
 import { errorResponse, HttpError, json } from "./http";
 import * as pub from "./routes/public";

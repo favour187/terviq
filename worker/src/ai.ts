@@ -1,5 +1,3 @@
-// Optional Cloudflare Workers AI. Every use has a deterministic fallback, and every
-// AI output is labelled as AI-assisted. Output is checked before it is accepted.
 import type { Env } from "./env";
 import { SUMMARY_GUARDRAIL } from "../../shared/summary";
 
@@ -8,7 +6,6 @@ const FORBIDDEN = /\b(diagnos|prescri|dosage|mg\b|treatment plan|you have|likely
 
 export interface AiResult { text: string; generatedBy: "ai-assisted" | "deterministic"; }
 
-/** Ask the model for a plain-language rewrite of supplied facts. Falls back on any problem. */
 export async function plainLanguageNarrative(env: Env, facts: string, fallback: string): Promise<AiResult> {
   if (!env.AI) return { text: fallback, generatedBy: "deterministic" };
   try {

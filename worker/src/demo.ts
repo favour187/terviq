@@ -1,4 +1,3 @@
-// Demo accounts. Synthetic people only. Passwords are public demo credentials.
 export const DEMO_PASSWORD = "TerviqDemo2026!";
 export const DEMO_ACCOUNTS = [
   { email: "amina@terviq.demo", role: "patient", name: "Amina Bello (synthetic)", note: "Wheelchair user. Writes in English or Hausa. Start here for the guided demo." },

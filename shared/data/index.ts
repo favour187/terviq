@@ -1,5 +1,3 @@
-// Loads the real Abuja facility dataset (OpenStreetMap, ODbL) for the API and client.
-// Adding a city: drop another JSON file that matches the same shape and register it here.
 import abuja from "./abuja-facilities.json";
 import type { Facility } from "../types";
 

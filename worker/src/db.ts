@@ -1,4 +1,3 @@
-// Data access helpers over D1. Keep SQL here so route handlers stay readable.
 import type { Facility, Service, PriceItem } from "../../shared/types";
 import { randomId } from "./crypto";
 import type { Env } from "./env";
@@ -8,7 +7,6 @@ type Row = Record<string, unknown>;
 export const nowIso = () => new Date().toISOString();
 
 export async function audit(env: Env, actor: { id?: string; role?: string } | null, action: string, entity: string, entityId?: string | null) {
-  // Audit rows contain identifiers and actions only. Never store patient content here.
   await env.DB.prepare("INSERT INTO audit_log (id, actor_id, actor_role, action, entity, entity_id, created_at) VALUES (?,?,?,?,?,?,?)")
     .bind(randomId("au"), actor?.id ?? null, actor?.role ?? null, action, entity, entityId ?? null, nowIso())
     .run();
@@ -28,7 +26,6 @@ const parse = <T>(s: unknown, fallback: T): T => {
   }
 };
 
-/** Load every facility with services and prices, shaped as the shared Facility type. */
 export async function loadFacilities(env: Env, facilityId?: string): Promise<Facility[]> {
   const where = facilityId ? "WHERE f.id = ?" : "";
   const binds = facilityId ? [facilityId] : [];

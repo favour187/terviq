@@ -1,5 +1,3 @@
-// Password hashing (PBKDF2-SHA256), signed session tokens (HMAC-SHA256) and hashing helpers.
-// Uses Web Crypto only, so it runs in Workers, Node 20 and browsers.
 
 const enc = new TextEncoder();
 const PBKDF2_ITER = 100000;

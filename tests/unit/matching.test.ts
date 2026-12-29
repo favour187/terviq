@@ -15,7 +15,7 @@ const base = (over: Partial<Facility> = {}): Facility => ({
 describe("distance", () => {
   it("is zero for identical points and roughly correct across Abuja", () => {
     expect(distanceKm(9, 7, 9, 7)).toBe(0);
-    const d = distanceKm(9.0357, 7.4898, 9.0765, 7.4721); // Garki to Wuse, about 5 km
+    const d = distanceKm(9.0357, 7.4898, 9.0765, 7.4721);
     expect(d).toBeGreaterThan(4);
     expect(d).toBeLessThan(6.5);
   });

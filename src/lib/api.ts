@@ -1,4 +1,3 @@
-// Thin API client. Sends the session token and turns errors into friendly messages.
 const TOKEN_KEY = "terviq.token";
 
 export class ApiError extends Error {
@@ -25,7 +24,6 @@ export async function api<T = unknown>(path: string, opts: { method?: string; bo
   try {
     data = await res.json();
   } catch {
-    /* empty body */
   }
   if (!res.ok) {
     const e = (data as { error?: { code?: string; message?: string } })?.error;

@@ -1,4 +1,3 @@
-// Small HTTP helpers: JSON responses, typed errors, body validation.
 
 export class HttpError extends Error {
   constructor(public status: number, public code: string, message: string) {
