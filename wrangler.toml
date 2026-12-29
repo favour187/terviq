@@ -1,0 +1,24 @@
+name = "terviq"
+main = "worker/src/index.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Static frontend built by Vite into ./dist and served by the Worker.
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+# Workers AI (optional). Remove this block to run with deterministic fallbacks only.
+[ai]
+binding = "AI"
+
+# Cloudflare D1. Replace database_id with the id printed by `wrangler d1 create terviq-db`.
+[[d1_databases]]
+binding = "DB"
+database_name = "terviq-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "worker/migrations"
+
+[vars]
+ENVIRONMENT = "production"

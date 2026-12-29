@@ -2,17 +2,24 @@
   "name": "terviq",
   "version": "1.0.0",
   "private": true,
-  "description": "Terviq — an AI-powered healthcare access & equity platform. HackTheCure 2026.",
+  "description": "Terviq \u2014 an AI-powered healthcare access & equity platform. HackTheCure 2026.",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "lint": "eslint . --ext ts,tsx --max-warnings 0 || true",
-    "typecheck": "tsc --noEmit",
-    "test": "vitest run --passWithNoTests"
+    "typecheck": "tsc --noEmit && tsc --noEmit -p worker/tsconfig.json",
+    "lint": "tsc --noEmit && tsc --noEmit -p worker/tsconfig.json",
+    "test": "vitest run",
+    "test:e2e": "node --test tests/e2e.test.mjs",
+    "db:migrate:local": "wrangler d1 migrations apply terviq-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply terviq-db --remote",
+    "seed:generate": "python3 scripts/seed/generate_seed.py",
+    "worker:dev": "wrangler dev --local --port 8787",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
+    "@types/node": "^20.19.43",
     "leaflet": "1.9.4",
     "lucide-react": "0.453.0",
     "react": "18.3.1",
@@ -22,7 +29,7 @@
     "recharts": "2.12.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20241022.0",
+    "@cloudflare/workers-types": "^5.20261223.1",
     "@types/leaflet": "1.9.12",
     "@types/react": "18.3.11",
     "@types/react-dom": "18.3.0",
@@ -33,6 +40,6 @@
     "typescript": "5.5.4",
     "vite": "5.4.8",
     "vitest": "2.1.2",
-    "wrangler": "^3.78.12"
+    "wrangler": "^4.86.0"
   }
 }

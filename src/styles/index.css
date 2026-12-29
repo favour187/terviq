@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { @apply font-sans; }
+  :focus-visible { outline: 3px solid #14A39C; outline-offset: 2px; }
+  h1, h2, h3 { text-wrap: balance; }
+}
+
+@layer components {
+  .skip-link { @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-navy-800 focus:px-4 focus:py-2 focus:text-white; }
+  .glass { @apply bg-white/80 backdrop-blur; }
+  .gradient-hero { background: radial-gradient(1200px 500px at 10% -10%, rgba(45,212,191,.25), transparent 60%), radial-gradient(900px 500px at 100% 0%, rgba(109,74,255,.18), transparent 55%), linear-gradient(180deg, #0B1F3A 0%, #13305A 100%); }
+  .tab-active { @apply bg-navy-800 text-white; }
+}
+
+/* High contrast mode */
+.high-contrast body, .high-contrast { --tw-contrast: 1; }
+.high-contrast .text-slate-600, .high-contrast .text-slate-700, .high-contrast .text-slate-500 { color: #111827 !important; }
+.high-contrast .border-navy-100 { border-color: #0B1F3A !important; }
+.high-contrast .shadow-card { box-shadow: none !important; }
+.high-contrast .bg-offwhite { background: #ffffff !important; }
+
+/* Reduced motion */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+.leaflet-container { font-family: inherit; border-radius: 1rem; }
