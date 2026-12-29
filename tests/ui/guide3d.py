@@ -24,7 +24,7 @@ with sync_playwright() as p:
     page.fill("#email", "amina@terviq.demo"); page.fill("#password", PW); page.click("button[type=submit]")
     page.wait_for_url(lambda u: "/app" in u, timeout=20000)
 
-    page.goto(f"{BASE}/app/guide"); page.wait_for_load_state("networkidle")
+    page.goto(f"{BASE}/app/guide"); page.wait_for_load_state("load")
     check("guide page has heading", page.locator("h1").count() > 0)
     page.wait_for_function("() => !document.body.innerText.includes('Loading the body model')", timeout=90000)
     check("body model loaded", True)
@@ -49,7 +49,7 @@ with sync_playwright() as p:
     check("inside toggle on", page.get_by_label("Show inside (organs)").is_checked())
 
     page.get_by_role("button", name="Next: Heart selected").click()
-    page.get_by_role("button", name="Fever or feeling hot").click()
+    page.get_by_role("button", name="Fever or chills").click()
     page.get_by_role("button", name="Next", exact=True).click()
     page.fill("#age", "34")
     page.get_by_role("button", name="Next", exact=True).click()
@@ -64,7 +64,7 @@ with sync_playwright() as p:
     m.goto(f"{BASE}/login")
     m.fill("#email", "amina@terviq.demo"); m.fill("#password", PW); m.click("button[type=submit]")
     m.wait_for_url(lambda u: "/app" in u, timeout=20000)
-    m.goto(f"{BASE}/app/guide"); m.wait_for_load_state("networkidle")
+    m.goto(f"{BASE}/app/guide"); m.wait_for_load_state("load")
     overflow = m.evaluate("document.documentElement.scrollWidth > window.innerWidth")
     check("mobile guide no horizontal overflow", not overflow, "page wider than viewport")
     m.screenshot(path=os.path.join(SHOTS, "guide_mobile.png"))

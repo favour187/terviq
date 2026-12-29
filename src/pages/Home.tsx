@@ -48,7 +48,7 @@ export default function Home() {
       {pending > 0 && (
         <div role="status" className="flex flex-wrap items-center justify-between gap-3 rounded-xl2 border border-amber-200 bg-amber-50 p-4 text-navy-800">
           <span>{pending} caregiver request{pending > 1 ? "s are" : " is"} waiting for your approval.</span>
-          <Link className="font-semibold underline" to="/app/passport">Review in your passport</Link>
+          <Link className="inline-flex min-h-[44px] items-center font-semibold underline" to="/app/passport">Review in your passport</Link>
         </div>
       )}
 
@@ -89,7 +89,7 @@ export default function Home() {
           {!care ? <p className="text-slate-800">Loading your care plan…</p> : care.items.length === 0 ? (
             <div className="rounded-xl bg-navy-50 p-5">
               <p className="text-navy-800">No care items yet. Build a plan from pregnancy, child or prevention checks, and each date gets a reminder.</p>
-              <Link className="mt-3 inline-flex items-center gap-2 font-semibold text-teal-700 underline" to="/app/care-plans">Build my care plan <ArrowRight size={16} aria-hidden="true" /></Link>
+              <Link className="mt-3 inline-flex min-h-[44px] items-center gap-2 font-semibold text-teal-700 underline" to="/app/care-plans">Build my care plan <ArrowRight size={16} aria-hidden="true" /></Link>
             </div>
           ) : (
             <ul className="grid gap-3 md:grid-cols-2">
@@ -102,7 +102,7 @@ export default function Home() {
               ))}
             </ul>
           )}
-          <div className="mt-4"><Link to="/app/care-plans" className="font-semibold text-teal-700 underline">See all care plans</Link></div>
+          <div className="mt-4"><Link to="/app/care-plans" className="inline-flex min-h-[44px] items-center font-semibold text-teal-700 underline">See all care plans</Link></div>
         </Card>
 
         <Card title="Ask Terviq where to go">
@@ -130,7 +130,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-          ) : <p className="text-slate-800">No upcoming appointments. <Link className="font-semibold text-teal-700 underline" to="/app/discover">Find care</Link>.</p>}
+          ) : <p className="text-slate-800">No upcoming appointments. <Link className="inline-flex min-h-[44px] items-center font-semibold text-teal-700 underline" to="/app/discover">Find care</Link>.</p>}
         </Card>
 
         <Card title="Reminders">
@@ -149,7 +149,7 @@ export default function Home() {
               {j.events.slice(0, 5).map((e) => <li key={e.id} className="flex gap-2"><ShieldCheck size={16} className="mt-0.5 shrink-0 text-teal-700" aria-hidden="true" /><span>{e.title} <span className="text-slate-700">· {dateTimeLagos(e.created_at)}</span></span></li>)}
             </ul>
           )}
-          <div className="mt-4 flex items-center gap-2 text-sm text-slate-800"><UserCheck size={16} aria-hidden="true" /> <Link to="/app/passport" className="font-semibold text-teal-700 underline">Review sharing and consent</Link></div>
+          <div className="mt-4 flex items-center gap-2 text-sm text-slate-800"><UserCheck size={16} aria-hidden="true" /> <Link to="/app/passport" className="inline-flex min-h-[44px] items-center font-semibold text-teal-700 underline">Review sharing and consent</Link></div>
         </Card>
       </div>
       

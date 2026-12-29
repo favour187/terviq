@@ -116,7 +116,7 @@ export default function Layout(): ReactNode {
 
       {user && (
         <aside aria-label="Sidebar" className="fixed inset-y-0 left-0 hidden w-64 flex-col border-r border-navy-100 bg-white lg:flex">
-          <div className="px-5 pb-4 pt-6"><Link to="/app" aria-label="Terviq home" className="inline-block rounded-lg focus-visible:outline-teal-600"><Logo /></Link></div>
+          <div className="px-5 pb-4 pt-6"><Link to="/app" aria-label="Terviq home" className="inline-flex min-h-[44px] items-center rounded-lg focus-visible:outline-teal-600"><Logo /></Link></div>
           <div className="px-5 pb-4"><span className="inline-flex rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800">{ROLE_LABEL[user.role]}</span></div>
           <nav aria-label="Main" className="flex-1 overflow-y-auto px-3"><NavList items={items} /></nav>
           <div className="space-y-3 border-t border-navy-100 p-4">
@@ -131,8 +131,8 @@ export default function Layout(): ReactNode {
       <div className={cx("flex min-h-screen flex-col", user && "lg:pl-64")}>
         <header className="sticky top-0 z-30 border-b border-navy-100 bg-white/95 backdrop-blur">
           <div className="flex items-center gap-3 px-4 py-3 md:px-8">
-            {!user && <Link to="/" aria-label="Terviq home" className="rounded-lg focus-visible:outline-teal-600"><Logo /></Link>}
-            {user && <Link to="/app" aria-label="Terviq home" className="rounded-lg focus-visible:outline-teal-600 lg:hidden"><Logo /></Link>}
+            {!user && <Link to="/" aria-label="Terviq home" className="inline-flex min-h-[44px] items-center rounded-lg focus-visible:outline-teal-600"><Logo /></Link>}
+            {user && <Link to="/app" aria-label="Terviq home" className="inline-flex min-h-[44px] items-center rounded-lg focus-visible:outline-teal-600 lg:hidden"><Logo /></Link>}
             <div className="ml-auto flex items-center gap-2">
               {user && <div className="hidden xl:block"><DisplayControls /></div>}
               {user ? (

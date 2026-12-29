@@ -22,7 +22,7 @@ def login(page):
     page.fill("#password", PW)
     page.click("button[type=submit]")
     page.wait_for_url(lambda u: "/app" in u, timeout=30000)
-    page.wait_for_load_state("networkidle")
+    page.wait_for_load_state("load")
 
 with sync_playwright() as p:
     browser = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
@@ -38,7 +38,7 @@ with sync_playwright() as p:
         check(f"nav has {label}", label in nav, f"nav: {nav[:12]}")
 
     page.goto(f"{BASE}/app")
-    page.wait_for_load_state("networkidle")
+    page.wait_for_load_state("load")
     check("overview shows upcoming care", page.get_by_role("heading", name="Upcoming care").count() > 0)
 
     go(page, "/app/maternal")
