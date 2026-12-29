@@ -4,6 +4,7 @@ import { api } from "../lib/api";
 import { useAuth } from "../lib/auth";
 import { Alert, Button, Card, Input, PageHeader, Badge } from "../components/ui";
 import { dateLagos, dateTimeLagos } from "../lib/format";
+import { loadCare, dueLabel, MODULE_LABEL, type CareItem } from "../lib/careData";
 
 interface Journey { events: { id: string; title: string; created_at: string; kind: string }[]; appointments: { id: string; facility_name: string; status: string; requested_for: string | null; scheduled_for: string | null }[]; reminders: { id: string; title: string; due_at: string; status: string }[]; }
 
@@ -20,9 +21,11 @@ export default function Home() {
   const [q, setQ] = useState("");
   const [answer, setAnswer] = useState<{ answer: string; go: string } | null>(null);
   const [pending, setPending] = useState(0);
+  const [care, setCare] = useState<{ today: string; items: CareItem[] } | null>(null);
 
   useEffect(() => {
     api<Journey>("/api/journey").then(setJ).catch(() => setJ(null));
+    loadCare(null).then((c) => setCare({ today: c.today, items: c.items.filter((i) => i.status === "open").slice(0, 4) })).catch(() => setCare({ today: "", items: [] }));
     api<{ links: { status: string }[] }>("/api/links").then((r) => setPending(r.links.filter((l) => l.status === "pending").length)).catch(() => {});
   }, []);
 
@@ -47,6 +50,24 @@ export default function Home() {
             <p className="mt-2 text-slate-700">{t.d}</p>
           </Link>
         ))}
+      </div>
+
+      <div className="mt-8">
+        <Card title="Upcoming care">
+          {!care ? <p className="text-slate-700">Loading your care plan…</p> : care.items.length === 0 ? (
+            <p className="text-slate-700">Nothing scheduled yet. <Link className="font-semibold text-teal-700 underline" to="/app/care-plans">Build a plan</Link> from pregnancy, child or prevention checks.</p>
+          ) : (
+            <ul className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+              {care.items.map((it) => (
+                <li key={it.id} className="rounded-xl border border-navy-100 p-4">
+                  <Badge tone="neutral">{MODULE_LABEL[it.module]}</Badge>
+                  <p className="mt-2 font-semibold text-navy-800">{it.title}</p>
+                  <p className="text-sm text-slate-800">{dueLabel(care.today, it.dueOn)}</p>
+                </li>
+              ))}
+            </ul>
+          )}
+        </Card>
       </div>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-3">

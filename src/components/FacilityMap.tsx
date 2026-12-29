@@ -5,7 +5,7 @@ import "leaflet/dist/leaflet.css";
 
 export interface MapPoint { id: string; name: string; lat: number; lng: number; tone?: "eligible" | "partial" | "ineligible" | "neutral"; label?: string; }
 
-const TONE: Record<string, string> = { eligible: "#1F7A6E", partial: "#8A5A00", ineligible: "#9B2C2C", neutral: "#12263F" };
+const TONE: Record<string, string> = { eligible: "#087F78", partial: "#B45309", ineligible: "#B91C1C", neutral: "#102A43" };
 
 function Fit({ points }: { points: MapPoint[] }) {
   const map = useMap();

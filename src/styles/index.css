@@ -12,13 +12,13 @@
 @layer components {
   .skip-link { @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-navy-800 focus:px-4 focus:py-2 focus:text-white; }
   .glass { @apply bg-white/80 backdrop-blur; }
-  .gradient-hero { background: radial-gradient(1200px 500px at 10% -10%, rgba(45,212,191,.25), transparent 60%), radial-gradient(900px 500px at 100% 0%, rgba(109,74,255,.18), transparent 55%), linear-gradient(180deg, #12263F 0%, #13305A 100%); }
+  .gradient-hero { background: radial-gradient(1200px 500px at 10% -10%, rgba(45,212,191,.25), transparent 60%), radial-gradient(900px 500px at 100% 0%, rgba(109,74,255,.18), transparent 55%), linear-gradient(180deg, #102A43 0%, #13305A 100%); }
   .tab-active { @apply bg-navy-800 text-white; }
 }
 
 .high-contrast body, .high-contrast { --tw-contrast: 1; }
 .high-contrast .text-slate-600, .high-contrast .text-slate-700, .high-contrast .text-slate-500 { color: #111827 !important; }
-.high-contrast .border-navy-100 { border-color: #12263F !important; }
+.high-contrast .border-navy-100 { border-color: #102A43 !important; }
 .high-contrast .shadow-card { box-shadow: none !important; }
 .high-contrast .bg-offwhite { background: #ffffff !important; }
 

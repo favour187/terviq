@@ -7,21 +7,25 @@ import type { ReactNode } from "react";
 
 const NAV: Record<Role, { to: string; label: string }[]> = {
   patient: [
-    { to: "/app", label: "Home" },
-    { to: "/app/discover", label: "Find care" },
-    { to: "/app/communicate", label: "Communicate" },
-    { to: "/app/guide", label: "Care guide" },
-    { to: "/app/prepare", label: "Prepare" },
-    { to: "/app/journey", label: "My journey" },
-    { to: "/app/passport", label: "Passport" },
+    { to: "/app", label: "Overview" },
+    { to: "/app/discover", label: "Find Care" },
+    { to: "/app/body", label: "3D Body Map" },
+    { to: "/app/maternal", label: "Maternal & Child Health" },
+    { to: "/app/prevention", label: "Prevention" },
+    { to: "/app/passport", label: "Health Passport" },
+    { to: "/app/care-plans", label: "My Care Plans" },
+    { to: "/app/communicate", label: "Messages" },
+    { to: "/app/settings", label: "Settings" },
   ],
   caregiver: [
     { to: "/app/caregiver", label: "My patients" },
-    { to: "/app/discover", label: "Find care" },
-    { to: "/app/communicate", label: "Communicate" },
-    { to: "/app/guide", label: "Care guide" },
-    { to: "/app/prepare", label: "Prepare" },
-    { to: "/app/journey", label: "Journey" },
+    { to: "/app/discover", label: "Find Care" },
+    { to: "/app/body", label: "3D Body Map" },
+    { to: "/app/maternal", label: "Maternal & Child Health" },
+    { to: "/app/prevention", label: "Prevention" },
+    { to: "/app/care-plans", label: "My Care Plans" },
+    { to: "/app/communicate", label: "Messages" },
+    { to: "/app/settings", label: "Settings" },
   ],
   provider: [
     { to: "/app/provider", label: "Dashboard" },
@@ -42,7 +46,7 @@ function Logo({ small }: { small?: boolean }) {
   return (
     <span className="inline-flex items-center gap-2 font-bold tracking-tight">
       <svg width={small ? 26 : 32} height={small ? 26 : 32} viewBox="0 0 64 64" aria-hidden="true">
-        <rect width="64" height="64" rx="16" fill="#12263F" />
+        <rect width="64" height="64" rx="16" fill="#102A43" />
         <path d="M14 20h36v6H36v22h-8V26H14z" fill="#2A9D8F" />
       </svg>
       <span className="text-navy-800">Terviq</span>

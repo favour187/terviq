@@ -10,7 +10,7 @@ export const STATUS_TEXT: Record<string, string> = {
 };
 
 export function ScoreRing({ score }: { score: number }) {
-  const tone = score >= 70 ? "#1F7A6E" : score >= 45 ? "#8A5A00" : "#9B2C2C";
+  const tone = score >= 70 ? "#087F78" : score >= 45 ? "#B45309" : "#B91C1C";
   return (
     <div className="flex h-16 w-16 flex-none items-center justify-center rounded-full text-lg font-bold text-white" style={{ background: tone }} aria-label={`Match score ${score} out of 100`}>
       {score}

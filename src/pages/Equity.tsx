@@ -17,7 +17,7 @@ interface Eq {
   limitations: string[];
 }
 
-const COLORS = ["#1F7A6E", "#8A5A00", "#5B3FA0", "#9B2C2C", "#12263F"];
+const COLORS = ["#087F78", "#B45309", "#5B3FA0", "#B91C1C", "#102A43"];
 
 export default function Equity() {
   const [d, setD] = useState<Eq | null>(null);
@@ -74,13 +74,13 @@ export default function Equity() {
           <div className="h-[340px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={d.byService} layout="vertical" margin={{ left: 20, right: 20 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#DCE6EC" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#D9E2EC" />
                 <XAxis type="number" allowDecimals={false} />
                 <YAxis dataKey="name" type="category" width={170} tick={{ fontSize: 12 }} />
                 <Tooltip />
                 <Legend />
-                <Bar dataKey="facilitiesOffering" name="Facilities offering (inferred unless confirmed)" fill="#1F7A6E" radius={[0, 6, 6, 0]} />
-                <Bar dataKey="areasWithoutNearbyFacility" name="Areas with no facility within 5 km" fill="#9B2C2C" radius={[0, 6, 6, 0]} />
+                <Bar dataKey="facilitiesOffering" name="Facilities offering (inferred unless confirmed)" fill="#087F78" radius={[0, 6, 6, 0]} />
+                <Bar dataKey="areasWithoutNearbyFacility" name="Areas with no facility within 5 km" fill="#B91C1C" radius={[0, 6, 6, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -90,7 +90,7 @@ export default function Equity() {
           <div className="h-[300px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={d.byService}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#DCE6EC" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#D9E2EC" />
                 <XAxis dataKey="name" tick={{ fontSize: 11 }} interval={0} angle={-25} textAnchor="end" height={90} />
                 <YAxis allowDecimals={false} />
                 <Tooltip />
@@ -105,15 +105,15 @@ export default function Equity() {
           <div className="h-[300px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={d.areas.slice(0, 12)}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#DCE6EC" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#D9E2EC" />
                 <XAxis dataKey="area" tick={{ fontSize: 11 }} interval={0} angle={-30} textAnchor="end" height={70} />
                 <YAxis allowDecimals={false} />
                 <Tooltip />
                 <Legend />
-                <Bar dataKey="wheelchairNeeds" name="Wheelchair need" fill="#1F7A6E" />
-                <Bar dataKey="languageNeeds" name="Language need" fill="#8A5A00" />
-                <Bar dataKey="costBarriers" name="Cost barrier" fill="#9B2C2C" />
-                <Bar dataKey="noMatch" name="No suitable match" fill="#12263F" />
+                <Bar dataKey="wheelchairNeeds" name="Wheelchair need" fill="#087F78" />
+                <Bar dataKey="languageNeeds" name="Language need" fill="#B45309" />
+                <Bar dataKey="costBarriers" name="Cost barrier" fill="#B91C1C" />
+                <Bar dataKey="noMatch" name="No suitable match" fill="#102A43" />
               </BarChart>
             </ResponsiveContainer>
           </div>

@@ -5,6 +5,7 @@ import * as pat from "./routes/patient";
 import * as prov from "./routes/provider";
 import * as adm from "./routes/admin";
 import { guide } from "./routes/guide";
+import * as care from "./routes/care";
 
 type Handler = (req: Request, url: URL, env: Env, p: string[]) => Promise<Response>;
 interface Route { method: string; re: RegExp; h: Handler; }
@@ -46,6 +47,12 @@ const routes: Route[] = [
   r("GET", "/api/links", async (req, _u, env) => pat.listLinks(req, env)),
   r("POST", "/api/links", async (req, _u, env) => pat.requestLink(req, env)),
   r("PATCH", "/api/links/:id", async (req, _u, env, p) => pat.updateLink(req, p[0], env)),
+  r("GET", "/api/care", async (req, url, env) => care.getCare(req, url, env)),
+  r("PUT", "/api/care/profile", async (req, _u, env) => care.putProfile(req, env)),
+  r("POST", "/api/care/generate", async (req, _u, env) => care.generatePlan(req, env)),
+  r("POST", "/api/care/items", async (req, _u, env) => care.addCustomItem(req, env)),
+  r("PATCH", "/api/care/items/:id", async (req, _u, env, p) => care.updateItem(req, p[0], env)),
+  r("POST", "/api/care/vaccinations", async (req, _u, env) => care.addVaccination(req, env)),
   r("GET", "/api/caregiver/patients", async (req, _u, env) => pat.caregiverPatients(req, env)),
 
   r("GET", "/api/provider/referrals", async (req, _u, env) => prov.listReferrals(req, env)),

@@ -1,8 +1,8 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 
-export interface Prefs { textScale: 100 | 115 | 130 | 150; highContrast: boolean; reducedMotion: boolean; speechRate: number; }
+export interface Prefs { textScale: 100 | 115 | 130 | 150; highContrast: boolean; reducedMotion: boolean; speechRate: number; lowBandwidth: boolean; country: string; }
 const KEY = "terviq.prefs";
-const DEFAULTS: Prefs = { textScale: 100, highContrast: false, reducedMotion: false, speechRate: 0.95 };
+const DEFAULTS: Prefs = { textScale: 100, highContrast: false, reducedMotion: false, speechRate: 0.95, lowBandwidth: false, country: "NG" };
 
 const Ctx = createContext<{ prefs: Prefs; setPrefs: (p: Partial<Prefs>) => void }>({ prefs: DEFAULTS, setPrefs: () => {} });
 

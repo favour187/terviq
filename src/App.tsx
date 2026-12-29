@@ -6,6 +6,11 @@ import Layout from "./components/Layout";
 import { Spinner } from "./components/ui";
 import Landing from "./pages/Landing";
 import CareGuide from "./pages/CareGuide";
+import BodyMapPage from "./pages/BodyMapPage";
+import MaternalChild from "./pages/MaternalChild";
+import Prevention from "./pages/Prevention";
+import CarePlans from "./pages/CarePlans";
+import Settings from "./pages/Settings";
 import Login from "./pages/Login";
 import Demo from "./pages/Demo";
 import SharedSummary from "./pages/SharedSummary";
@@ -46,6 +51,11 @@ export default function App() {
         <Route path="/app/communicate" element={<Protected roles={["patient", "caregiver"]}><Communicate /></Protected>} />
         <Route path="/app/passport" element={<Protected roles={["patient"]}><Passport /></Protected>} />
         <Route path="/app/guide" element={<Protected roles={["patient", "caregiver"]}><CareGuide /></Protected>} />
+        <Route path="/app/body" element={<Protected roles={["patient", "caregiver"]}><BodyMapPage /></Protected>} />
+        <Route path="/app/maternal" element={<Protected roles={["patient", "caregiver"]}><MaternalChild /></Protected>} />
+        <Route path="/app/prevention" element={<Protected roles={["patient", "caregiver"]}><Prevention /></Protected>} />
+        <Route path="/app/care-plans" element={<Protected roles={["patient", "caregiver"]}><CarePlans /></Protected>} />
+        <Route path="/app/settings" element={<Protected roles={["patient", "caregiver"]}><Settings /></Protected>} />
         <Route path="/app/prepare" element={<Protected roles={["patient", "caregiver"]}><Prepare /></Protected>} />
         <Route path="/app/journey" element={<Protected roles={["patient", "caregiver"]}><Journey /></Protected>} />
         <Route path="/app/caregiver" element={<Protected roles={["caregiver", "patient"]}><Caregiver /></Protected>} />

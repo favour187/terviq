@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
 import { api, ApiError } from "../lib/api";
 import { useAuth } from "../lib/auth";
@@ -18,7 +19,10 @@ interface FacilityList { count: number; total: number; results: { facility: Faci
 export default function Discover() {
   const { user } = useAuth();
   const nav = useNavigate();
-  const [service, setService] = useState("primary_care");
+  const [params] = useSearchParams();
+  const [service, setService] = useState(() => (SERVICES.some((x) => x.code === params.get("service")) ? (params.get("service") as string) : "primary_care"));
+  const [geo, setGeo] = useState<{ lat: number; lng: number } | null>(null);
+  const [geoMsg, setGeoMsg] = useState<string | null>(null);
   const [area, setArea] = useState("Garki");
   const [maxKm, setMaxKm] = useState(15);
   const [wheelchair, setWheelchair] = useState(false);
@@ -35,7 +39,18 @@ export default function Discover() {
   const [err, setErr] = useState<string | null>(null);
   const { patient, ready, picker } = usePatient("prep");
 
-  const center = useMemo(() => AREAS.find((a) => a.name === area) ?? AREAS[0], [area]);
+  const areaCenter = useMemo(() => AREAS.find((a) => a.name === area) ?? AREAS[0], [area]);
+  const center = geo ?? areaCenter;
+
+  function useMyLocation() {
+    setGeoMsg(null);
+    if (!navigator.geolocation) return setGeoMsg("This browser cannot share your location. Pick an area instead.");
+    navigator.geolocation.getCurrentPosition(
+      (pos) => { setGeo({ lat: pos.coords.latitude, lng: pos.coords.longitude }); setGeoMsg("Using your location for distances. It is not stored."); },
+      () => setGeoMsg("Location was not shared. Pick an area instead."),
+      { enableHighAccuracy: false, timeout: 10_000, maximumAge: 300_000 },
+    );
+  }
   const serviceName = SERVICES.find((s) => s.code === service)?.name ?? service;
 
   async function run() {
@@ -82,7 +97,9 @@ export default function Discover() {
               {SERVICES.map((s) => <option key={s.code} value={s.code}>{s.name}</option>)}
             </Select>
           </Field>
-          <Field id="area" label="Where you are (approximate area)" hint="Used to measure distance. Terviq doesn't track your location.">
+          <Field id="area" label="Where you are" hint="Used to measure distance. Your location is used only for this search, and only if you allow it.">
+            <div className="mb-2 flex flex-wrap items-center gap-2"><button type="button" onClick={useMyLocation} className="min-h-[44px] rounded-xl border-2 border-navy-100 bg-white px-4 font-semibold text-navy-800 hover:border-teal-600">Use my location</button>{geo && <button type="button" onClick={() => { setGeo(null); setGeoMsg(null); }} className="min-h-[44px] rounded-xl px-3 font-semibold text-navy-800 underline">Use area instead</button>}</div>
+            {geoMsg && <p role="status" className="mb-2 text-sm text-slate-800">{geoMsg}</p>}
             <Select id="area" value={area} onChange={(e) => setArea(e.target.value)}>
               {AREAS.map((a) => <option key={a.name} value={a.name}>{a.name}</option>)}
             </Select>
