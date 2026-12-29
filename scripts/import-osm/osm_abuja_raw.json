@@ -1,0 +1,1491 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T08:44:35Z",
+    "timestamp_areas_base": "2026-12-28T05:15:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  ,
+    "note": "Served by backend: Overpass2"},
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4239597167,
+  "lat": 9.0649094,
+  "lon": 7.4246563,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Bridge Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 5630743521,
+  "lat": 8.9901462,
+  "lon": 7.5038314,
+  "tags": {
+    "addr:housenumber": "Plot 147",
+    "addr:street": "PLOT 147, Zone A, Apo Resettlement",
+    "amenity": "pharmacy",
+    "email": "contact@Sfourng.com",
+    "name": "SFOUR HEALTH SERVICES LTD",
+    "name:ru": "ЭСФОР ХЕЛЬСЯ СЕРВИСИС ЛТД",
+    "opening_hours": "24/7",
+    "website": "http://www.sfourng.com"
+  }
+},
+{
+  "type": "node",
+  "id": 5683475721,
+  "lat": 8.9901152,
+  "lon": 7.5038421,
+  "tags": {
+    "addr:housenumber": "PLOT 147",
+    "addr:street": "PLOT 147 , APO RESETTLEMENT ZONE A , APO",
+    "amenity": "pharmacy",
+    "email": "contact@sfourng.com",
+    "name": "SFOUR HEALTH SERVICES LTD",
+    "name:ru": "ЭСФОР ХЕЛЬСЯ СЕРВИСИС ЛТД",
+    "opening_hours": "24/7",
+    "website": "http://www.sfourng.com"
+  }
+},
+{
+  "type": "node",
+  "id": 5738249266,
+  "lat": 9.0440228,
+  "lon": 7.4636663,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Skylark Pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 7780898985,
+  "lat": 9.0825399,
+  "lon": 7.4079059,
+  "tags": {
+    "amenity": "clinic",
+    "name": "EHA Clinics"
+  }
+},
+{
+  "type": "node",
+  "id": 8415816450,
+  "lat": 9.0764303,
+  "lon": 7.4624923,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Tonia Pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 9178582634,
+  "lat": 8.9954916,
+  "lon": 7.4250452,
+  "tags": {
+    "addr:street": "Opposite Selestial Church, Galadimawa",
+    "amenity": "clinic",
+    "emergency": "yes",
+    "healthcare": "clinic",
+    "name": "Classic Symbols Diagnostic Ltd Medical Centre",
+    "operator": "Classic Symbols Diagnostic Ltd",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "2",
+    "staff_count:nurses": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 9279926739,
+  "lat": 8.9921388,
+  "lon": 7.4266663,
+  "tags": {
+    "amenity": "pharmacy",
+    "beds": "0",
+    "emergency": "no",
+    "healthcare": "pharmacy",
+    "name": "God's Will Ogbonna Medical Complex",
+    "opening_hours": "07:00-22:00",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "0",
+    "staff_count:nurses": "0"
+  }
+},
+{
+  "type": "node",
+  "id": 9280067081,
+  "lat": 8.9996767,
+  "lon": 7.4816235,
+  "tags": {
+    "addr:city": "ABUJA",
+    "addr:housenumber": "648",
+    "addr:street": "Apo Legislative Quarters, 648 Franca Afegbua Crescent, Off Samuel Jereton Mariere Road Beside Bestway Luxury Suite, Extension, Zone E, Abuja",
+    "amenity": "hospital",
+    "email": "customerexperience@eyefoundationhospital.com",
+    "emergency": "yes",
+    "fixme": "bad addr:street",
+    "healthcare": "hospital",
+    "healthcare:speciality": "ophthalmology",
+    "name": "Eye Foundation Hospital",
+    "operator:type": "private",
+    "phone": "+23492918750"
+  }
+},
+{
+  "type": "node",
+  "id": 9280131048,
+  "lat": 8.9914203,
+  "lon": 7.4261180,
+  "tags": {
+    "amenity": "pharmacy",
+    "emergency": "no",
+    "healthcare": "pharmacy",
+    "name": "Medicine & Stores",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society"
+  }
+},
+{
+  "type": "node",
+  "id": 9866201633,
+  "lat": 8.8246443,
+  "lon": 7.5798691,
+  "tags": {
+    "amenity": "pharmacy",
+    "beds": "0",
+    "check_date:opening_hours": "2026-12-19",
+    "dispensing": "yes",
+    "emergency": "yes",
+    "healthcare": "pharmacy",
+    "name": "Enord pharmacy",
+    "opening_hours": "Mo-Sa 08:00-21:00",
+    "operator:type": "private",
+    "staff_count:nurses": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10097309846,
+  "lat": 8.8289760,
+  "lon": 7.5728458,
+  "tags": {
+    "amenity": "pharmacy",
+    "beds": "1",
+    "dispensing": "yes",
+    "emergency": "no",
+    "healthcare": "pharmacy",
+    "name": "Reference health",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "0",
+    "staff_count:nurses": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 10225180592,
+  "lat": 9.1417835,
+  "lon": 7.3722971,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Taonet Pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 10225203983,
+  "lat": 9.1431534,
+  "lon": 7.3766344,
+  "tags": {
+    "healthcare": "laboratory",
+    "name": "Beulah Ultrasound Scan Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 10225217886,
+  "lat": 9.1416842,
+  "lon": 7.3726191,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Primary Health Care Center Dutse Alhaji"
+  }
+},
+{
+  "type": "node",
+  "id": 10225283918,
+  "lat": 9.1395191,
+  "lon": 7.3693753,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Tarei Pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 10225366710,
+  "lat": 9.1468464,
+  "lon": 7.3706404,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Berith Specialist Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 10262271042,
+  "lat": 9.0854412,
+  "lon": 7.5272531,
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:street": "Off Dame Patience Str",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "NOOWA Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 10538958071,
+  "lat": 9.0082581,
+  "lon": 7.4031832,
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:housenumber": "Plot 606 Cadastral Zone Behind Nationa Judicial Institute",
+    "addr:street": "Emeritus Umaru Shehu Avenue",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;internal;paediatrics;radiology;surgery;urology;cardiology;physiotherapy;ophthalmology;gynaecology;neurology;dentist;otolaryngology;psychiatry;orthopaedics",
+    "name": "Baze University Hospital",
+    "operator": "Baze Enterprises",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "node",
+  "id": 10550583552,
+  "lat": 8.8302583,
+  "lon": 7.5696951,
+  "tags": {
+    "addr:street": "Scc Junction",
+    "amenity": "pharmacy",
+    "beds": "0",
+    "check_date:opening_hours": "2026-12-19",
+    "emergency": "no",
+    "healthcare": "pharmacy",
+    "name": "Ezanol Pharmacy ltd",
+    "opening_hours": "Mo-Sa 07:00-21:00",
+    "operator": "Ezanol Pharmacy ltd",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:nurses": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10739573303,
+  "lat": 9.0160281,
+  "lon": 7.4224538,
+  "tags": {
+    "addr:street": "Close to nipco",
+    "amenity": "clinic",
+    "emergency": "no",
+    "healthcare": "clinic",
+    "name": "Primary health care center",
+    "operator:type": "government",
+    "source": "Nigerian Red Cross Society"
+  }
+},
+{
+  "type": "node",
+  "id": 10739619216,
+  "lat": 9.0166476,
+  "lon": 7.4224001,
+  "tags": {
+    "addr:street": "Opposite AEDC office",
+    "amenity": "pharmacy",
+    "emergency": "no",
+    "healthcare": "pharmacy",
+    "name": "RX pharmacy",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society"
+  }
+},
+{
+  "type": "node",
+  "id": 10739640843,
+  "lat": 9.0178786,
+  "lon": 7.4215030,
+  "tags": {
+    "amenity": "clinic",
+    "beds": "0",
+    "healthcare": "clinic",
+    "name": "Diagnoroy Consult ltd",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "0",
+    "staff_count:nurses": "0"
+  }
+},
+{
+  "type": "node",
+  "id": 10739640844,
+  "lat": 9.0173179,
+  "lon": 7.4200083,
+  "tags": {
+    "addr:street": "Bio-Cycle Laboratory and diagnostic centre LTD, Kuchigoro off Musa Yar'adua Express way",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Bio-Cycle Laboratory",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society"
+  }
+},
+{
+  "type": "node",
+  "id": 10739640845,
+  "lat": 9.0199243,
+  "lon": 7.4195185,
+  "tags": {
+    "addr:city": "Kuchingoro",
+    "addr:street": "House 3, bio cycle street, off Ecwa Goodnews road",
+    "amenity": "clinic",
+    "beds": "8",
+    "emergency": "yes",
+    "healthcare": "clinic",
+    "name": "Bio cycle clinic",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "1",
+    "staff_count:nurses": "5"
+  }
+},
+{
+  "type": "node",
+  "id": 10739640847,
+  "lat": 9.0147856,
+  "lon": 7.4204888,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Mane Sol Pharmacy",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society"
+  }
+},
+{
+  "type": "node",
+  "id": 10750472007,
+  "lat": 8.9925415,
+  "lon": 7.4266102,
+  "tags": {
+    "addr:street": "Opposite Galadimawa Market, Galadimawa",
+    "amenity": "pharmacy",
+    "beds": "0",
+    "emergency": "no",
+    "healthcare": "pharmacy",
+    "name": "Ohbye Pharmacy Ltd.",
+    "operator": "Ohbye Limited",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "0",
+    "staff_count:nurses": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 10750539980,
+  "lat": 8.9956821,
+  "lon": 7.4237123,
+  "tags": {
+    "amenity": "pharmacy",
+    "emergency": "yes",
+    "healthcare": "pharmacy",
+    "name": "Prime Care Medicine Shop",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society"
+  }
+},
+{
+  "type": "node",
+  "id": 10750539981,
+  "lat": 8.9958329,
+  "lon": 7.4239426,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "White heart Pharmaceutical and Supermarket",
+    "shop": "convenience",
+    "source": "Nigerian Red Cross Society"
+  }
+},
+{
+  "type": "node",
+  "id": 10750704915,
+  "lat": 8.9923713,
+  "lon": 7.4272489,
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:street": "Before Aminu House Galadimawa, Off Airport Road",
+    "amenity": "clinic",
+    "emergency": "no",
+    "healthcare": "clinic",
+    "name": "Royal Health Care Galadimawa",
+    "operator": "RoyalHealth Care",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society"
+  }
+},
+{
+  "type": "node",
+  "id": 10759282336,
+  "lat": 8.9448755,
+  "lon": 7.4435052,
+  "tags": {
+    "amenity": "pharmacy",
+    "emergency": "no",
+    "healthcare": "pharmacy",
+    "name": "Keecee Pharmacy",
+    "source": "Nigerian Red Cross Society"
+  }
+},
+{
+  "type": "node",
+  "id": 10759291386,
+  "lat": 8.9392891,
+  "lon": 7.4288449,
+  "tags": {
+    "addr:city": "Federal Capital Territory",
+    "addr:street": "After Tiper Garage, Ketti Road, Sheretti, Kabusa",
+    "amenity": "clinic",
+    "beds": "6",
+    "emergency": "yes",
+    "healthcare": "clinic",
+    "name": "Wazobia Clinic and Maternity",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "2",
+    "staff_count:nurses": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10759291587,
+  "lat": 8.9423356,
+  "lon": 7.4408409,
+  "tags": {
+    "addr:street": "Sheretti lot 3",
+    "amenity": "clinic",
+    "beds": "6",
+    "emergency": "yes",
+    "healthcare": "clinic",
+    "name": "Primary Healthcare Clinic",
+    "operator": "MDGs",
+    "operator:type": "government",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:nurses": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10759309998,
+  "lat": 8.9496817,
+  "lon": 7.4413401,
+  "tags": {
+    "amenity": "clinic",
+    "beds": "6",
+    "emergency": "yes",
+    "healthcare": "clinic",
+    "name": "Kabusa Healthcare",
+    "operator:type": "government",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "1",
+    "staff_count:nurses": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 10759315274,
+  "lat": 8.9441907,
+  "lon": 7.4424563,
+  "tags": {
+    "amenity": "clinic",
+    "beds": "4",
+    "emergency": "yes",
+    "healthcare": "clinic",
+    "name": "Shadalafiya Primary Health Care",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "1",
+    "staff_count:nurses": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 11478728069,
+  "lat": 9.0712946,
+  "lon": 7.4689118,
+  "tags": {
+    "addr:housenumber": "29",
+    "addr:street": "Lingu Crescent",
+    "amenity": "pharmacy",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Skylark Pharmacy",
+    "opening_hours": "Mo-Sa 08:00-21:00",
+    "operator": "Skylark Pharmaceuticals & Chemical Co"
+  }
+},
+{
+  "type": "node",
+  "id": 11505516690,
+  "lat": 8.9702175,
+  "lon": 7.4373732,
+  "tags": {
+    "addr:city": "Abuja",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Cornemed Pharmacy and Stores"
+  }
+},
+{
+  "type": "node",
+  "id": 11576552394,
+  "lat": 9.1057007,
+  "lon": 7.4856653,
+  "tags": {
+    "addr:housenumber": "78",
+    "addr:street": "Ibrahim Babangida Boulevard",
+    "amenity": "pharmacy",
+    "name": "H-Medix pharmacy",
+    "opening_hours": "Mo-Sa 08:00-20:00; Su 15:00-19:00"
+  }
+},
+{
+  "type": "node",
+  "id": 11579199660,
+  "lat": 8.9850916,
+  "lon": 7.4459924,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2024-02-02",
+    "healthcare": "hospital",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Sunnyvale Hospitals",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11595519293,
+  "lat": 9.0530742,
+  "lon": 7.4792411,
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:street": "Mohammadu Buhari Way",
+    "amenity": "pharmacy",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Tonia Pharmacy Ltd."
+  }
+},
+{
+  "type": "node",
+  "id": 11795312540,
+  "lat": 8.9619997,
+  "lon": 7.4833662,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Ben Cee Divine Medical",
+    "opening_hours": "Mo-Sa 07:00-23:00; Su 10:00-23:00",
+    "phone": "+2348064362953, +2348086451956, +2349021015264"
+  }
+},
+{
+  "type": "node",
+  "id": 11813530403,
+  "lat": 8.9692656,
+  "lon": 7.2566194,
+  "tags": {
+    "addr:unit": "32",
+    "amenity": "pharmacy",
+    "level": "0",
+    "name": "ACE Health & Medical Stores",
+    "phone": "+234 907 561 3478"
+  }
+},
+{
+  "type": "node",
+  "id": 11845377300,
+  "lat": 9.0233563,
+  "lon": 7.4850454,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "H-Medix Pharmacy & Supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 11884210214,
+  "lat": 9.0837416,
+  "lon": 7.4702917,
+  "tags": {
+    "addr:housenumber": "17",
+    "addr:street": "Aminu Kano Crescent",
+    "brand": "Synlab",
+    "healthcare": "laboratory",
+    "healthcare:speciality": "clinical_pathology",
+    "level": "0",
+    "name": "Synlab",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-17:00; PH open \"9am to 5pm\"; Su 12:00-17:00",
+    "phone": "+234 700 079 6522",
+    "toilets": "yes",
+    "toilets:access": "customers",
+    "website": "https://synlab.com.ng/"
+  }
+},
+{
+  "type": "node",
+  "id": 12070359291,
+  "lat": 9.0149331,
+  "lon": 7.4076965,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Federal Medical Centre Abuja"
+  }
+},
+{
+  "type": "node",
+  "id": 12178748895,
+  "lat": 9.0612803,
+  "lon": 7.4685387,
+  "tags": {
+    "amenity": "pharmacy",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Zagbavi Pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 12178777204,
+  "lat": 9.0596188,
+  "lon": 7.4667062,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Conakry Street",
+    "amenity": "pharmacy",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Skylark Pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 13145027155,
+  "lat": 9.0407923,
+  "lon": 7.5054174,
+  "tags": {
+    "addr:street": "Otukpo Street",
+    "healthcare": "laboratory",
+    "name": "Echolab"
+  }
+},
+{
+  "type": "node",
+  "id": 13228902902,
+  "lat": 9.1016168,
+  "lon": 7.4728139,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Sixchys Pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 13289320133,
+  "lat": 9.0425912,
+  "lon": 7.4958224,
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:country": "NG",
+    "addr:postcode": "900247",
+    "addr:street": "Area 11, Alliance Hospital, 5 Malumfashi Cl, off Emeka Anyaoku Street, Garki",
+    "amenity": "dentist",
+    "contact:facebook": "https://www.facebook.com/novacaredentalclinic",
+    "description": "Novacare Dental & Maxillofacial Surgery offers expert dental services and surgical solutions for patients of all ages in Abuja. Our clinic provides general dentistry, braces, crowns, bridges, implants, root canals, and oral and maxillofacial surgery.",
+    "email": "novacaredentalabuja@gmail.com",
+    "healthcare": "dentist",
+    "healthcare:speciality": "dentist;dental_oral_maxillo_facial_surgery;dentistry",
+    "name": "Novacare Dental & Maxillofacial Surgery",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "0813 355 7279",
+    "website": "https://novacaredentalandmaxillofacial.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13791374635,
+  "lat": 9.0636131,
+  "lon": 7.4454925,
+  "tags": {
+    "addr:city": "Utako",
+    "addr:housenumber": "PLOT 201",
+    "addr:postcode": "900108",
+    "addr:street": "Ngozi Okonjo-Iweala Wy",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "NNPC MULTISPECIALTY HOSPITAL SERVICES",
+    "operator": "NNPC",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "node",
+  "id": 13977980359,
+  "lat": 9.0312445,
+  "lon": 7.5877644,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-06-30",
+    "healthcare": "hospital",
+    "name": "Blessed Trinity Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 13977980362,
+  "lat": 9.0317243,
+  "lon": 7.5885151,
+  "tags": {
+    "amenity": "clinic",
+    "check_date": "2026-06-30",
+    "healthcare": "clinic",
+    "name": "Evergreen Clinics & Maternity"
+  }
+},
+{
+  "type": "node",
+  "id": 13978285032,
+  "lat": 9.0438693,
+  "lon": 7.5888314,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-06-30",
+    "healthcare": "hospital",
+    "name": "New Hope Hospital & Maternity"
+  }
+},
+{
+  "type": "node",
+  "id": 14097018662,
+  "lat": 9.0612293,
+  "lon": 7.4180596,
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:housenumber": "523",
+    "addr:postcode": "900108",
+    "addr:street": "Sylvester U. Ugoh Crescent, Utako, Abuja 900108, Federal Capital Territory",
+    "description": "Gurara Medical Laboratory Ltd provides professional laboratory services for patients across Abuja.\nGet routine medical tests, infectious disease investigations, fertility screening, and convenient home sample collection.",
+    "email": "info@guraramedlab.com.ng",
+    "healthcare": "laboratory",
+    "healthcare:speciality": "blood_check;haematology;drug_testing;malaria_parasite_testing;hepatitis_b_and_c_screening;blood_cultures_and_swab_cultures;infection_screening;sti_screening;home_services",
+    "name": "Gurara Medical Laboratory Ltd",
+    "opening_hours": "Mo-Fr 9:00-17:00, Sat 10:00-16:00",
+    "phone": "08164177182",
+    "website": "https://guraramedlab.com.ng"
+  }
+},
+{
+  "type": "node",
+  "id": 14130641801,
+  "lat": 8.9513889,
+  "lon": 7.4733741,
+  "tags": {
+    "addr:housenumber": "32",
+    "addr:street": "Cadastral Zone C22, Apo-Kabusa",
+    "amenity": "hospital",
+    "check_date": "2026-08-28",
+    "check_date:opening_hours": "2026-08-28",
+    "contact:facebook": "amce_africa",
+    "contact:instagram": "amce_africa",
+    "email": "info@amce.net",
+    "healthcare": "hospital",
+    "internet_access": "wlan",
+    "name": "African Medical Centre of Excellence",
+    "opening_hours": "24/7",
+    "phone": "+2347073940063",
+    "website": "http://amce.net"
+  }
+},
+{
+  "type": "node",
+  "id": 14324894901,
+  "lat": 8.9409386,
+  "lon": 7.0873040,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Gwagwalada Town Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 14384352853,
+  "lat": 9.0004008,
+  "lon": 7.4638468,
+  "tags": {
+    "amenity": "pharmacy",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Maxcare Pharmacy & Supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 14511776806,
+  "lat": 9.0900318,
+  "lon": 7.4759554,
+  "tags": {
+    "amenity": "dentist",
+    "name": "Smile Dental Clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 98919901,
+  "center": {
+    "lat": 9.0407449,
+    "lon": 7.4617916
+  },
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "National Hospital Abuja",
+    "old_name": "National Hospital For Women And Children",
+    "operator": "Federal Government of Nigeria.",
+    "website": "https://www.nationalhospitalabuja.net/",
+    "wheelchair": "limited",
+    "wikidata": "Q6973410",
+    "wikipedia": "en:National Hospital, Abuja"
+  }
+},
+{
+  "type": "way",
+  "id": 299202483,
+  "center": {
+    "lat": 9.0628369,
+    "lon": 7.4689536
+  },
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:housenumber": "15",
+    "addr:street": "Conakry Street",
+    "alt_name": "Wuse General Hospital Zone 3",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Wuse General Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 435783757,
+  "center": {
+    "lat": 9.0863189,
+    "lon": 7.4718243
+  },
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "Buchanan Close",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Migration Health Assessment Center - Abuja"
+  }
+},
+{
+  "type": "way",
+  "id": 452837831,
+  "center": {
+    "lat": 8.9495701,
+    "lon": 7.0626868
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "University of Abuja Teaching Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 743724156,
+  "center": {
+    "lat": 8.9759561,
+    "lon": 7.2640724
+  },
+  "tags": {
+    "alt_name": "063 Nigerian Air Force Hospital",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;physiotherapy;gynaecology",
+    "name": "Nigerian Air Force (NAF) Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 780665713,
+  "center": {
+    "lat": 9.0704384,
+    "lon": 7.4865921
+  },
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:housenumber": "39",
+    "addr:street": "Adetokunbo Ademola Crescent, Wuse 2",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "paediatric_care;neonatal_intensive_care_unit;speech_therapy_clinic;paediatric_cardiology;dermatology;skin_care;fertility;women`s_health;antenatal;online_consultations",
+    "name": "Limi Children`s Hospital",
+    "operator:type": "private",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 795539582,
+  "center": {
+    "lat": 9.1573769,
+    "lon": 7.3409907
+  },
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:postcode": "901101",
+    "addr:street": "Okitipupa Crescent, Gado Nasko Road, Phase 4",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "gynaecology;dermatology;surgery;psychiatry;otolaryngology;ophthalmology;dentistry;paediatrics",
+    "level": "0",
+    "name": "Kubwa General Hospital",
+    "opening_hours": "24/7",
+    "operator": "FCT Hospitals Management Board",
+    "operator:type": "government",
+    "start_date": "1992",
+    "website": "https://kubwageneralhospital.ng/index.html"
+  }
+},
+{
+  "type": "way",
+  "id": 802565454,
+  "center": {
+    "lat": 9.0346475,
+    "lon": 7.4799288
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "name": "Dara Medical Clinic",
+    "operator": "Dara"
+  }
+},
+{
+  "type": "way",
+  "id": 802977817,
+  "center": {
+    "lat": 9.0594215,
+    "lon": 7.3913012
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Nizamiye Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 803683952,
+  "center": {
+    "lat": 8.9926834,
+    "lon": 7.4872273
+  },
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:housenumber": "2",
+    "addr:street": "Sam Mbakwe Street",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;orthopaedics;internal;dermatology;urology;surgery;clinic;physiotherapy;orthodontics;gynaecology;emergency",
+    "name": "CedarCrest Abuja Hospital",
+    "operator": "CedarCrest",
+    "phone": "+234 0809 515 7906",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 890077511,
+  "center": {
+    "lat": 9.0518543,
+    "lon": 7.5263579
+  },
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:housenumber": "2",
+    "addr:street": "Ajayi Crowther Road",
+    "building": "yes",
+    "email": "info@dnalabs.com.ng",
+    "healthcare": "laboratory",
+    "healthcare:speciality": "vaccination",
+    "name": "DNA Labs",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su 10:00-16:00",
+    "phone": "+23407034265048",
+    "website": "https://dnalabs.com.ng"
+  }
+},
+{
+  "type": "way",
+  "id": 926204439,
+  "center": {
+    "lat": 8.8296075,
+    "lon": 7.5728019
+  },
+  "tags": {
+    "addr:street": "Opposite chief Palace, Karshi",
+    "amenity": "clinic",
+    "beds": "6",
+    "building": "yes",
+    "emergency": "yes",
+    "healthcare": "clinic",
+    "name": "Primary Health Care Karshi",
+    "operator": "AMAC",
+    "operator:type": "public",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "1",
+    "staff_count:nurses": "15"
+  }
+},
+{
+  "type": "way",
+  "id": 942159048,
+  "center": {
+    "lat": 8.9922092,
+    "lon": 7.4259862
+  },
+  "tags": {
+    "amenity": "clinic",
+    "beds": "2",
+    "building": "yes",
+    "emergency": "yes",
+    "healthcare": "clinic",
+    "name": "Amac Primary Health Care Galadimawa",
+    "opening_hours": "08:00-17:00",
+    "opening_hours:emergency": "08:00-01:00",
+    "operator:type": "government",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "0",
+    "staff_count:nurses": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1055456337,
+  "center": {
+    "lat": 8.8258768,
+    "lon": 7.5704298
+  },
+  "tags": {
+    "amenity": "hospital",
+    "beds": "100",
+    "healthcare": "hospital",
+    "name": "Karshi General Hospital",
+    "operator:type": "government",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "10",
+    "staff_count:nurses": "30"
+  }
+},
+{
+  "type": "way",
+  "id": 1087447522,
+  "center": {
+    "lat": 9.0982566,
+    "lon": 7.4847645
+  },
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:housenumber": "22",
+    "addr:street": "Amazon Street",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Abuja Clinics Nigeria",
+    "website": "https://www.abujaclinics.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1132992485,
+  "center": {
+    "lat": 9.0395634,
+    "lon": 7.3556948
+  },
+  "tags": {
+    "healthcare": "centre",
+    "name": "Idu COVID-19 Isolation and Treatment Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1156984060,
+  "center": {
+    "lat": 8.9396658,
+    "lon": 7.4271509
+  },
+  "tags": {
+    "addr:city": "Federal Capital Territory",
+    "addr:street": "Beside sunken filling station, along Keti Road, Sheritti",
+    "amenity": "hospital",
+    "beds": "7",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Talek Hospital",
+    "operator:type": "private",
+    "source": "Nigerian Red Cross Society",
+    "staff_count:doctors": "1",
+    "staff_count:nurses": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1162933493,
+  "center": {
+    "lat": 8.9286174,
+    "lon": 7.4868657
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Waru Health Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1162933494,
+  "center": {
+    "lat": 8.9286780,
+    "lon": 7.4866383
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Waru Health Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1162933495,
+  "center": {
+    "lat": 8.9284623,
+    "lon": 7.4865851
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Waru Health Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1199510376,
+  "center": {
+    "lat": 9.0151738,
+    "lon": 7.4074094
+  },
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "FEDERAL MEDICAL CENTER, JABI",
+    "operator": "GOVERNMENT",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 1199516319,
+  "center": {
+    "lat": 9.0771072,
+    "lon": 7.3983587
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Gwarinpa General Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1199518091,
+  "center": {
+    "lat": 9.0460651,
+    "lon": 7.5232841
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;emergency;maternity;blood_check",
+    "name": "Asokor District Hospital, ASOKORO"
+  }
+},
+{
+  "type": "way",
+  "id": 1274050796,
+  "center": {
+    "lat": 9.0293521,
+    "lon": 7.4864866
+  },
+  "tags": {
+    "addr:housenumber": "15A",
+    "addr:street": "Yawuri Street",
+    "email": "info@lifebridgediagnostics.com",
+    "healthcare": "laboratory",
+    "name": "Lifebridge Medical Diagnostics Centre",
+    "phone": "+2348135823907, +2348180626274",
+    "website": "https://www.lifebridgediagnostics.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1303733895,
+  "center": {
+    "lat": 8.9929094,
+    "lon": 7.3631162
+  },
+  "tags": {
+    "amenity": "pharmacy",
+    "building": "yes",
+    "building:levels": "3",
+    "building:use": "commercial",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Green Access Pharmacy Ltd.",
+    "opening_hours": "Mo-Sa 08:00-18:30; Su 16:00-18:30",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1327247551,
+  "center": {
+    "lat": 9.0728602,
+    "lon": 7.4158235
+  },
+  "tags": {
+    "addr:district": "Jabi District",
+    "addr:housenumber": "31",
+    "addr:street": "Alex Ekwueme Way",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Arewa Specialist Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1327982776,
+  "center": {
+    "lat": 9.1012456,
+    "lon": 7.4170524
+  },
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:housenumber": "House 28",
+    "addr:postcode": "900108",
+    "addr:street": "1st Avenue, Gwarinpa",
+    "amenity": "hospital",
+    "email": "info@stjudewomensclinic.com",
+    "healthcare": "hospital",
+    "healthcare:speciality": "gynaecology;women`s_health;screening_services;fertility",
+    "name": "St Jude Women`s Clinic",
+    "phone": "+2348101153302",
+    "website": "https://stjudewomensclinic.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1327982783,
+  "center": {
+    "lat": 9.0990399,
+    "lon": 7.4097063
+  },
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:housenumber": "46",
+    "addr:postcode": "900108",
+    "addr:street": "3rd Avenue, Gwarinpa Estate",
+    "amenity": "hospital",
+    "email": "peacecareclinic@gmail.com",
+    "healthcare": "hospital",
+    "healthcare:speciality": "cardiology;dermatology;urology;nephrology;gynaecology;fertility;general;paediatrics;dialysis;ent;haematology;histology;ultrasound_services",
+    "name": "Peace Care Clinic",
+    "opening_hours": "24/7",
+    "phone": "+234 8139384332",
+    "website": "https://peacecareclinic.com.ng/"
+  }
+},
+{
+  "type": "way",
+  "id": 1328909773,
+  "center": {
+    "lat": 9.0459277,
+    "lon": 7.5229820
+  },
+  "tags": {
+    "addr:city": "Asokoro, Abuja",
+    "addr:housenumber": "31",
+    "addr:postcode": "900103",
+    "addr:street": "Julius Nyerere Crescent",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "surgery;accident_and_emergency;internal;gynaecology;paediatrics;pathology;anaesthetics;family_medicine;urology;neurosurgery;orthopaedics;haematology;intensive;haemodialysis;psychiatry;ophthalmology;physiotherapy;radiology;pharmaceutical_services",
+    "name": "Asokoro District Hospital",
+    "operator": "FCT Hospital Mangement Board",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 1329423374,
+  "center": {
+    "lat": 9.0738215,
+    "lon": 7.4430573
+  },
+  "tags": {
+    "addr:city": "Abuja, FCT",
+    "addr:housenumber": "26",
+    "addr:postcode": "900108",
+    "addr:street": "Anthony Enahoro Street, Utako",
+    "amenity": "hospital",
+    "email": "info@childcarewellnessclinics.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "paediatrics;family_medicine;otolaryngology;speech_theraphy_and_sleep_disorders;wellness_clinic;dental_clinic;physiotherapy;drug_rehabilitation;neurology;endocrinology;haematology",
+    "name": "Childcare and Wellness Clinic",
+    "opening_hours": "24/7",
+    "operator:type": "private",
+    "phone": "+234 8033662677",
+    "website": "https://www.childcarewellnessclinics.com/index"
+  }
+},
+{
+  "type": "way",
+  "id": 1356463012,
+  "center": {
+    "lat": 8.9737208,
+    "lon": 7.5035105
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sahad Hospitals"
+  }
+},
+{
+  "type": "way",
+  "id": 1564811303,
+  "center": {
+    "lat": 9.0788509,
+    "lon": 7.3911110
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Julius Berger Clinic",
+    "opening_hours": "Monday\t8–11:30 am, 2–5:30 pm Tuesday\t8–11:30 am, 2–5:30 pm Wednesday\t8–11:30 am, 2–5:30 pm Thursday\t8–11:30 am, 2–5:30 pm Friday\t8–11:30 am, 2–5:30 pm Saturday\t10–11:30 am",
+    "phone": "+234 803 906 7322 ext. 7919"
+  }
+},
+{
+  "type": "relation",
+  "id": 12186173,
+  "center": {
+    "lat": 9.0775895,
+    "lon": 7.5066090
+  },
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:postcode": "23409",
+    "addr:street": "Aso Drive",
+    "amenity": "hospital",
+    "email": "info@diffhospital.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "internet_access": "wlan",
+    "name": "DIFF Hospital",
+    "name:en": "DIFF HOSPITAL, ABUJA",
+    "opening_hours": "24/7",
+    "phone": "09-2906387",
+    "type": "multipolygon",
+    "website": "https://diffhospital.com/"
+  }
+},
+{
+  "type": "relation",
+  "id": 12215285,
+  "center": {
+    "lat": 9.0336501,
+    "lon": 7.4845272
+  },
+  "tags": {
+    "addr:city": "Abuja",
+    "addr:street": "Tafa Balewa Way",
+    "alt_name": "Garki General Hospital",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Garki Hospital",
+    "phone": "+234 809 042 2599",
+    "type": "multipolygon",
+    "website": "https://garkihospital.com/"
+  }
+}
+
+  ]
+}

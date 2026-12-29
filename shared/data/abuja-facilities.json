@@ -1,0 +1,2931 @@
+{
+  "meta": {
+    "city": "Abuja",
+    "country": "NG",
+    "source": "OpenStreetMap via Overpass API (ODbL)",
+    "retrieved": "2026-12-28",
+    "count": 61,
+    "note": "Real facilities. Services are inferred from names and types and are unverified. Prices and languages have not been collected. Facility confirmation is required before use in care decisions."
+  },
+  "facilities": [
+    {
+      "id": "osm-way-1087447522",
+      "name": "Abuja Clinics Nigeria",
+      "type": "hospital",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.09826,
+      "lng": 7.48476,
+      "address": "22, Amazon Street, Abuja",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1087447522",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-14130641801",
+      "name": "African Medical Centre of Excellence",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.95139,
+      "lng": 7.47337,
+      "address": "32, Cadastral Zone C22, Apo-Kabusa, Abuja (FCT)",
+      "phone": "+2347073940063",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/14130641801",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-942159048",
+      "name": "Amac Primary Health Care Galadimawa",
+      "type": "health_centre",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.99221,
+      "lng": 7.42599,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/942159048",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1327247551",
+      "name": "Arewa Specialist Hospital",
+      "type": "hospital",
+      "district": "Jabi District",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.07286,
+      "lng": 7.41582,
+      "address": "31, Alex Ekwueme Way, Jabi District",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1327247551",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1199518091",
+      "name": "Asokor District Hospital, ASOKORO",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.04607,
+      "lng": 7.52328,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1199518091",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1328909773",
+      "name": "Asokoro District Hospital",
+      "type": "hospital",
+      "district": "Asokoro, Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.04593,
+      "lng": 7.52298,
+      "address": "31, Julius Nyerere Crescent, Asokoro, Abuja",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1328909773",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10538958071",
+      "name": "Baze University Hospital",
+      "type": "hospital",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.00826,
+      "lng": 7.40318,
+      "address": "Plot 606 Cadastral Zone Behind Nationa Judicial Institute, Emeritus Umaru Shehu Avenue, Abuja",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10538958071",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10225366710",
+      "name": "Berith Specialist Hospital",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.14685,
+      "lng": 7.37064,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10225366710",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10225203983",
+      "name": "Beulah Ultrasound Scan Centre",
+      "type": "specialist",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.14315,
+      "lng": 7.37663,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10225203983",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "diagnostics_lab",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10739640845",
+      "name": "Bio cycle clinic",
+      "type": "clinic",
+      "district": "Kuchingoro",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.01992,
+      "lng": 7.41952,
+      "address": "House 3, bio cycle street, off Ecwa Goodnews road, Kuchingoro",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10739640845",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10739640844",
+      "name": "Bio-Cycle Laboratory",
+      "type": "clinic",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.01732,
+      "lng": 7.42001,
+      "address": "Bio-Cycle Laboratory and diagnostic centre LTD, Kuchigoro off Musa Yar'adua Express way, Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10739640844",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "diagnostics_lab",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-13977980359",
+      "name": "Blessed Trinity Hospital",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.03124,
+      "lng": 7.58776,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/13977980359",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-4239597167",
+      "name": "Bridge Clinic",
+      "type": "clinic",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.06491,
+      "lng": 7.42466,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/4239597167",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-803683952",
+      "name": "CedarCrest Abuja Hospital",
+      "type": "hospital",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.99268,
+      "lng": 7.48723,
+      "address": "2, Sam Mbakwe Street, Abuja",
+      "phone": "+234 0809 515 7906",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/803683952",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "osm"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "full",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1329423374",
+      "name": "Childcare and Wellness Clinic",
+      "type": "hospital",
+      "district": "Abuja, FCT",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.07382,
+      "lng": 7.44306,
+      "address": "26, Anthony Enahoro Street, Utako, Abuja, FCT",
+      "phone": "+234 8033662677",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1329423374",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "paediatrics",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-relation-12186173",
+      "name": "DIFF Hospital",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.07759,
+      "lng": 7.50661,
+      "address": "6, Aso Drive, Abuja (FCT)",
+      "phone": "09-2906387",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "relation/12186173",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-890077511",
+      "name": "DNA Labs",
+      "type": "specialist",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.05185,
+      "lng": 7.52636,
+      "address": "2, Ajayi Crowther Road, Abuja",
+      "phone": "+23407034265048",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/890077511",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "diagnostics_lab",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-802565454",
+      "name": "Dara Medical Clinic",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.03465,
+      "lng": 7.47993,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/802565454",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10739640843",
+      "name": "Diagnoroy Consult ltd",
+      "type": "clinic",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.01788,
+      "lng": 7.4215,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10739640843",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-7780898985",
+      "name": "EHA Clinics",
+      "type": "clinic",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.08254,
+      "lng": 7.40791,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/7780898985",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-13145027155",
+      "name": "Echolab",
+      "type": "specialist",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.04079,
+      "lng": 7.50542,
+      "address": "Otukpo Street, Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/13145027155",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "diagnostics_lab",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-13977980362",
+      "name": "Evergreen Clinics & Maternity",
+      "type": "clinic",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.03172,
+      "lng": 7.58852,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/13977980362",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "maternal",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-9280067081",
+      "name": "Eye Foundation Hospital",
+      "type": "hospital",
+      "district": "ABUJA",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.99968,
+      "lng": 7.48162,
+      "address": "648, Apo Legislative Quarters, 648 Franca Afegbua Crescent, Off Samuel Jereton Mariere Road Beside Bestway Luxury Suite, Extension, Zone E, Abuja, ABUJA",
+      "phone": "+23492918750",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/9280067081",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "eye_care",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1199510376",
+      "name": "FEDERAL MEDICAL CENTER, JABI",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.01517,
+      "lng": 7.40741,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1199510376",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-12070359291",
+      "name": "Federal Medical Centre Abuja",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.01493,
+      "lng": 7.4077,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/12070359291",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-relation-12215285",
+      "name": "Garki Hospital",
+      "type": "hospital",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.03365,
+      "lng": 7.48453,
+      "address": "Tafa Balewa Way, Abuja",
+      "phone": "+234 809 042 2599",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "relation/12215285",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-14097018662",
+      "name": "Gurara Medical Laboratory Ltd",
+      "type": "specialist",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.06123,
+      "lng": 7.41806,
+      "address": "523, Sylvester U. Ugoh Crescent, Utako, Abuja 900108, Federal Capital Territory, Abuja",
+      "phone": "08164177182",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/14097018662",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "diagnostics_lab",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-14324894901",
+      "name": "Gwagwalada Town Clinic",
+      "type": "clinic",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.94094,
+      "lng": 7.0873,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/14324894901",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1199516319",
+      "name": "Gwarinpa General Hospital",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.07711,
+      "lng": 7.39836,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1199516319",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1132992485",
+      "name": "Idu COVID-19 Isolation and Treatment Centre",
+      "type": "health_centre",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.03956,
+      "lng": 7.35569,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1132992485",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1564811303",
+      "name": "Julius Berger Clinic",
+      "type": "clinic",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.07885,
+      "lng": 7.39111,
+      "address": "Abuja (FCT)",
+      "phone": "+234 803 906 7322 ext. 7919",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1564811303",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10759309998",
+      "name": "Kabusa Healthcare",
+      "type": "clinic",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.94968,
+      "lng": 7.44134,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10759309998",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1055456337",
+      "name": "Karshi General Hospital",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.82588,
+      "lng": 7.57043,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1055456337",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-795539582",
+      "name": "Kubwa General Hospital",
+      "type": "hospital",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.15738,
+      "lng": 7.34099,
+      "address": "Okitipupa Crescent, Gado Nasko Road, Phase 4, Abuja",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/795539582",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1274050796",
+      "name": "Lifebridge Medical Diagnostics Centre",
+      "type": "specialist",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.02935,
+      "lng": 7.48649,
+      "address": "15A, Yawuri Street, Abuja (FCT)",
+      "phone": "+2348135823907, +2348180626274",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1274050796",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "diagnostics_lab",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-780665713",
+      "name": "Limi Children`s Hospital",
+      "type": "hospital",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.07044,
+      "lng": 7.48659,
+      "address": "39, Adetokunbo Ademola Crescent, Wuse 2, Abuja",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/780665713",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "paediatrics",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-435783757",
+      "name": "Migration Health Assessment Center - Abuja",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.08632,
+      "lng": 7.47182,
+      "address": "4, Buchanan Close, Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/435783757",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-13791374635",
+      "name": "NNPC MULTISPECIALTY HOSPITAL SERVICES",
+      "type": "hospital",
+      "district": "Utako",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.06361,
+      "lng": 7.44549,
+      "address": "PLOT 201, Ngozi Okonjo-Iweala Wy, Utako",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/13791374635",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10262271042",
+      "name": "NOOWA Hospital",
+      "type": "hospital",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.08544,
+      "lng": 7.52725,
+      "address": "Off Dame Patience Str, Abuja",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10262271042",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-98919901",
+      "name": "National Hospital Abuja",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.04074,
+      "lng": 7.46179,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/98919901",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "osm"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "partial",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-13978285032",
+      "name": "New Hope Hospital & Maternity",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.04387,
+      "lng": 7.58883,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/13978285032",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "maternal",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-743724156",
+      "name": "Nigerian Air Force (NAF) Hospital",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.97596,
+      "lng": 7.26407,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/743724156",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-802977817",
+      "name": "Nizamiye Hospital",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.05942,
+      "lng": 7.3913,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/802977817",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-13289320133",
+      "name": "Novacare Dental & Maxillofacial Surgery",
+      "type": "specialist",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.04259,
+      "lng": 7.49582,
+      "address": "Area 11, Alliance Hospital, 5 Malumfashi Cl, off Emeka Anyaoku Street, Garki, Abuja",
+      "phone": "0813 355 7279",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/13289320133",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "dental",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1327982783",
+      "name": "Peace Care Clinic",
+      "type": "hospital",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.09904,
+      "lng": 7.40971,
+      "address": "46, 3rd Avenue, Gwarinpa Estate, Abuja",
+      "phone": "+234 8139384332",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1327982783",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10225217886",
+      "name": "Primary Health Care Center Dutse Alhaji",
+      "type": "health_centre",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.14168,
+      "lng": 7.37262,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10225217886",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-926204439",
+      "name": "Primary Health Care Karshi",
+      "type": "health_centre",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.82961,
+      "lng": 7.5728,
+      "address": "Opposite chief Palace, Karshi, Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/926204439",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10759291587",
+      "name": "Primary Healthcare Clinic",
+      "type": "health_centre",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.94234,
+      "lng": 7.44084,
+      "address": "Sheretti lot 3, Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10759291587",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10739573303",
+      "name": "Primary health care center",
+      "type": "health_centre",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.01603,
+      "lng": 7.42245,
+      "address": "Close to nipco, Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10739573303",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10750704915",
+      "name": "Royal Health Care Galadimawa",
+      "type": "clinic",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.99237,
+      "lng": 7.42725,
+      "address": "Before Aminu House Galadimawa, Off Airport Road, Abuja",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10750704915",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1356463012",
+      "name": "Sahad Hospitals",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.97372,
+      "lng": 7.50351,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1356463012",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10759315274",
+      "name": "Shadalafiya Primary Health Care",
+      "type": "health_centre",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.94419,
+      "lng": 7.44246,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10759315274",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-14511776806",
+      "name": "Smile Dental Clinic",
+      "type": "specialist",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.09003,
+      "lng": 7.47596,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/14511776806",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "dental",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1327982776",
+      "name": "St Jude Women`s Clinic",
+      "type": "hospital",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.10125,
+      "lng": 7.41705,
+      "address": "House 28, 1st Avenue, Gwarinpa, Abuja",
+      "phone": "+2348101153302",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1327982776",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "maternal",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-11579199660",
+      "name": "Sunnyvale Hospitals",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.98509,
+      "lng": 7.44599,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/11579199660",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "osm"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "full",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-11884210214",
+      "name": "Synlab",
+      "type": "specialist",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.08374,
+      "lng": 7.47029,
+      "address": "17, Aminu Kano Crescent, Abuja (FCT)",
+      "phone": "+234 700 079 6522",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/11884210214",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "osm",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "diagnostics_lab",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1156984060",
+      "name": "Talek Hospital",
+      "type": "hospital",
+      "district": "Federal Capital Territory",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.93967,
+      "lng": 7.42715,
+      "address": "Beside sunken filling station, along Keti Road, Sheritti, Federal Capital Territory",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1156984060",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-452837831",
+      "name": "University of Abuja Teaching Hospital",
+      "type": "hospital",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.94957,
+      "lng": 7.06269,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/452837831",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-1162933493",
+      "name": "Waru Health Centre",
+      "type": "health_centre",
+      "district": "Abuja (FCT)",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.92862,
+      "lng": 7.48687,
+      "address": "Abuja (FCT)",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/1162933493",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-10759291386",
+      "name": "Wazobia Clinic and Maternity",
+      "type": "clinic",
+      "district": "Federal Capital Territory",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 8.93929,
+      "lng": 7.42884,
+      "address": "After Tiper Garage, Ketti Road, Sheretti, Kabusa, Federal Capital Territory",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "node/10759291386",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "maternal",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    },
+    {
+      "id": "osm-way-299202483",
+      "name": "Wuse General Hospital",
+      "type": "hospital",
+      "district": "Abuja",
+      "city": "Abuja",
+      "country": "NG",
+      "lat": 9.06284,
+      "lng": 7.46895,
+      "address": "15, Conakry Street, Abuja",
+      "phone": "",
+      "dataSource": {
+        "name": "OpenStreetMap",
+        "osmId": "way/299202483",
+        "licence": "ODbL © OpenStreetMap contributors",
+        "retrieved": "2026-12-28"
+      },
+      "verification": {
+        "location": "osm",
+        "contact": "none",
+        "services": "inferred",
+        "prices": "none",
+        "languages": "none",
+        "accessibility": "unknown"
+      },
+      "services": [
+        {
+          "code": "emergency",
+          "available": true,
+          "source": "inferred"
+        },
+        {
+          "code": "primary_care",
+          "available": true,
+          "source": "inferred"
+        }
+      ],
+      "accessibility": {
+        "wheelchair": "unknown",
+        "signLanguage": null,
+        "communicationBoard": null,
+        "hearingLoop": null,
+        "lowVision": null,
+        "transport": "unknown",
+        "accommodations": []
+      },
+      "languages": [],
+      "financialAssistance": [],
+      "prices": []
+    }
+  ]
+}
