@@ -1,21 +1,17 @@
 import { Link } from "react-router-dom";
-import { Badge, Button, Card } from "../components/ui";
+import { Button } from "../components/ui";
 
-const QUESTIONS = [
-  "Where can I get the care I need?",
-  "Can this facility actually support my needs?",
-  "Can I communicate with the healthcare provider?",
-  "Is the service affordable and accessible?",
-  "What should I do before and after my visit?",
+const STEPS = [
+  { t: "Tell us what you need", d: "Pick a service, or say it with pictures, a body map or your own words." },
+  { t: "See the places that fit", d: "Facilities are ranked by how well they meet your needs, with the reasons shown." },
+  { t: "Arrive prepared", d: "Your summary, questions and checklist are ready before you walk in." },
 ];
 
 const FEATURES = [
-  { t: "Say it your way", d: "A picture board, a body map, text-to-speech and speech-to-text, with a structured summary for the clinic." },
-  { t: "Find by service", d: "Search by the care you need, not just a hospital name. Filter by wheelchair access, sign language and distance." },
-  { t: "Transparent matching", d: "Every match shows a score and why. A missing essential requirement caps the score, so it can't be hidden." },
-  { t: "Honest affordability", d: "Verified prices are labelled as verified. Unknown costs stay unknown until a facility confirms them." },
-  { t: "You control your data", d: "Your passport and summaries are shared only with your consent. You can withdraw access or expire share links." },
-  { t: "Care follow-through", d: "Referrals, appointments, reminders and feedback in one journey timeline, including for caregivers you approve." },
+  { t: "Speak in your own way", d: "Picture board, body map, text-to-speech and speech-to-text. The clinic gets a clear summary." },
+  { t: "Wheelchair, sign language, language", d: "Filter by what you need. Unknown is shown as unknown, never as no." },
+  { t: "Prices you can trust", d: "Verified prices are marked. Anything unconfirmed stays marked as unconfirmed." },
+  { t: "Your information, your say", d: "Nothing reaches a clinic without your yes. Withdraw it at any time." },
 ];
 
 export default function Landing() {
@@ -32,52 +28,97 @@ export default function Landing() {
             <Link to="/login" className="rounded-xl bg-white px-4 py-2 text-sm font-semibold text-navy-800 hover:bg-teal-50">Sign in</Link>
           </nav>
         </div>
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-20 pt-12 md:grid-cols-2 md:px-6 md:pt-20">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pb-20 pt-10 md:grid-cols-2 md:px-6 md:pt-16">
           <div>
-            <Badge tone="ai">✦ AI-assisted, never a diagnosis</Badge>
-            <h1 className="mt-5 text-4xl font-bold leading-tight md:text-5xl">Healthcare access that works for everyone.</h1>
+            <p className="text-sm font-semibold uppercase tracking-wider text-teal-300">Healthcare access, Abuja</p>
+            <h1 className="mt-4 text-4xl font-bold leading-tight md:text-5xl">Find care that fits you.</h1>
             <p className="mt-5 text-lg text-white/85">
-              Terviq connects patients, caregivers and healthcare providers across language, disability, cost and navigation barriers. Starting in Abuja, Nigeria.
+              Terviq helps you find a clinic that can meet your needs, tell your story in your own way, and get there ready.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link to="/demo"><Button className="bg-turq text-navy-800 hover:bg-teal-300">Start the 5-minute demo</Button></Link>
-              <Link to="/login"><Button variant="outline" className="border-white text-white hover:bg-white/10 bg-transparent">Sign in</Button></Link>
+              <Link to="/demo"><Button className="bg-turq text-navy-800 hover:bg-teal-300">Take the guided tour</Button></Link>
+              <Link to="/login" className="inline-flex items-center rounded-xl border-2 border-white px-5 py-2.5 font-semibold text-white hover:bg-white/10">Sign in</Link>
             </div>
-            <p className="mt-6 text-sm text-white/75">Demo people are synthetic. Facilities are real OpenStreetMap records. Prices appear only once confirmed.</p>
           </div>
-          <Card className="self-start border-white/10 bg-white/95">
-            <h2 className="text-lg font-semibold text-navy-800">The five questions Terviq answers</h2>
-            <ol className="mt-4 space-y-3">
-              {QUESTIONS.map((q, i) => (
-                <li key={q} className="flex gap-3">
-                  <span className="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-teal-600 font-bold text-white" aria-hidden="true">{i + 1}</span>
-                  <span className="pt-1 text-navy-800">{q}</span>
-                </li>
-              ))}
-            </ol>
-          </Card>
+          <img
+            src="/img/hero-clinic.jpg"
+            alt="A nurse in blue scrubs smiles as she talks with a woman in a wheelchair in a bright clinic waiting area."
+            className="w-full rounded-3xl object-cover shadow-2xl ring-1 ring-white/10"
+            width={1400}
+            height={1400}
+          />
         </div>
       </header>
 
-      <main className="mx-auto max-w-6xl px-4 py-16 md:px-6">
-        <h2 className="text-3xl font-bold text-navy-800">Built around the barriers people actually face</h2>
-        <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {FEATURES.map((f) => (
-            <Card key={f.t}>
-              <h3 className="text-lg font-semibold text-navy-800">{f.t}</h3>
-              <p className="mt-2 text-slate-700">{f.d}</p>
-            </Card>
-          ))}
-        </div>
-        <Card className="mt-12 bg-navy-800 text-white">
-          <h2 className="text-2xl font-bold">For healthcare teams</h2>
-          <p className="mt-2 max-w-3xl text-white/85">
-            Providers receive a structured handover only while the patient's consent is active, can update appointments and referrals, and facilities keep their own accessibility and price information up to date. The equity dashboard shows service gaps and access barriers using clearly labelled demonstration data.
-          </p>
-        </Card>
+      <main>
+        <section className="mx-auto max-w-6xl px-4 py-16 md:px-6" aria-labelledby="steps-title">
+          <h2 id="steps-title" className="text-3xl font-bold text-navy-800">How it works</h2>
+          <ol className="mt-8 grid gap-5 md:grid-cols-3">
+            {STEPS.map((s, i) => (
+              <li key={s.t} className="rounded-2xl border border-navy-100 bg-white p-6 shadow-sm">
+                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-teal-600 text-lg font-bold text-white" aria-hidden="true">{i + 1}</span>
+                <h3 className="mt-4 text-lg font-semibold text-navy-800">{s.t}</h3>
+                <p className="mt-2 text-slate-700">{s.d}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="bg-white py-16" aria-labelledby="features-title">
+          <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 md:grid-cols-2 md:px-6">
+            <img
+              src="/img/picture-board.jpg"
+              alt="Two hands point at a picture board with simple icons for feelings, symptoms and needs."
+              className="w-full rounded-3xl object-cover"
+              width={900}
+              height={900}
+              loading="lazy"
+            />
+            <div>
+              <h2 id="features-title" className="text-3xl font-bold text-navy-800">Built around how people really communicate</h2>
+              <ul className="mt-8 space-y-6">
+                {FEATURES.map((f) => (
+                  <li key={f.t} className="border-l-4 border-turq pl-5">
+                    <h3 className="text-lg font-semibold text-navy-800">{f.t}</h3>
+                    <p className="mt-1 text-slate-700">{f.d}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section className="mx-auto max-w-6xl px-4 py-16 md:px-6" aria-labelledby="where-title">
+          <div className="grid items-center gap-10 md:grid-cols-2">
+            <div>
+              <h2 id="where-title" className="text-3xl font-bold text-navy-800">Starting in Abuja</h2>
+              <p className="mt-4 text-slate-700">
+                We begin with the facilities across the Federal Capital Territory. The same approach works in any city once its facility list is loaded.
+              </p>
+              <Link to="/login" className="mt-6 inline-block"><Button>Sign in to explore</Button></Link>
+            </div>
+            <figure>
+              <img
+                src="/img/national-hospital-abuja.jpg"
+                alt="The entrance of National Hospital Abuja, with a sign and a row of palm trees in front of the main building."
+                className="w-full rounded-3xl object-cover"
+                width={1032}
+                height={748}
+                loading="lazy"
+              />
+              <figcaption className="mt-2 text-xs text-slate-600">
+                Photo: AgnesAbah, <a className="underline" href="https://commons.wikimedia.org/wiki/File:National_Hospital_Abuja.jpg">National Hospital Abuja</a>, CC BY-SA 3.0, via Wikimedia Commons.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
       </main>
-      <footer className="border-t border-navy-100 bg-white py-6 text-center text-sm text-slate-700">
-        Terviq does not diagnose or prescribe. Facility data © OpenStreetMap contributors (ODbL). HackTheCure 2026.
+
+      <footer className="border-t border-navy-100 bg-white py-8">
+        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 text-sm text-slate-700 md:flex-row md:justify-between md:px-6">
+          <p>Terviq does not diagnose or prescribe.</p>
+          <p>Facility data © <a className="underline" href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL.</p>
+        </div>
       </footer>
     </div>
   );

@@ -62,7 +62,7 @@ with sync_playwright() as p:
     ctx = browser.new_context(viewport={"width": 1280, "height": 900})
     page = ctx.new_page()
     page.goto(BASE + "/")
-    check("landing renders", "Healthcare access that works for everyone" in page.inner_text("body"))
+    check("landing renders", "Find care that fits you" in page.inner_text("body"))
     page.goto(BASE + "/demo")
     check("demo renders", "Guided demo" in page.inner_text("body"))
     page.click("text=Next step")
