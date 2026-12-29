@@ -1,0 +1,2932 @@
+{
+ "meta": {
+  "country": "GH",
+  "area": "Greater Accra",
+  "source": "OpenStreetMap via overpass.openstreetmap.fr",
+  "licence": "ODbL © OpenStreetMap contributors",
+  "retrieved": "2026-12-28",
+  "count": 63
+ },
+ "facilities": [
+  {
+   "id": "osm-node-4185262041",
+   "name": "Acacia Medical Centre",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.633614,
+   "lng": -0.157585,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4185262041",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3720696845",
+   "name": "Accra Physiotherapy & Sports Injury Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.613363,
+   "lng": -0.215333,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3720696845",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "physiotherapy",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1728032224",
+   "name": "Adabraka clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Castle Road,Accra",
+   "country": "GH",
+   "lat": 5.566273,
+   "lng": -0.209599,
+   "address": "Farrar Avenue",
+   "phone": "0302 222 6430",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1728032224",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "osm",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4400510392",
+   "name": "Adenta Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.706065,
+   "lng": -0.168109,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4400510392",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-2826655019",
+   "name": "Airport Womens Hospital",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.617659,
+   "lng": -0.178877,
+   "address": "Kofi Atta Annan Street",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/2826655019",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "maternal",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1700719794",
+   "name": "Beaver Clinic",
+   "type": "specialist",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.605701,
+   "lng": -0.178916,
+   "address": "Agostino Neto Road",
+   "phone": "+233302771785; +233544352250",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1700719794",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "osm",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "dental",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1700719799",
+   "name": "Bethel Dental Clinic",
+   "type": "specialist",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.616803,
+   "lng": -0.192542,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1700719799",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "dental",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3123797169",
+   "name": "Better Hearing Clinic Ltd.",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.594042,
+   "lng": -0.242664,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3123797169",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4557928697",
+   "name": "Champion Divine",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.642745,
+   "lng": -0.249499,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4557928697",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1251736962",
+   "name": "Chiropractic & Wellness Centres",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.613932,
+   "lng": -0.209838,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1251736962",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4712847592",
+   "name": "Christleads Medical Center",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.680383,
+   "lng": -0.176218,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4712847592",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3731302543",
+   "name": "Citadel Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.60416,
+   "lng": -0.218911,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3731302543",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4021383012",
+   "name": "Claron Health International",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.612246,
+   "lng": -0.182298,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4021383012",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-6213041912",
+   "name": "Club Road Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.544478,
+   "lng": -0.206385,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/6213041912",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-2152138368",
+   "name": "Crystal Eye Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.706148,
+   "lng": -0.146809,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/2152138368",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "eye_care",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4443298689",
+   "name": "Dansoman polyclinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.56108,
+   "lng": -0.260079,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4443298689",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4789654972",
+   "name": "Diagnostic Centre",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.63171,
+   "lng": -0.174259,
+   "address": "Maseru Avenue",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4789654972",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "diagnostics_lab",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4305848889",
+   "name": "Dr. K.K. Duncan",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.594118,
+   "lng": -0.232053,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4305848889",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1775866820",
+   "name": "Dr. S.B. Hantes Dental Clinic",
+   "type": "specialist",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.568855,
+   "lng": -0.169051,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1775866820",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "dental",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1368374851",
+   "name": "Dua Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.572076,
+   "lng": -0.202551,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1368374851",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-6279110346",
+   "name": "Edward Attah Asare",
+   "type": "clinic",
+   "district": "Akweteyman",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.61361,
+   "lng": -0.240192,
+   "address": "Dzagble Avenue, Akweteyman",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/6279110346",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3720696848",
+   "name": "Elite Dental Centre",
+   "type": "specialist",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.61222,
+   "lng": -0.21542,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3720696848",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "dental",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4780055840",
+   "name": "Emmanuel Eye Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.630441,
+   "lng": -0.174433,
+   "address": "Maseru Avenue",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4780055840",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "eye_care",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1385353948",
+   "name": "Eye Link Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.61241,
+   "lng": -0.222045,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1385353948",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "eye_care",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-5892839589",
+   "name": "G2 Medical Laboratory Services",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.590249,
+   "lng": -0.181608,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/5892839589",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "diagnostics_lab",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3506704799",
+   "name": "Healthnet Airpoort Mediacl Centre",
+   "type": "health_centre",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.60895,
+   "lng": -0.186801,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3506704799",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-5321471509",
+   "name": "Healthnet Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.554257,
+   "lng": -0.171835,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/5321471509",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-388565621",
+   "name": "Hobats Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.606822,
+   "lng": -0.231701,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/388565621",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1728032238",
+   "name": "Iran Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.568037,
+   "lng": -0.212442,
+   "address": "Faanofaa Avenue",
+   "phone": "+233 30 222 2402;+233 30 224 3342",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1728032238",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "osm",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-6135529577",
+   "name": "Jacob Nelson",
+   "type": "specialist",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.564311,
+   "lng": -0.177094,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/6135529577",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "dental",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3950017304",
+   "name": "King David Hospital",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.592747,
+   "lng": -0.206034,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3950017304",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1775872487",
+   "name": "Kumcji Hospital",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.573934,
+   "lng": -0.18236,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1775872487",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1314917857",
+   "name": "Labone Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.568812,
+   "lng": -0.170222,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1314917857",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "diagnostics_lab",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-2148020987",
+   "name": "Lapaz Community Hospital",
+   "type": "hospital",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.63542,
+   "lng": -0.21536,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/2148020987",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "emergency",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4278047642",
+   "name": "Lifebridge Physio Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.556899,
+   "lng": -0.178406,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4278047642",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "physiotherapy",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-6285113296",
+   "name": "Lifeview Medical Laboratory",
+   "type": "clinic",
+   "district": "Akweteyman",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.611663,
+   "lng": -0.233511,
+   "address": "Ayee Ayee Fee Avenue, Akweteyman",
+   "phone": "0302238777",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/6285113296",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "osm",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "diagnostics_lab",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4157336043",
+   "name": "M Pact Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.57049,
+   "lng": -0.201592,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4157336043",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4429993095",
+   "name": "Medical & Dental Council Ghana",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.552352,
+   "lng": -0.211204,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4429993095",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1827548153",
+   "name": "Medlab",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.601588,
+   "lng": -0.192894,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1827548153",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "diagnostics_lab",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-4316803036",
+   "name": "Midway Clinic Ltd.",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.617476,
+   "lng": -0.226261,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/4316803036",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-5912226025",
+   "name": "Mk Eye Center",
+   "type": "clinic",
+   "district": "Mile 7",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.636693,
+   "lng": -0.237919,
+   "address": "Toshway Hotel Street, Mile 7",
+   "phone": "+233558156929",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/5912226025",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "osm",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "eye_care",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1728032244",
+   "name": "New world dental clinic",
+   "type": "specialist",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.568993,
+   "lng": -0.202059,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1728032244",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "dental",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-2151944590",
+   "name": "Nuffield Clinic Orthopaedic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.565778,
+   "lng": -0.184822,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/2151944590",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "paediatrics",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-5755779938",
+   "name": "Nyaho Medical Centre",
+   "type": "hospital",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.55149,
+   "lng": -0.203939,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/5755779938",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "emergency",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1426161179",
+   "name": "OMNI Healthcare",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.616734,
+   "lng": -0.192383,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1426161179",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1405374124",
+   "name": "Odorna Medical Center",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.559084,
+   "lng": -0.215609,
+   "address": "Official Street",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1405374124",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-5199759903",
+   "name": "Opmann Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.6081,
+   "lng": -0.242019,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/5199759903",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-2152138381",
+   "name": "Peace Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.670066,
+   "lng": -0.160085,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/2152138381",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3745519657",
+   "name": "Platinum Dendist",
+   "type": "specialist",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.619476,
+   "lng": -0.148063,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3745519657",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "dental",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-5210337471",
+   "name": "Prolife Chinese Acupuncture Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.660166,
+   "lng": -0.151744,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/5210337471",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-5726303123",
+   "name": "Quality Care",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.637709,
+   "lng": -0.161913,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/5726303123",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-6261963935",
+   "name": "Quantum Medical Centre and Eye Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.567474,
+   "lng": -0.257386,
+   "address": "Dansoman Curve Road",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/6261963935",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "eye_care",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-2644149766",
+   "name": "Ramona Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.560996,
+   "lng": -0.182449,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/2644149766",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3069906805",
+   "name": "Regional Medical Office of the Embassy of the Federal Republic of Germany",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "North Ridge, Accra",
+   "country": "GH",
+   "lat": 5.563669,
+   "lng": -0.198411,
+   "address": "1, Examination Road",
+   "phone": "+233 302 21 10 00;+233 302 22 13 11",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3069906805",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "osm",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-5210311621",
+   "name": "Rinat Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.651874,
+   "lng": -0.131227,
+   "address": "Accra, Ghana",
+   "phone": "+233 30 251 5901",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/5210311621",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "osm",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-5150562248",
+   "name": "SIC Bob Freeman Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.554324,
+   "lng": -0.208527,
+   "address": "Accra, Ghana",
+   "phone": "030268283233",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/5150562248",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "osm",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1270558809",
+   "name": "Sape Agbo Memorial Hospital",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.592265,
+   "lng": -0.208231,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1270558809",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1896543297",
+   "name": "Spaes Dental Clinic",
+   "type": "specialist",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.566233,
+   "lng": -0.186548,
+   "address": "Asafoatse Odweni Lane",
+   "phone": "0242747988",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1896543297",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "osm",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "dental",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3506704821",
+   "name": "St. Andrews Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.608001,
+   "lng": -0.188023,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3506704821",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-1356937919",
+   "name": "St. Bernhard Eye Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.574363,
+   "lng": -0.207488,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/1356937919",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "eye_care",
+     "available": true,
+     "source": "inferred"
+    },
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3706858382",
+   "name": "St. Lukes Clinic",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.614031,
+   "lng": -0.177654,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3706858382",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-3665190017",
+   "name": "Trust Specialist Hospital",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.56075,
+   "lng": -0.187079,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/3665190017",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  },
+  {
+   "id": "osm-node-5728895262",
+   "name": "Urban Medical Research Center",
+   "type": "clinic",
+   "district": "Greater Accra",
+   "city": "Accra",
+   "country": "GH",
+   "lat": 5.681254,
+   "lng": -0.195842,
+   "address": "Accra, Ghana",
+   "phone": "",
+   "dataSource": {
+    "name": "OpenStreetMap",
+    "osmId": "node/5728895262",
+    "licence": "ODbL © OpenStreetMap contributors",
+    "retrieved": "2026-12-28"
+   },
+   "verification": {
+    "location": "osm",
+    "contact": "none",
+    "services": "inferred",
+    "prices": "none",
+    "languages": "none",
+    "accessibility": "unknown"
+   },
+   "services": [
+    {
+     "code": "primary_care",
+     "available": true,
+     "source": "inferred"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "unknown",
+    "signLanguage": null,
+    "communicationBoard": null,
+    "hearingLoop": null,
+    "lowVision": null,
+    "transport": "unknown",
+    "accommodations": []
+   },
+   "languages": [],
+   "financialAssistance": [],
+   "prices": []
+  }
+ ]
+}

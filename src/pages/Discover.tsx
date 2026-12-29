@@ -15,7 +15,20 @@ import { usePrefs } from "../lib/prefs";
 import { COUNTRIES } from "../lib/careData";
 
 // Only Nigeria has a loaded facility dataset. Other countries show an honest unavailable state.
-const COUNTRIES_WITH_DATA = new Set(["NG"]);
+const COUNTRIES_WITH_DATA = new Set(["NG", "GH"]);
+
+// Search areas per country. Coordinates are approximate district centres.
+const AREAS_BY_COUNTRY: Record<string, { name: string; lat: number; lng: number }[]> = {
+  NG: AREAS,
+  GH: [
+    { name: "Accra Central", lat: 5.6037, lng: -0.187 },
+    { name: "Osu", lat: 5.556, lng: -0.183 },
+    { name: "East Legon", lat: 5.635, lng: -0.155 },
+    { name: "Madina", lat: 5.6806, lng: -0.1666 },
+    { name: "Dansoman", lat: 5.559, lng: -0.26 },
+    { name: "Tema", lat: 5.6698, lng: -0.0166 },
+  ],
+};
 
 type Item = MatchResult & { facility: Facility };
 interface MatchResp { note: string; results: Item[]; alternatives: Item[]; }
@@ -32,7 +45,8 @@ export default function Discover() {
   const [country, setCountry] = useState(prefs.country);
   const hasData = COUNTRIES_WITH_DATA.has(country);
   const countryName = COUNTRIES.find((c) => c.code === country)?.name ?? country;
-  const [area, setArea] = useState("Garki");
+  const countryAreas = AREAS_BY_COUNTRY[country] ?? [];
+  const [area, setArea] = useState(() => AREAS_BY_COUNTRY[prefs.country]?.[0]?.name ?? "Garki");
   const [maxKm, setMaxKm] = useState(15);
   const [wheelchair, setWheelchair] = useState(false);
   const [sign, setSign] = useState(false);
@@ -48,7 +62,7 @@ export default function Discover() {
   const [err, setErr] = useState<string | null>(null);
   const { patient, ready, picker } = usePatient("prep");
 
-  const areaCenter = useMemo(() => AREAS.find((a) => a.name === area) ?? AREAS[0], [area]);
+  const areaCenter = useMemo(() => countryAreas.find((a) => a.name === area) ?? countryAreas[0] ?? AREAS[0], [area, countryAreas]);
   const center = geo ?? areaCenter;
 
   function useMyLocation() {
@@ -103,7 +117,7 @@ export default function Discover() {
         >
           <h2 id="filters-h" className="text-lg font-semibold text-navy-800">Your needs</h2>
           <Field id="country" label="Country" hint="Facility data is loaded per country. Only countries with a source are searchable.">
-            <Select id="country" value={country} onChange={(e) => { setCountry(e.target.value); setResp(null); setBrowse(null); }}>
+            <Select id="country" value={country} onChange={(e) => { const c = e.target.value; setCountry(c); setArea((AREAS_BY_COUNTRY[c] ?? [])[0]?.name ?? ""); setGeo(null); setResp(null); setBrowse(null); }}>
               {COUNTRIES.map((c) => <option key={c.code} value={c.code}>{c.name}{COUNTRIES_WITH_DATA.has(c.code) ? "" : " (no data yet)"}</option>)}
             </Select>
           </Field>
@@ -116,7 +130,7 @@ export default function Discover() {
             <div className="mb-2 flex flex-wrap items-center gap-2"><button type="button" onClick={useMyLocation} className="min-h-[44px] rounded-xl border-2 border-navy-100 bg-white px-4 font-semibold text-navy-800 hover:border-teal-600">Use my location</button>{geo && <button type="button" onClick={() => { setGeo(null); setGeoMsg(null); }} className="min-h-[44px] rounded-xl px-3 font-semibold text-navy-800 underline">Use area instead</button>}</div>
             {geoMsg && <p role="status" className="mb-2 text-sm text-slate-800">{geoMsg}</p>}
             <Select id="area" value={area} onChange={(e) => setArea(e.target.value)}>
-              {AREAS.map((a) => <option key={a.name} value={a.name}>{a.name}</option>)}
+              {countryAreas.map((a) => <option key={a.name} value={a.name}>{a.name}</option>)}
             </Select>
           </Field>
           <Field id="maxkm" label={`Maximum distance: ${maxKm} km`}>
@@ -149,7 +163,7 @@ export default function Discover() {
         <div className="min-w-0 space-y-6">
           {err && <Alert tone="error">{err}</Alert>}
           {!hasData && (
-            <Alert tone="info">Facility data for {countryName} is not available yet. We could not load a verified source for it, so no facilities are shown rather than guessed. Choose Nigeria to search the Abuja dataset.</Alert>
+            <Alert tone="info">Facility data for {countryName} is not available yet. We could not load a verified source for it, so no facilities are shown rather than guessed. Choose Nigeria or Ghana to search a loaded dataset.</Alert>
           )}
           {resp && (
             <>
