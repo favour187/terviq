@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { IdCard } from "lucide-react";
 import { api, ApiError } from "../lib/api";
 import { AREAS } from "../../shared/areas";
 import { LANGUAGE_NAMES } from "../../shared/catalog";
@@ -63,7 +64,7 @@ export default function Passport() {
 
   return (
     <>
-      <PageHeader eyebrow="You control your data" title="My health passport" subtitle="Your preferences and needs, kept under your control. Nothing here is shared unless you choose to share it." />
+      <PageHeader icon={<IdCard size={24} aria-hidden="true" />} eyebrow="You control your data" title="My health passport" subtitle="Your preferences and needs, kept under your control. Nothing here is shared unless you choose to share it." />
       {msg && <div className="mb-4"><Alert tone={msg.tone === "ok" ? "ok" : "error"}>{msg.text}</Alert></div>}
       <form className="grid gap-6 lg:grid-cols-2" onSubmit={(e) => { e.preventDefault(); save(); }}>
         <Card title="How I communicate">

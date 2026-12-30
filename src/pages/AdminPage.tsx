@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { LayoutDashboard } from "lucide-react";
 import { api } from "../lib/api";
 import { Alert, Badge, Card, PageHeader, Stat, Spinner } from "../components/ui";
 import { dateTimeLagos } from "../lib/format";
@@ -19,7 +20,7 @@ export default function AdminPage() {
   if (!o) return <Spinner label="Loading platform overview" />;
   return (
     <>
-      <PageHeader eyebrow="Platform administrator" title="Platform overview" subtitle="Users, activity and the audit trail. The audit log records actions and identifiers, never patient content." />
+      <PageHeader icon={<LayoutDashboard size={24} aria-hidden="true" />} eyebrow="Platform administrator" title="Platform overview" subtitle="Users, activity and the audit trail. The audit log records actions and identifiers, never patient content." />
       <Alert tone="info">Demo data: all patients, caregivers, referrals and demand signals are synthetic. Facility records are real OpenStreetMap entries.</Alert>
       <div className="my-6 grid grid-cols-2 gap-3 md:grid-cols-4">
         <Stat label="Facilities" value={o.facilities} />

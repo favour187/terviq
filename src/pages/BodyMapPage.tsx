@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Accessibility } from "lucide-react";
 import { Link } from "react-router-dom";
 import BodyAreas, { type BodyArea } from "../components/BodyAreas";
 import { Card, PageHeader } from "../components/ui";
@@ -14,7 +15,7 @@ export default function BodyMapPage() {
   });
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="3D body map" title="Show where it hurts" subtitle="Turn the model, tap a part, and add how long it has lasted and what else you feel. This helps you explain your problem to a clinician. It is not a diagnosis." />
+      <PageHeader icon={<Accessibility size={24} aria-hidden="true" />} eyebrow="3D body map" title="Show where it hurts" subtitle="Turn the model, tap a part, and add how long it has lasted and what else you feel. This helps you explain your problem to a clinician. It is not a diagnosis." />
       <BodyAreas value={areas} onChange={setAreas} showModel={!prefs.lowBandwidth} />
       <Card title="Summary for your visit">
         {areas.length === 0 ? (

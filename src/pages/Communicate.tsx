@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { MessageSquare } from "lucide-react";
 import { api, ApiError } from "../lib/api";
 import { useAuth } from "../lib/auth";
 import { PICTURE_BOARD, SERVICES, BODY_REGIONS } from "../../shared/catalog";
@@ -110,7 +111,7 @@ export default function Communicate() {
 
   return (
     <>
-      <PageHeader eyebrow="Smart communication" title="Tell us what's happening" subtitle="Use the picture board, body map and your own words. Terviq turns them into a clear summary for the clinic. It does not diagnose." />
+      <PageHeader icon={<MessageSquare size={24} aria-hidden="true" />} eyebrow="Smart communication" title="Tell us what's happening" subtitle="Use the picture board, body map and your own words. Terviq turns them into a clear summary for the clinic. It does not diagnose." />
       {picker && <div className="mb-4">{picker}</div>}
       {ready && (user?.role === "caregiver" && !patient) && <Alert tone="warn">You have no active patient links yet. Ask the patient to approve you.</Alert>}
       <div role="tablist" aria-label="Communication steps" className="mb-6 flex gap-2 overflow-x-auto pb-1">

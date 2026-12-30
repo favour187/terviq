@@ -1,4 +1,5 @@
 import { useEffect, useState, type FormEvent } from "react";
+import { ShieldCheck } from "lucide-react";
 import { Link } from "react-router-dom";
 import { ApiError } from "../lib/api";
 import { Alert, Button, Card, Field, Input, PageHeader, Select, Spinner } from "../components/ui";
@@ -41,7 +42,7 @@ export default function Prevention() {
   if (!ready) return <Spinner />;
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="Prevention" title="Prevention planner" subtitle="Check which screenings and vaccines are usually recommended for your age and sex, then book them. This is a planner, not a diagnosis. A clinician decides what you need." />
+      <PageHeader icon={<ShieldCheck size={24} aria-hidden="true" />} eyebrow="Prevention" title="Prevention planner" subtitle="Check which screenings and vaccines are usually recommended for your age and sex, then book them. This is a planner, not a diagnosis. A clinician decides what you need." />
       {picker}
       {msg && <Alert tone={msg.tone === "error" ? "error" : msg.tone === "ok" ? "ok" : "info"}>{msg.text}</Alert>}
       {!data ? <Spinner label="Loading" /> : (

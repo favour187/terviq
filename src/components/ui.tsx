@@ -24,10 +24,10 @@ export function Button({ variant = "primary", className, ...p }: ButtonHTMLAttri
   );
 }
 
-export function Card({ children, className, title, id }: { children: ReactNode; className?: string; title?: string; id?: string }) {
+export function Card({ children, className, title, id, icon }: { children: ReactNode; className?: string; title?: string; id?: string; icon?: ReactNode }) {
   return (
-    <section id={id} aria-labelledby={title ? `${id ?? title}-h` : undefined} className={cx("rounded-xl2 border border-navy-100 bg-white p-5 shadow-card md:p-6", className)}>
-      {title && <h2 id={`${id ?? title}-h`} className="mb-3 text-lg font-semibold text-navy-800">{title}</h2>}
+    <section id={id} aria-labelledby={title ? `${id ?? title}-h` : undefined} className={cx("rounded-2xl border border-navy-100 bg-white p-5 shadow-card md:p-6", className)}>
+      {title && <h2 id={`${id ?? title}-h`} className="mb-4 flex items-center gap-2 text-lg font-semibold text-navy-800">{icon && <span className="text-teal-700">{icon}</span>}{title}</h2>}
       {children}
     </section>
   );
@@ -90,16 +90,19 @@ export function Stat({ label, value, hint }: { label: string; value: ReactNode; 
   );
 }
 
-export function PageHeader({ title, subtitle, actions, eyebrow }: { title: string; subtitle?: string; actions?: ReactNode; eyebrow?: string }) {
+export function PageHeader({ title, subtitle, actions, eyebrow, icon }: { title: string; subtitle?: string; actions?: ReactNode; eyebrow?: string; icon?: ReactNode }) {
   return (
-    <div className="mb-6 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
-      <div>
-        {eyebrow && <p className="text-sm font-semibold uppercase tracking-wider text-teal-700">{eyebrow}</p>}
-        <h1 className="text-3xl font-bold text-navy-800 md:text-4xl">{title}</h1>
-        {subtitle && <p className="mt-2 max-w-3xl text-lg text-slate-700">{subtitle}</p>}
+    <header className="mb-8 flex flex-col gap-4 rounded-2xl border border-navy-100 border-l-4 border-l-teal-600 bg-white p-5 shadow-card md:flex-row md:items-center md:justify-between md:p-6">
+      <div className="flex min-w-0 items-start gap-4">
+        {icon && <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-teal-50 text-teal-700">{icon}</span>}
+        <div className="min-w-0">
+          {eyebrow && <p className="text-xs font-bold uppercase tracking-wider text-teal-700">{eyebrow}</p>}
+          <h1 className="mt-0.5 text-2xl font-bold leading-tight text-navy-800 md:text-3xl">{title}</h1>
+          {subtitle && <p className="mt-2 max-w-3xl text-base text-slate-800 md:text-lg">{subtitle}</p>}
+        </div>
       </div>
       {actions && <div className="flex flex-wrap gap-2">{actions}</div>}
-    </div>
+    </header>
   );
 }
 

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Hospital } from "lucide-react";
 import { Link, useParams, useNavigate } from "react-router-dom";
 import { api, ApiError } from "../lib/api";
 import { useAuth } from "../lib/auth";
@@ -52,7 +53,7 @@ export default function FacilityProfile() {
 
   return (
     <>
-      <PageHeader
+      <PageHeader icon={<Hospital size={24} aria-hidden="true" />}
         eyebrow={f.type.replace("_", " ")}
         title={f.name}
         subtitle={`${f.address}${f.phone ? ` · ${f.phone}` : ""}`}

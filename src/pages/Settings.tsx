@@ -1,4 +1,5 @@
 import { PageHeader, Card, Check, Field, Select } from "../components/ui";
+import { Settings as SettingsIcon } from "lucide-react";
 import AccountSettings from "../components/AccountSettings";
 import { usePrefs } from "../lib/prefs";
 import { COUNTRIES, EMERGENCY_NUMBERS } from "../lib/careData";
@@ -18,7 +19,7 @@ export default function Settings() {
   const em = EMERGENCY_NUMBERS[prefs.country] ?? EMERGENCY_NUMBERS.NG;
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="Settings" title="Settings" subtitle="Your account, then the choices stored on this device that change how Terviq looks and loads." />
+      <PageHeader icon={<SettingsIcon size={24} aria-hidden="true" />} eyebrow="Settings" title="Settings" subtitle="Your account, then the choices stored on this device that change how Terviq looks and loads." />
       <AccountSettings />
       <h2 className="text-xl font-bold text-navy-800">Display and accessibility</h2>
       <div className="grid gap-6 lg:grid-cols-2">
@@ -56,7 +57,7 @@ export default function Settings() {
         <ul className="list-disc space-y-2 pl-5 text-slate-800">
           <li>Prices are in Nigerian naira. Other currencies are not yet supported.</li>
           <li>Height and weight are not collected, so metric and imperial units are not yet needed.</li>
-          <li>Facility data covers Abuja and Greater Accra. Other countries show a clear "not available yet" message until a verified source is loaded.</li>
+          <li>Find care works in any country. Search a place, or use your location. Facility details come from OpenStreetMap and are marked as inferred until the facility confirms them.</li>
           <li>Screen labels are in English. Communicate offers phrase translations for patient messages; the rest of the interface is not translated yet.</li>
         </ul>
       </Card>

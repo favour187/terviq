@@ -1,4 +1,5 @@
 import { useEffect, useState, type FormEvent } from "react";
+import { Users } from "lucide-react";
 import { Link } from "react-router-dom";
 import { api, ApiError } from "../lib/api";
 import { useAuth } from "../lib/auth";
@@ -34,7 +35,7 @@ export default function Caregiver() {
   if (!isCaregiver) {
     return (
       <>
-        <PageHeader title="Caregiver access" subtitle="Caregivers see only what you approve in your passport." />
+        <PageHeader icon={<Users size={24} aria-hidden="true" />} title="Caregiver access" subtitle="Caregivers see only what you approve in your passport." />
         <Alert tone="info">Manage caregiver access in <Link to="/app/passport" className="font-semibold underline">My passport</Link>.</Alert>
       </>
     );

@@ -11,6 +11,7 @@ import { currentUser, requireUser } from "../auth";
 import { DEMO_ACCOUNTS } from "../demo";
 import { PHRASES } from "../../../shared/phrasebank";
 import { rateLimit, clientIp } from "../ratelimit";
+import { liveFacilities, geocode } from "../live";
 
 const TOKEN_TTL_S = 12 * 60 * 60;
 
@@ -111,7 +112,11 @@ export async function matchRoute(req: Request, env: Env): Promise<Response> {
     preferNearest: b.preferNearest === true,
     preferFinancialAssistance: b.preferFinancialAssistance === true,
   };
-  const all = await loadFacilities(env);
+  // Live mode searches OpenStreetMap around the chosen point, in any country. Otherwise use the seeded dataset.
+  const live = b.live === true;
+  if (live && (needs.lat === undefined || needs.lng === undefined)) throw new HttpError(422, "validation", "Choose a place or use your location for live search.");
+  if (live) await rateLimit(env, `live:ip:${clientIp(req)}`, 60, 3600);
+  const all = live ? await liveFacilities(env, needs.lat as number, needs.lng as number, Math.round((needs.maxDistanceKm ?? 15) * 1000)) : await loadFacilities(env);
   const ranked = rankFacilities(all, needs);
   const byId = new Map(all.map((f) => [f.id, f]));
   const toItem = (r: ReturnType<typeof rankFacilities>[number]) => ({ ...r, facility: byId.get(r.facilityId) as Facility });
@@ -158,3 +163,11 @@ export async function sharedSummary(token: string, env: Env): Promise<Response> 
 }
 
 export { randomToken, randomId, currentUser };
+
+export async function placeSearch(req: Request, url: URL, env: Env): Promise<Response> {
+  await rateLimit(env, `geo:ip:${clientIp(req)}`, 60, 3600);
+  const q = str(url.searchParams.get("q") ?? "", "q", 120);
+  if (q.length < 2) throw new HttpError(422, "validation", "Type at least 2 characters.");
+  const country = (url.searchParams.get("country") ?? "").slice(0, 2);
+  return json({ results: await geocode(env, q, country), source: "OpenStreetMap Nominatim" });
+}

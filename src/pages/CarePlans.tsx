@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { CalendarCheck } from "lucide-react";
 import { Link } from "react-router-dom";
 import { api, ApiError } from "../lib/api";
 import { Alert, Button, Card, Empty, Field, Input, PageHeader, Select, Spinner } from "../components/ui";
@@ -79,7 +80,7 @@ export default function CarePlans() {
   if (!ready) return <Spinner />;
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="Care plans" title="My care plans" subtitle="Your upcoming visits, vaccinations and reminders in one place. Dates come from the schedules named on each item." />
+      <PageHeader icon={<CalendarCheck size={24} aria-hidden="true" />} eyebrow="Care plans" title="My care plans" subtitle="Your upcoming visits, vaccinations and reminders in one place. Dates come from the schedules named on each item." />
       {picker}
       {msg && <Alert tone={msg.tone === "error" ? "error" : msg.tone === "ok" ? "ok" : "info"}>{msg.text}</Alert>}
       {!data ? <Spinner label="Loading your plan" /> : (

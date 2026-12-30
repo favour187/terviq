@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { Baby } from "lucide-react";
 import { Link } from "react-router-dom";
 import { ApiError } from "../lib/api";
 import { Alert, Button, Card, Field, Input, PageHeader, Spinner } from "../components/ui";
@@ -62,7 +63,7 @@ export default function MaternalChild() {
   if (!ready) return <Spinner />;
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="Maternal & child health" title="Pregnancy and child health" subtitle="Plan antenatal and postnatal visits, track your child's vaccinations, and find maternity care. Terviq shows schedules and reminders. It does not diagnose." />
+      <PageHeader icon={<Baby size={24} aria-hidden="true" />} eyebrow="Maternal & child health" title="Pregnancy and child health" subtitle="Plan antenatal and postnatal visits, track your child's vaccinations, and find maternity care. Terviq shows schedules and reminders. It does not diagnose." />
       {picker}
       {msg && <Alert tone={msg.tone === "error" ? "error" : msg.tone === "ok" ? "ok" : "info"}>{msg.text}</Alert>}
 

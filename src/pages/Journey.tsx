@@ -1,4 +1,5 @@
 import { useEffect, useState, type FormEvent } from "react";
+import { Route } from "lucide-react";
 import { api, ApiError } from "../lib/api";
 import { Alert, Badge, Button, Card, Field, Input, PageHeader, Select, Textarea, Empty } from "../components/ui";
 import { dateLagos, dateTimeLagos } from "../lib/format";
@@ -60,7 +61,7 @@ export default function Journey() {
 
   return (
     <>
-      <PageHeader eyebrow="Care navigation" title="My care journey" subtitle="Referrals, appointments, reminders and feedback in one timeline. Each step records who did what." />
+      <PageHeader icon={<Route size={24} aria-hidden="true" />} eyebrow="Care navigation" title="My care journey" subtitle="Referrals, appointments, reminders and feedback in one timeline. Each step records who did what." />
       {picker && <div className="mb-4">{picker}</div>}
       {patient && !patient.scopes.includes("journey") && <Alert tone="warn">This patient has not given you access to their journey.</Alert>}
       {err && <Alert tone="error">{err}</Alert>}

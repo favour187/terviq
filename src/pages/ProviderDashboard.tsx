@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Gauge } from "lucide-react";
 import { api, ApiError } from "../lib/api";
 import { useAuth } from "../lib/auth";
 import { Alert, Badge, Button, Card, Field, Input, PageHeader, Select, Stat, Empty } from "../components/ui";
@@ -53,7 +54,7 @@ export default function ProviderDashboard() {
 
   return (
     <>
-      <PageHeader eyebrow={user?.role === "facility_admin" ? "Facility administrator" : "Provider"} title={facility?.name ?? "Provider dashboard"} subtitle="Authorised handovers, referrals and appointment requests. Summaries open only while the patient's consent is active." />
+      <PageHeader icon={<Gauge size={24} aria-hidden="true" />} eyebrow={user?.role === "facility_admin" ? "Facility administrator" : "Provider"} title={facility?.name ?? "Provider dashboard"} subtitle="Authorised handovers, referrals and appointment requests. Summaries open only while the patient's consent is active." />
       <div className="mb-6 grid grid-cols-2 gap-3 md:grid-cols-4">
         <Stat label="New referrals" value={newCount} />
         <Stat label="Total referrals" value={refs?.length ?? 0} />

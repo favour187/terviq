@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Stethoscope } from "lucide-react";
 import { Link } from "react-router-dom";
 import Body3D from "../components/Body3D";
 import { Alert, AiLabel, Badge, Button, Card, Check, Field, Input, PageHeader, Select, Spinner } from "../components/ui";
@@ -103,7 +104,7 @@ export default function CareGuide() {
 
   return (
     <div>
-      <PageHeader
+      <PageHeader icon={<Stethoscope size={24} aria-hidden="true" />}
         eyebrow="Care guide"
         title="What do I do now?"
         subtitle="Answer a few questions. We give standard first steps and, where it is safe, the usual over-the-counter dose from the label. If it is serious, we tell you to get help first."

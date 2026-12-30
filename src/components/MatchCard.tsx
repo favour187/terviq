@@ -57,7 +57,11 @@ export default function MatchCard({ item, selected, onToggle }: { item: MatchRes
         </ul>
       </details>
       <div className="mt-4 flex flex-wrap gap-2">
-        <Link to={`/app/facilities/${encodeURIComponent(f.id)}`}><Button variant="outline" className="min-h-[44px]">View profile</Button></Link>
+        {f.id.startsWith("live-") ? (
+          <a href={`https://www.openstreetmap.org/${f.dataSource.osmId ?? ""}`} target="_blank" rel="noopener noreferrer"><Button variant="outline" className="min-h-[44px]">View on OpenStreetMap</Button></a>
+        ) : (
+          <Link to={`/app/facilities/${encodeURIComponent(f.id)}`}><Button variant="outline" className="min-h-[44px]">View profile</Button></Link>
+        )}
         {onToggle && (
           <label className="flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xl border-2 border-navy-100 px-3 text-sm font-semibold">
             <input type="checkbox" checked={!!selected} onChange={onToggle} className="h-5 w-5 accent-teal-600" />

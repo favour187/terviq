@@ -36,6 +36,7 @@ const routes: Route[] = [
   r("GET", "/api/facilities/:id", async (_q, _u, env, p) => pub.facilityDetail(decodeURIComponent(p[0]), env)),
   r("POST", "/api/match", async (req, _u, env) => pub.matchRoute(req, env)),
   r("POST", "/api/navigate", async (req, _u, env) => pub.navigate(req, env)),
+  r("GET", "/api/places/search", async (req, url, env) => pub.placeSearch(req, url, env)),
   r("GET", "/api/share/:token", async (_q, _u, env, p) => pub.sharedSummary(p[0], env)),
 
   r("GET", "/api/passport", async (req, _u, env) => pat.getPassport(req, env)),

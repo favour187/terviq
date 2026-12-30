@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { FileText } from "lucide-react";
 import { PageHeader } from "../components/ui";
 
 // Plain-language draft. It must be reviewed by a qualified privacy and health-law adviser before public launch.
@@ -8,7 +9,7 @@ export default function Legal({ kind }: { kind: "privacy" | "terms" }) {
     <div className="min-h-screen bg-offwhite">
       <div className="mx-auto max-w-3xl space-y-6 px-4 py-10 md:px-6">
         <Link to="/" className="inline-flex min-h-[44px] items-center text-sm font-semibold text-teal-700 underline-offset-2 hover:underline">← Back to Terviq</Link>
-        <PageHeader eyebrow="Draft for review" title={isPrivacy ? "Privacy notice" : "Terms of use"} subtitle="This draft is written in plain language. It has not yet been reviewed by a qualified adviser and must be before public launch." />
+        <PageHeader icon={<FileText size={24} aria-hidden="true" />} eyebrow="Draft for review" title={isPrivacy ? "Privacy notice" : "Terms of use"} subtitle="This draft is written in plain language. It has not yet been reviewed by a qualified adviser and must be before public launch." />
         {isPrivacy ? (
           <div className="space-y-5 text-navy-800">
             <section><h2 className="text-xl font-semibold">What we collect</h2><p className="mt-2">Your name, email and a password (stored only as a salted hash). Any health details, body map entries, care plan dates, appointments and reminders that you choose to add. Your location only when you press a location button, used to measure distance. Search choices such as the service you pick.</p></section>

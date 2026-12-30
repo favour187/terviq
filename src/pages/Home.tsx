@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CalendarCheck, HeartPulse, MapPin, MessageSquare, Search, ShieldCheck, Sparkles, UserCheck, Accessibility } from "lucide-react";
+import { ArrowRight, CalendarCheck, HeartPulse, MapPin, MessageSquare, Search, ShieldCheck, Sparkles, UserCheck, Accessibility, Home as HomeIcon } from "lucide-react";
 import { api } from "../lib/api";
 import { useAuth } from "../lib/auth";
 import { Badge, Button, Card, Input, PageHeader } from "../components/ui";
@@ -45,7 +45,7 @@ export default function Home() {
 
   return (
     <div className="space-y-8">
-      <PageHeader eyebrow="Overview" title={`Hello, ${firstName}`} subtitle="Here is what matters now. Everything you share is your choice, and you can stop sharing at any time." />
+      <PageHeader icon={<HomeIcon size={24} aria-hidden="true" />} eyebrow="Overview" title={`Hello, ${firstName}`} subtitle="Here is what matters now. Everything you share is your choice, and you can stop sharing at any time." />
 
       {acct && !acct.isDemo && !acct.emailVerified && acct.emailConfigured && (
         <div role="status" className="flex flex-wrap items-center justify-between gap-3 rounded-xl2 border border-amber-200 bg-amber-50 p-4 text-navy-800">

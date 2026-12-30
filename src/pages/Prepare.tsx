@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { ClipboardList } from "lucide-react";
 import { api } from "../lib/api";
 import { SERVICES } from "../../shared/catalog";
 import type { Facility } from "../lib/types";
@@ -37,7 +38,7 @@ export default function Prepare() {
 
   return (
     <>
-      <PageHeader eyebrow="Before your visit" title="Prepare for your visit" subtitle="A checklist, questions to ask, and a plain-language walk-through of the usual steps. General guidance, not medical advice."
+      <PageHeader icon={<ClipboardList size={24} aria-hidden="true" />} eyebrow="Before your visit" title="Prepare for your visit" subtitle="A checklist, questions to ask, and a plain-language walk-through of the usual steps. General guidance, not medical advice."
         actions={<Button variant="outline" onClick={() => window.print()}>Print checklist</Button>} />
       {picker && <div className="mb-4">{picker}</div>}
       {patient && !patient.scopes.includes("prep") && <Alert tone="warn">This patient has not approved visit preparation for you.</Alert>}

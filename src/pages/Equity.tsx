@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Scale } from "lucide-react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis, PieChart, Pie, Cell } from "recharts";
 import { api } from "../lib/api";
 import { Alert, Badge, Card, PageHeader, Stat, Spinner } from "../components/ui";
@@ -39,7 +40,7 @@ export default function Equity() {
 
   return (
     <>
-      <PageHeader eyebrow="Healthcare equity" title="Equity dashboard" subtitle="Where access to care is harder in Abuja, and which barriers appear most often. Read the disclaimer before drawing conclusions." />
+      <PageHeader icon={<Scale size={24} aria-hidden="true" />} eyebrow="Healthcare equity" title="Equity dashboard" subtitle="Where access to care is harder, and which barriers appear most often. Read the disclaimer before drawing conclusions." />
       <Alert tone="warn"><span className="font-semibold">Demonstration analytics.</span> {d.disclaimer}</Alert>
       <div className="my-6 flex flex-wrap gap-2">
         <Badge tone="verified">Facility locations: real (OpenStreetMap)</Badge>

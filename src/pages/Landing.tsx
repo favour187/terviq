@@ -30,13 +30,13 @@ export default function Landing() {
         </div>
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pb-20 pt-10 md:grid-cols-2 md:px-6 md:pt-16">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-wider text-teal-300">Healthcare access, Abuja</p>
+            <p className="text-sm font-semibold uppercase tracking-wider text-teal-300">Healthcare access, in any country</p>
             <h1 className="mt-4 text-4xl font-bold leading-tight md:text-5xl">Find care that fits you.</h1>
             <p className="mt-5 text-lg text-white/85">
               Terviq helps you find a clinic that can meet your needs, tell your story in your own way, and get there ready.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link to="/demo"><Button className="bg-turq text-navy-800 hover:bg-teal-300">Take the guided tour</Button></Link>
+              <Link to="/signup"><Button className="bg-turq text-navy-800 hover:bg-teal-300">Create a free account</Button></Link>
               <Link to="/login" className="inline-flex items-center rounded-xl border-2 border-white px-5 py-2.5 font-semibold text-white hover:bg-white/10">Sign in</Link>
             </div>
           </div>
@@ -91,11 +91,14 @@ export default function Landing() {
         <section className="mx-auto max-w-6xl px-4 py-16 md:px-6" aria-labelledby="where-title">
           <div className="grid items-center gap-10 md:grid-cols-2">
             <div>
-              <h2 id="where-title" className="text-3xl font-bold text-navy-800">Starting in Abuja</h2>
+              <h2 id="where-title" className="text-3xl font-bold text-navy-800">Search any place</h2>
               <p className="mt-4 text-slate-700">
-                We begin with the facilities across the Federal Capital Territory. The same approach works in any city once its facility list is loaded.
+                Type a town or landmark in any country, or use your location. Terviq searches free OpenStreetMap data around it. Where a country has a curated neighbourhood list, such as Abuja or Accra, you can choose from it too.
               </p>
-              <Link to="/login" className="mt-6 inline-block"><Button>Sign in to explore</Button></Link>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Link to="/signup"><Button>Create a free account</Button></Link>
+                <Link to="/login" className="inline-flex min-h-[48px] items-center rounded-xl border-2 border-navy-800 px-5 font-semibold text-navy-800 hover:bg-navy-50">Sign in</Link>
+              </div>
             </div>
             <figure>
               <img

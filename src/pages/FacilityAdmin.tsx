@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Building2 } from "lucide-react";
 import { api, ApiError } from "../lib/api";
 import { SERVICES, LANGUAGE_NAMES } from "../../shared/catalog";
 import type { Facility } from "../lib/types";
@@ -60,7 +61,7 @@ export default function FacilityAdmin() {
 
   return (
     <>
-      <PageHeader eyebrow="Facility administrator" title={f.name} subtitle="Keep services, accessibility and prices accurate. Information you confirm here is marked as facility-confirmed in patient-facing views." />
+      <PageHeader icon={<Building2 size={24} aria-hidden="true" />} eyebrow="Facility administrator" title={f.name} subtitle="Keep services, accessibility and prices accurate. Information you confirm here is marked as facility-confirmed in patient-facing views." />
       {dis && <Alert tone="info">Your role can view this profile. Only facility administrators can change it.</Alert>}
       {msg && <div className="my-4"><Alert tone={msg.tone === "ok" ? "ok" : "error"}>{msg.text}</Alert></div>}
 
