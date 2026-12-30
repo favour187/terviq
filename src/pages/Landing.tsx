@@ -100,19 +100,23 @@ export default function Landing() {
                 <Link to="/login" className="inline-flex min-h-[48px] items-center rounded-xl border-2 border-navy-800 px-5 font-semibold text-navy-800 hover:bg-navy-50">Sign in</Link>
               </div>
             </div>
-            <figure>
-              <img
-                src="/img/national-hospital-abuja.jpg"
-                alt="The entrance of National Hospital Abuja, with a sign and a row of palm trees in front of the main building."
-                className="w-full rounded-3xl object-cover"
-                width={1032}
-                height={748}
-                loading="lazy"
-              />
-              <figcaption className="mt-2 text-xs text-slate-600">
-                Photo: AgnesAbah, <a className="underline" href="https://commons.wikimedia.org/wiki/File:National_Hospital_Abuja.jpg">National Hospital Abuja</a>, CC BY-SA 3.0, via Wikimedia Commons.
-              </figcaption>
-            </figure>
+            <p className="mb-3 text-sm font-semibold text-navy-800">Examples. Search works in any country.</p>
+            <ul aria-label="Countries where you can search" className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+              {[
+                ["NG", "Nigeria", "Abuja, curated list"],
+                ["GH", "Ghana", "Accra, curated list"],
+                ["KE", "Kenya", "Live search"],
+                ["ZA", "South Africa", "Live search"],
+                ["IN", "India", "Live search"],
+                ["GB", "United Kingdom", "Live search"],
+              ].map(([code, name, note]) => (
+                <li key={code} className="rounded-2xl border border-navy-100 bg-white p-4 shadow-card">
+                  <span className="block text-xs font-bold tracking-wider text-teal-700">{code}</span>
+                  <span className="mt-1 block font-semibold text-navy-800">{name}</span>
+                  <span className="mt-1 block text-sm text-slate-700">{note}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       </main>
