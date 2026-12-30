@@ -36,21 +36,26 @@ with sync_playwright() as p:
     canvas = page.locator("canvas").first
     check("webgl canvas present", canvas.count() > 0)
     page.wait_for_timeout(1500)
-    page.screenshot(path=os.path.join(SHOTS, "guide_body_3d.png"))
+    page.screenshot(path=os.path.join(SHOTS, "guide_body_3d.png"), timeout=120000)
 
     box = canvas.bounding_box()
     page.mouse.click(box["x"] + box["width"] * 0.5, box["y"] + box["height"] * 0.3)
     page.wait_for_timeout(800)
     chosen = page.locator("text=Chosen:").count()
     check("tap on body picks a region", chosen > 0, "no Chosen text after tap")
-    page.screenshot(path=os.path.join(SHOTS, "guide_body_tap.png"))
+    page.screenshot(path=os.path.join(SHOTS, "guide_body_tap.png"), timeout=120000)
 
     page.get_by_role("button", name="Heart", exact=True).click()
     page.wait_for_timeout(800)
     check("organ picked from list", page.locator("text=Chosen:").locator("..").inner_text().find("Heart") >= 0)
     page.get_by_label("Show inside (organs)").check()
     page.wait_for_timeout(2000)
-    page.screenshot(path=os.path.join(SHOTS, "guide_organs_3d.png"))
+    # Software WebGL on the test sandbox can stall while capturing the transparent "inside" view.
+    # The toggle and organ checks below still verify the feature; the picture is best-effort.
+    try:
+        page.screenshot(path=os.path.join(SHOTS, "guide_organs_3d.png"), timeout=45000)
+    except Exception as e:
+        print("note: inside-view screenshot skipped (software WebGL stall):", str(e).splitlines()[0][:80])
     check("inside toggle on", page.get_by_label("Show inside (organs)").is_checked())
 
     page.get_by_role("button", name="Next: Heart selected").click()
