@@ -16,17 +16,17 @@ with sync_playwright() as p:
     ctx.add_init_script("localStorage.setItem('terviq.prefs', JSON.stringify({dark:false}))")
     pg = ctx.new_page()
     # 1. Landing page: the problem and the countries
-    pg.goto(BASE + "/"); pg.wait_for_load_state("load"); pause(pg, 4000)
-    smooth(pg, 4); pause(pg, 1500)
+    pg.goto(BASE + "/"); pg.wait_for_load_state("load"); pause(pg, 9000)
+    smooth(pg, 5); pause(pg, 6000)
     # 2. Sign up (shows real account creation)
-    pg.goto(BASE + "/signup"); pg.wait_for_load_state("load"); pause(pg, 3000)
+    pg.goto(BASE + "/signup"); pg.wait_for_load_state("load"); pause(pg, 9000)
     # 3. Sign in as the demo patient
     pg.goto(BASE + "/login"); pg.wait_for_load_state("load"); pause(pg, 1500)
     pg.fill("#email", "amina@terviq.demo", ); pause(pg, 600)
     pg.fill("#password", PW); pause(pg, 800)
     pg.click("button[type=submit]"); pg.wait_for_url(lambda u: "/app" in u, timeout=30000); pause(pg, 3500)
     # 4. Overview
-    smooth(pg, 3); pause(pg, 1500)
+    smooth(pg, 4); pause(pg, 8000)
     # 5. Find Care, any country: place search, then a live result
     pg.goto(BASE + "/app/discover"); pg.wait_for_load_state("load"); pause(pg, 3000)
     pg.select_option("#country", "KE"); pause(pg, 1500)
@@ -35,16 +35,20 @@ with sync_playwright() as p:
     pg.locator("ul[aria-label='Place results'] button").first.click(); pause(pg, 1500)
     pg.get_by_role("button", name="Find matching facilities").click()
     pg.wait_for_selector("text=Live search of OpenStreetMap", timeout=60000); pause(pg, 3000)
-    smooth(pg, 5); pause(pg, 1500)
+    smooth(pg, 6); pause(pg, 6000)
     # 6. Body map (3D)
-    pg.goto(BASE + "/app/body"); pg.wait_for_load_state("load"); pause(pg, 7000)
+    pg.goto(BASE + "/app/body"); pg.wait_for_load_state("load"); pause(pg, 14000); smooth(pg, 3); pause(pg, 4000)
     # 7. Care plans and the health passport
-    pg.goto(BASE + "/app/care-plans"); pg.wait_for_load_state("load"); pause(pg, 3500); smooth(pg, 3)
-    pg.goto(BASE + "/app/passport"); pg.wait_for_load_state("load"); pause(pg, 3500)
+    pg.goto(BASE + "/app/care-plans"); pg.wait_for_load_state("load"); pause(pg, 8000); smooth(pg, 3); pause(pg, 3000)
+    pg.goto(BASE + "/app/passport"); pg.wait_for_load_state("load"); pause(pg, 9000); smooth(pg, 3); pause(pg, 3000)
+    # 7b. Prevention, messages, and the care journey
+    pg.goto(BASE + "/app/prevention"); pg.wait_for_load_state("load"); pause(pg, 8000); smooth(pg, 3); pause(pg, 3000)
+    pg.goto(BASE + "/app/communicate"); pg.wait_for_load_state("load"); pause(pg, 9000)
+    pg.goto(BASE + "/app/journey"); pg.wait_for_load_state("load"); pause(pg, 8000); smooth(pg, 3); pause(pg, 3000)
     # 8. Settings: data and accessibility choices
-    pg.goto(BASE + "/app/settings"); pg.wait_for_load_state("load"); pause(pg, 3000)
+    pg.goto(BASE + "/app/settings"); pg.wait_for_load_state("load"); pause(pg, 8000)
     # 9. Privacy and terms
-    pg.goto(BASE + "/privacy"); pg.wait_for_load_state("load"); pause(pg, 3000)
+    pg.goto(BASE + "/privacy"); pg.wait_for_load_state("load"); pause(pg, 9000); smooth(pg, 3); pause(pg, 3000)
     ctx.close(); b.close()
 vids = glob.glob(os.path.join(RAW, "*.webm"))
 print("recorded", vids)

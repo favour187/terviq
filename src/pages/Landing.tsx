@@ -99,7 +99,13 @@ export default function Landing() {
                 <Link to="/signup"><Button>Create a free account</Button></Link>
                 <Link to="/login" className="inline-flex min-h-[48px] items-center rounded-xl border-2 border-navy-800 px-5 font-semibold text-navy-800 hover:bg-navy-50">Sign in</Link>
               </div>
+              <figure className="mt-8 overflow-hidden rounded-2xl border border-navy-100 bg-white shadow-card">
+                <img src="/img/hero-diverse-care.jpg" alt="In a community clinic, a Nigerian woman in a patterned headwrap reads a form with a nurse, while an older Kenyan man with a cane waits, and a South Asian mother holds her toddler." className="h-auto w-full object-cover" width={1568} height={1176} loading="lazy" />
+              </figure>
             </div>
+            <figure className="mb-5 overflow-hidden rounded-2xl border border-navy-100 bg-white shadow-card">
+              <img src="/img/countries-access.jpg" alt="A city street in daylight with people of different ages walking, and a wheelchair user crossing a ramp." className="h-52 w-full object-cover" width={1280} height={720} loading="lazy" />
+            </figure>
             <p className="mb-3 text-sm font-semibold text-navy-800">Examples. Search works in any country.</p>
             <ul aria-label="Countries where you can search" className="grid grid-cols-2 gap-3 sm:grid-cols-3">
               {[
