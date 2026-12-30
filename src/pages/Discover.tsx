@@ -96,27 +96,40 @@ export default function Discover() {
     setBusy(true);
     try {
       const r = await api<{ results: GeoHit[] }>(`/api/places/search?q=${encodeURIComponent(placeQ.trim())}&country=${encodeURIComponent(country)}`);
-      if (r.results.length === 0) setErr(`No place found called "${placeQ}" in ${countryName(country)}. Try a nearby town or a larger area name.`);
+      if (r.results.length === 0) { setErr(`No place found called "${placeQ}". Try a nearby town or a larger area name.`); setPlaceHits(null); return; }
       setPlaceHits(r.results);
+      // Use the best match straight away, so the search does not stop at a list the user has to act on.
+      const first = placeFromHit(r.results[0]);
+      setPoint(first);
+      setBusy(false);
+      await run(first);
+      return;
     } catch (e2) {
       setErr(e2 instanceof ApiError ? e2.message : "Place search failed. Please try again.");
     } finally { setBusy(false); }
   }
 
-  function pickHit(h: GeoHit) {
-    setPoint({ name: h.name.split(",").slice(0, 2).join(",").trim(), lat: h.lat, lng: h.lng, source: "place" });
-    setPlaceHits(null);
+  function placeFromHit(h: GeoHit): Point {
+    return { name: h.name.split(",").slice(0, 2).join(",").trim(), lat: h.lat, lng: h.lng, source: "place" };
   }
 
-  async function run() {
+  function pickHit(h: GeoHit) {
+    const pt = placeFromHit(h);
+    setPoint(pt);
+    setPlaceHits(null);
+    run(pt);
+  }
+
+  async function run(at?: Point) {
     setErr(null);
-    if (!active) return setErr("Choose a place or use your location first.");
+    const target = at ?? active;
+    if (!target) return setErr("Choose a place or use your location first.");
     if (allowedPicks) return;
-    const live = !(seeded && !point);
+    const live = at ? true : !(seeded && !point);
     setBusy(true);
     try {
       const body: Record<string, unknown> = {
-        serviceCode: service, lat: active.lat, lng: active.lng, maxDistanceKm: maxKm,
+        serviceCode: service, lat: target.lat, lng: target.lng, maxDistanceKm: maxKm,
         requireWheelchair: wheelchair, requireSignLanguage: sign, requiredLanguages: langs,
         maxBudgetNgn: budget ? Number(budget) : undefined, preferNearest: nearest, preferFinancialAssistance: finAid,
         ...(live ? { live: true } : {}),
