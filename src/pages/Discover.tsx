@@ -169,14 +169,14 @@ export default function Discover() {
                 </Select>
               </Field>
             )}
-            <form onSubmit={searchPlace} role="search" className="space-y-2">
+            <div role="search" className="space-y-2">
               <Field id="place" label="Or search a town, area or landmark" hint="Uses free OpenStreetMap place search.">
                 <div className="flex gap-2">
-                  <Input id="place" value={placeQ} onChange={(e) => setPlaceQ(e.target.value)} placeholder="e.g. Kisumu, Nairobi CBD" maxLength={120} />
-                  <Button type="submit" variant="secondary" disabled={busy} aria-label="Search place"><Search size={18} aria-hidden="true" /></Button>
+                  <Input id="place" value={placeQ} onChange={(e) => setPlaceQ(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); searchPlace(); } }} placeholder="e.g. Kisumu, Nairobi CBD" maxLength={120} />
+                  <Button type="button" variant="secondary" onClick={() => searchPlace()} disabled={busy} aria-label="Search place"><Search size={18} aria-hidden="true" /></Button>
                 </div>
               </Field>
-            </form>
+            </div>
             {placeHits && placeHits.length > 0 && (
               <ul className="space-y-2" aria-label="Place results">
                 {placeHits.map((h) => (
