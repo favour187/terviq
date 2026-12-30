@@ -10,3 +10,7 @@ dist/
 coverage/
 __pycache__/
 video/raw/
+forge/out/
+forge/views/
+forge/viewer/
+forge/jobs/
