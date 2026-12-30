@@ -10,7 +10,22 @@ const ORGAN_CENTER_RAW: [number, number, number] = [0, 75, 0];
 const TEAL = new THREE.Color("#2A9D8F");
 const BLACK = new THREE.Color("#000000");
 
-useGLTF.preload("/models/body.glb");
+export type BodySex = "male" | "female";
+export type BodyTone = "fair" | "dark";
+const BODY_KEY = "terviq.body";
+function modelPath(sex: BodySex, tone: BodyTone) {
+  return `/models/body_${sex}_${tone}.glb`;
+}
+function readBodyChoice(): { sex: BodySex; tone: BodyTone } {
+  try {
+    const v = JSON.parse(localStorage.getItem(BODY_KEY) ?? "{}");
+    return { sex: v.sex === "female" ? "female" : "male", tone: v.tone === "dark" ? "dark" : "fair" };
+  } catch {
+    return { sex: "male", tone: "fair" };
+  }
+}
+
+useGLTF.preload(modelPath("male", "fair"));
 
 function prefersReducedMotion() {
   return typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
@@ -27,8 +42,8 @@ function cloneWithOwnMaterials(src: THREE.Object3D) {
   return s;
 }
 
-function Body({ selected, onPick, showInside, onReady }: { selected: string | null; onPick: (id: string) => void; showInside: boolean; onReady: () => void }) {
-  const gltf = useGLTF("/models/body.glb");
+function Body({ selected, onPick, showInside, onReady, sex, tone }: { selected: string | null; onPick: (id: string) => void; showInside: boolean; onReady: () => void; sex: BodySex; tone: BodyTone }) {
+  const gltf = useGLTF(modelPath(sex, tone));
   const groupRef = useRef<THREE.Group>(null);
 
   const model = useMemo(() => {
@@ -145,6 +160,13 @@ export interface Body3DProps {
 
 export default function Body3D({ selected, onSelect, showInside, onShowInsideChange }: Body3DProps) {
   const [ready, setReady] = useState(false);
+  const [choice, setChoice] = useState<{ sex: BodySex; tone: BodyTone }>(() => readBodyChoice());
+  function setChoicePart(part: Partial<{ sex: BodySex; tone: BodyTone }>) {
+    const next = { ...choice, ...part };
+    setChoice(next);
+    setReady(false);
+    try { localStorage.setItem(BODY_KEY, JSON.stringify(next)); } catch { /* storage may be blocked */ }
+  }
   const reduced = prefersReducedMotion();
   const onReady = useMemo(() => () => setReady(true), []);
 
@@ -164,7 +186,7 @@ export default function Body3D({ selected, onSelect, showInside, onShowInsideCha
                 <directionalLight position={[2, 3, 4]} intensity={1.1} />
                 <directionalLight position={[-2, 1, -3]} intensity={0.4} />
                 <Suspense fallback={null}>
-                  <Body key={showInside ? "inside" : "outside"} selected={selected} onPick={onSelect} showInside={showInside} onReady={onReady} />
+                  <Body key={`${showInside ? "inside" : "outside"}-${choice.sex}-${choice.tone}`} selected={selected} onPick={onSelect} showInside={showInside} onReady={onReady} sex={choice.sex} tone={choice.tone} />
                   {showInside &&
                     ORGANS.map((o) => (
                       <Suspense key={o.id} fallback={null}>
@@ -184,6 +206,22 @@ export default function Body3D({ selected, onSelect, showInside, onShowInsideCha
             </ViewerBoundary>
           </div>
           {!ready && <p role="status" className="absolute inset-0 flex items-center justify-center text-navy-800">Loading the body model…</p>}
+        </div>
+        <div className="mt-3 flex flex-wrap gap-3" role="group" aria-label="Choose the figure">
+          <span className="self-center text-sm font-semibold text-navy-800">Figure</span>
+          {(["male", "female"] as BodySex[]).map((x) => (
+            <button key={x} type="button" aria-pressed={choice.sex === x} onClick={() => setChoicePart({ sex: x })}
+              className={`min-h-[44px] rounded-xl border-2 px-4 font-semibold ${choice.sex === x ? "border-teal-700 bg-teal-50 text-navy-800" : "border-navy-100 bg-white text-navy-800"}`}>
+              {x === "male" ? "Male" : "Female"}
+            </button>
+          ))}
+          <span className="ml-2 self-center text-sm font-semibold text-navy-800">Skin tone</span>
+          {(["fair", "dark"] as BodyTone[]).map((x) => (
+            <button key={x} type="button" aria-pressed={choice.tone === x} onClick={() => setChoicePart({ tone: x })}
+              className={`min-h-[44px] rounded-xl border-2 px-4 font-semibold ${choice.tone === x ? "border-teal-700 bg-teal-50 text-navy-800" : "border-navy-100 bg-white text-navy-800"}`}>
+              {x === "fair" ? "Fair" : "Dark"}
+            </button>
+          ))}
         </div>
         <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
           <p className="text-sm text-slate-800">Drag to turn. Pinch or scroll to zoom. Tap a part to choose it.</p>

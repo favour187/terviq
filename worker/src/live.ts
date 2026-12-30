@@ -95,15 +95,29 @@ export async function liveFacilities(env: Env, lat: number, lng: number, radiusM
   return out;
 }
 
+export async function facilitiesNear(env: Env, lat: number, lng: number, startKm: number): Promise<{ facilities: Facility[]; radiusKm: number }> {
+  // Widen the search until at least 5 facilities are found (or 120 km is reached), so a rural point or a
+  // state-sized place still gets useful results. The radius used is returned so the page can say so.
+  let best: { facilities: Facility[]; radiusKm: number } = { facilities: [], radiusKm: startKm };
+  for (const km of [startKm, 50, 120]) {
+    if (km < startKm) continue;
+    const facilities = await liveFacilities(env, lat, lng, Math.round(km * 1000));
+    if (facilities.length > best.facilities.length) best = { facilities, radiusKm: km };
+    if (best.facilities.length >= 5) break;
+  }
+  return best;
+}
+
 export interface GeoHit { name: string; lat: number; lng: number; country: string }
 
 // Free place search (OpenStreetMap Nominatim). Cached to respect the usage policy.
 export async function geocode(env: Env, q: string, country: string): Promise<GeoHit[]> {
-  const key = `geo:${country}:${q.toLowerCase()}`;
+  const key = `geo2:${q.trim().toLowerCase()}`; // worldwide key; the country no longer filters results
   const hit = await env.DB.prepare("SELECT payload_json, fetched_at FROM nearby_cache WHERE cache_key = ?").bind(key).first<{ payload_json: string; fetched_at: string }>();
   if (hit && Date.parse(hit.fetched_at) > Date.now() - GEO_TTL_MS) return JSON.parse(hit.payload_json) as GeoHit[];
+  // Worldwide search. The country picker must not filter place names (it caused "California" to return a Lagos spa).
+  void country;
   const params = new URLSearchParams({ q, format: "json", limit: "6", addressdetails: "1" });
-  if (/^[A-Za-z]{2}$/.test(country)) params.set("countrycodes", country.toLowerCase());
   let res: Response;
   try {
     res = await fetch(`${NOMINATIM}?${params}`, { headers: { "user-agent": UA, "accept-language": "en" }, signal: AbortSignal.timeout(10000) });

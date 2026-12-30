@@ -16,7 +16,7 @@ import { usePrefs } from "../lib/prefs";
 import { ALL_COUNTRIES, countryName } from "../lib/countries";
 
 type Item = MatchResult & { facility: Facility };
-interface MatchResp { note: string; results: Item[]; alternatives: Item[]; }
+interface MatchResp { note: string; results: Item[]; alternatives: Item[]; searchRadiusKm: number | null; }
 interface GeoHit { name: string; lat: number; lng: number; country: string }
 
 // Countries with a curated neighbourhood list. Everywhere else searches live from OpenStreetMap around a place.
@@ -181,7 +181,7 @@ export default function Discover() {
               <ul className="space-y-2" aria-label="Place results">
                 {placeHits.map((h) => (
                   <li key={`${h.lat}${h.lng}`}>
-                    <button type="button" onClick={() => pickHit(h)} className="min-h-[44px] w-full rounded-xl border-2 border-navy-100 bg-white p-3 text-left text-sm text-navy-800 hover:border-teal-600">{h.name}</button>
+                    <button type="button" onClick={() => pickHit(h)} className="min-h-[44px] w-full rounded-xl border-2 border-navy-100 bg-white p-3 text-left text-sm text-navy-800 hover:border-teal-600">{h.name}<span className="mt-0.5 block text-xs text-slate-700">{countryName(h.country)}</span></button>
                   </li>
                 ))}
               </ul>
@@ -191,7 +191,7 @@ export default function Discover() {
               {geoMsg && <p role="status" className="mt-2 text-sm text-slate-800">{geoMsg}</p>}
             </div>
             {point && <p className="rounded-xl bg-teal-50 p-3 text-sm text-navy-800"><MapPin size={14} className="mr-1 inline" aria-hidden="true" />Searching around <strong>{point.name}</strong>. <button type="button" className="font-semibold text-teal-800 underline" onClick={() => setPoint(null)}>Clear</button></p>}
-            <Field id="maxkm" label={`Within ${maxKm} km`}>
+            <Field id="maxkm" label={`Within ${maxKm} km (widens automatically if nothing is found)`}>
               <input id="maxkm" type="range" min={2} max={40} step={1} value={maxKm} onChange={(e) => setMaxKm(Number(e.target.value))} className="h-8 w-full accent-teal-600" />
             </Field>
           </section>
@@ -239,7 +239,7 @@ export default function Discover() {
               <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-teal-700" aria-hidden="true" />
               <p>
                 {mode === "live"
-                  ? <>Live search of OpenStreetMap around <strong>{center.name}</strong>. Facilities and services come from public map data, so most are <strong>inferred</strong> until the facility confirms them.</>
+                  ? <>Live search of OpenStreetMap around <strong>{center.name}</strong>{resp.searchRadiusKm && resp.searchRadiusKm > maxKm ? <> (no facilities within {maxKm} km, so the search widened to {resp.searchRadiusKm} km)</> : null}. Facilities and services come from public map data, so most are <strong>inferred</strong> until the facility confirms them.</>
                   : <>Curated dataset for <strong>{area}</strong>. Services are inferred from facility names and types unless a facility has confirmed them.</>}
               </p>
             </div>
